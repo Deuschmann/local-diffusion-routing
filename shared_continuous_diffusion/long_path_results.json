@@ -1,0 +1,5189 @@
+{
+  "settings": {
+    "phase": "long",
+    "training_geometry": "extended",
+    "train_groups": 2400,
+    "test_groups": 1000,
+    "batch": 128,
+    "epochs": 12,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "modes": [
+      "local_distance",
+      "local_attention",
+      "local_flow",
+      "global_attention",
+      "no_transport"
+    ],
+    "width": 32,
+    "steps": 8,
+    "radius": 0.8,
+    "mnist_seeds": [
+      42,
+      1053
+    ],
+    "geometry_seeds": [
+      142,
+      143
+    ],
+    "threads": 2,
+    "torch": "2.9.0",
+    "machine": "arm64",
+    "deterministic_algorithms": true
+  },
+  "checks": {
+    "max_mass_error": 1.1920928955078125e-07,
+    "max_row_error": 5.960464477539063e-08,
+    "exact_zero_outside_radius": true,
+    "positive_inside_radius": true,
+    "finite_nonzero_gradients": [
+      "coordinates",
+      "query",
+      "key",
+      "velocity"
+    ],
+    "same_budget_with_more_steps_and_carriers": true,
+    "max_error_reordering_relay_storage": 7.152557373046875e-07,
+    "mode_parameter_counts": {
+      "local_distance": 8419,
+      "local_attention": 8419,
+      "local_flow": 8419,
+      "global_attention": 8419,
+      "no_transport": 8419
+    }
+  },
+  "data_audit": {
+    "official_train_unique_pixels": 60000,
+    "pilot_and_smoke_test_indices": 3361,
+    "official_test_exact_train_duplicates_removed": 0,
+    "holdout_unique_pixels_after_exclusion": 6639,
+    "holdout_available_by_parity": [
+      3245,
+      3394
+    ],
+    "training_available_by_parity": [
+      29492,
+      30508
+    ],
+    "holdout_train_pixel_overlap": 0,
+    "holdout_pilot_pixel_overlap": 0,
+    "sampling": "no replacement within each split, before the four-way crossing"
+  },
+  "runs": [
+    {
+      "mode": "local_distance",
+      "seed": 0,
+      "parameters": 8419,
+      "train_loss": [
+        0.298715797662735,
+        0.2674368969599406,
+        0.25575471003850303,
+        0.2519695927699407,
+        0.24962248186270397,
+        0.24833896617094675,
+        0.24784060815970102,
+        0.24579680939515433,
+        0.24476881980895995,
+        0.24383175114790598,
+        0.24251903533935548,
+        0.2419337050120036
+      ],
+      "tests": {
+        "near": {
+          "left": 0.9655,
+          "right": 0.966,
+          "xor": 0.6085,
+          "xor_from_parity_heads": 0.933,
+          "all_four": 0.085,
+          "logit_interaction": 0.1859159001633525,
+          "forward_us_per_pair": 19.938150217058137
+        },
+        "far": {
+          "left": 0.9655,
+          "right": 0.966,
+          "xor": 0.67625,
+          "xor_from_parity_heads": 0.933,
+          "all_four": 0.133,
+          "logit_interaction": 0.8176164738759398,
+          "forward_us_per_pair": 21.6362313949503
+        },
+        "far_no_relays": {
+          "left": 0.9655,
+          "right": 0.966,
+          "xor": 0.48,
+          "xor_from_parity_heads": 0.933,
+          "all_four": 0.0,
+          "logit_interaction": 4.4994056224822996e-08
+        },
+        "extended": {
+          "left": 0.9655,
+          "right": 0.966,
+          "xor": 0.66925,
+          "xor_from_parity_heads": 0.933,
+          "all_four": 0.119,
+          "logit_interaction": 0.2139940504282713,
+          "forward_us_per_pair": 26.058922230731696
+        },
+        "far_transport_off": {
+          "left": 0.9655,
+          "right": 0.966,
+          "xor": 0.48,
+          "xor_from_parity_heads": 0.933,
+          "all_four": 0.0,
+          "logit_interaction": 4.4994056224822996e-08
+        },
+        "far_steps_0": {
+          "left": 0.9655,
+          "right": 0.966,
+          "xor": 0.6255,
+          "xor_from_parity_heads": 0.933,
+          "all_four": 0.0,
+          "logit_interaction": 3.045797348022461e-08
+        },
+        "far_steps_1": {
+          "left": 0.9655,
+          "right": 0.966,
+          "xor": 0.52,
+          "xor_from_parity_heads": 0.933,
+          "all_four": 0.0,
+          "logit_interaction": 2.5600194931030273e-08
+        },
+        "far_steps_2": {
+          "left": 0.9655,
+          "right": 0.966,
+          "xor": 0.515,
+          "xor_from_parity_heads": 0.933,
+          "all_four": 0.0,
+          "logit_interaction": 0.03335500526428223
+        },
+        "far_steps_3": {
+          "left": 0.9655,
+          "right": 0.966,
+          "xor": 0.5705,
+          "xor_from_parity_heads": 0.933,
+          "all_four": 0.005,
+          "logit_interaction": 0.13690587725490333
+        },
+        "far_steps_4": {
+          "left": 0.9655,
+          "right": 0.966,
+          "xor": 0.61875,
+          "xor_from_parity_heads": 0.933,
+          "all_four": 0.049,
+          "logit_interaction": 0.28254956819862126
+        },
+        "extended_steps_3": {
+          "left": 0.9655,
+          "right": 0.966,
+          "xor": 0.5135,
+          "xor_from_parity_heads": 0.933,
+          "all_four": 0.0,
+          "logit_interaction": 3.3155083656311036e-08
+        },
+        "extended_steps_4": {
+          "left": 0.9655,
+          "right": 0.966,
+          "xor": 0.509,
+          "xor_from_parity_heads": 0.933,
+          "all_four": 0.0,
+          "logit_interaction": 0.008034802682697772
+        },
+        "extended_steps_6": {
+          "left": 0.9655,
+          "right": 0.966,
+          "xor": 0.5745,
+          "xor_from_parity_heads": 0.933,
+          "all_four": 0.012,
+          "logit_interaction": 0.07962091684341431
+        },
+        "extended_steps_8": {
+          "left": 0.9655,
+          "right": 0.966,
+          "xor": 0.66925,
+          "xor_from_parity_heads": 0.933,
+          "all_four": 0.119,
+          "logit_interaction": 0.2139940504282713
+        },
+        "extended_steps_12": {
+          "left": 0.9655,
+          "right": 0.966,
+          "xor": 0.7715,
+          "xor_from_parity_heads": 0.933,
+          "all_four": 0.281,
+          "logit_interaction": 0.5067011823654175
+        },
+        "extended_transport_off": {
+          "left": 0.9655,
+          "right": 0.966,
+          "xor": 0.48,
+          "xor_from_parity_heads": 0.933,
+          "all_four": 0.0,
+          "logit_interaction": 4.4994056224822996e-08
+        },
+        "extended_no_relays": {
+          "left": 0.9655,
+          "right": 0.966,
+          "xor": 0.48,
+          "xor_from_parity_heads": 0.933,
+          "all_four": 0.0,
+          "logit_interaction": 4.4994056224822996e-08
+        }
+      },
+      "elapsed_seconds": 10.767554292455316
+    },
+    {
+      "mode": "local_attention",
+      "seed": 0,
+      "parameters": 8419,
+      "train_loss": [
+        0.30722100536028546,
+        0.2737159019708633,
+        0.18604887038469314,
+        0.1609699934720993,
+        0.12447984884182613,
+        0.1332827952504158,
+        0.1242576766014099,
+        0.10661004150907198,
+        0.09940445636709531,
+        0.09219944616158804,
+        0.09233854740858077,
+        0.09109007284045219
+      ],
+      "tests": {
+        "near": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.668,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.129,
+          "logit_interaction": 5.484140056207776,
+          "forward_us_per_pair": 30.493978556478396
+        },
+        "far": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.86375,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.602,
+          "logit_interaction": 11.216802451983094,
+          "forward_us_per_pair": 30.54882472497411
+        },
+        "far_no_relays": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.5,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.0,
+          "logit_interaction": 3.5521388053894044e-07
+        },
+        "extended": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.89825,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.773,
+          "logit_interaction": 11.600012175872921,
+          "forward_us_per_pair": 42.21712515573017
+        },
+        "far_transport_off": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.5,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.0,
+          "logit_interaction": 3.5506486892700194e-07
+        },
+        "far_steps_0": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.49925,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.0,
+          "logit_interaction": 7.462501525878906e-08
+        },
+        "far_steps_1": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.52125,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.0,
+          "logit_interaction": 1.0821223258972167e-07
+        },
+        "far_steps_2": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.658,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.089,
+          "logit_interaction": 1.69055789911747
+        },
+        "far_steps_3": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.83075,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.506,
+          "logit_interaction": 4.175466806560755
+        },
+        "far_steps_4": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.8715,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.656,
+          "logit_interaction": 6.678466685764492
+        },
+        "extended_steps_3": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.486,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.0,
+          "logit_interaction": 1.8740445375442504e-07
+        },
+        "extended_steps_4": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.51725,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.003,
+          "logit_interaction": 1.2400496274083852
+        },
+        "extended_steps_6": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.8725,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.686,
+          "logit_interaction": 6.078722629912198
+        },
+        "extended_steps_8": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.89825,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.773,
+          "logit_interaction": 11.600012175872921
+        },
+        "extended_steps_12": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.89725,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.731,
+          "logit_interaction": 19.271769789993762
+        },
+        "extended_transport_off": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.5,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.0,
+          "logit_interaction": 3.5506486892700194e-07
+        },
+        "far_geometry_only": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.886,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.719,
+          "logit_interaction": 7.5003110672235485
+        },
+        "extended_no_relays": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.5,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.0,
+          "logit_interaction": 3.5521388053894044e-07
+        },
+        "extended_geometry_only": {
+          "left": 0.9555,
+          "right": 0.956,
+          "xor": 0.50075,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.0,
+          "logit_interaction": 1.040659476518631
+        }
+      },
+      "elapsed_seconds": 16.324848791584373
+    },
+    {
+      "mode": "local_flow",
+      "seed": 0,
+      "parameters": 8419,
+      "train_loss": [
+        0.3043568698565165,
+        0.27918070276578266,
+        0.2624065633614858,
+        0.22858956734339397,
+        0.16626295109589895,
+        0.13966730972131094,
+        0.13674328923225404,
+        0.12233143866062164,
+        0.1235760032137235,
+        0.1327322952946027,
+        0.10418139308691025,
+        0.11200651049613952
+      ],
+      "tests": {
+        "near": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.67025,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.125,
+          "logit_interaction": 4.993975757142529,
+          "forward_us_per_pair": 39.95458973804489
+        },
+        "far": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.86325,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.586,
+          "logit_interaction": 9.662753807041794,
+          "forward_us_per_pair": 40.15022568637505
+        },
+        "far_no_relays": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.5005,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.0,
+          "logit_interaction": 3.917207941412926e-07
+        },
+        "extended": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.91775,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.818,
+          "logit_interaction": 10.208629695743323,
+          "forward_us_per_pair": 50.50797699368559
+        },
+        "far_transport_off": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.5005,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.0,
+          "logit_interaction": 3.8970913738012314e-07
+        },
+        "far_steps_0": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.6215,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.0,
+          "logit_interaction": 1.2984219938516617e-07
+        },
+        "far_steps_1": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.56125,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.0,
+          "logit_interaction": 1.3998616486787796e-07
+        },
+        "far_steps_2": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.726,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.135,
+          "logit_interaction": 2.1505080666691065
+        },
+        "far_steps_3": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.8305,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.464,
+          "logit_interaction": 3.9951373311197385
+        },
+        "far_steps_4": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.8825,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.682,
+          "logit_interaction": 6.181174581089988
+        },
+        "extended_steps_3": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.481,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.0,
+          "logit_interaction": 2.1342001855373381e-07
+        },
+        "extended_steps_4": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.54225,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.006,
+          "logit_interaction": 1.3297833709996194
+        },
+        "extended_steps_6": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.9035,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.746,
+          "logit_interaction": 5.7576839844360945
+        },
+        "extended_steps_8": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.91775,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.818,
+          "logit_interaction": 10.208629695743323
+        },
+        "extended_steps_12": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.90675,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.757,
+          "logit_interaction": 15.549000003307127
+        },
+        "extended_transport_off": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.5005,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.0,
+          "logit_interaction": 3.8970913738012314e-07
+        },
+        "far_geometry_only": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.65425,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.048,
+          "logit_interaction": 3.9717150417882947
+        },
+        "far_positions_frozen": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.87075,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.614,
+          "logit_interaction": 9.891421141509898
+        },
+        "extended_no_relays": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.5005,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.0,
+          "logit_interaction": 3.917207941412926e-07
+        },
+        "extended_geometry_only": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.5015,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.0,
+          "logit_interaction": 0.9847198148369789
+        },
+        "extended_positions_frozen": {
+          "left": 0.952,
+          "right": 0.953,
+          "xor": 0.91775,
+          "xor_from_parity_heads": 0.9095,
+          "all_four": 0.82,
+          "logit_interaction": 9.867295916139149
+        }
+      },
+      "elapsed_seconds": 20.332499249838293
+    },
+    {
+      "mode": "global_attention",
+      "seed": 0,
+      "parameters": 8419,
+      "train_loss": [
+        0.2835486590862274,
+        0.20857892473538717,
+        0.1401575247446696,
+        0.11428632492820422,
+        0.10075085490942001,
+        0.09670451720555623,
+        0.09034347156683604,
+        0.08044370368123055,
+        0.07690338298678398,
+        0.07366874779264132,
+        0.06858327416082223,
+        0.06437205235163371
+      ],
+      "tests": {
+        "near": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.934,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.843,
+          "logit_interaction": 15.608047959581018,
+          "forward_us_per_pair": 37.34928395715542
+        },
+        "far": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.93475,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.849,
+          "logit_interaction": 15.706963056966663,
+          "forward_us_per_pair": 37.96760938712396
+        },
+        "far_no_relays": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.931,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.829,
+          "logit_interaction": 14.997534331724047
+        },
+        "extended": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.935,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.849,
+          "logit_interaction": 15.381117814660072,
+          "forward_us_per_pair": 46.9322876597289
+        },
+        "far_transport_off": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.499,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.0,
+          "logit_interaction": 3.579854965209961e-07
+        },
+        "far_steps_0": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.5,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.0,
+          "logit_interaction": 8.234381675720215e-08
+        },
+        "far_steps_1": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.496,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.0,
+          "logit_interaction": 0.17756559450179338
+        },
+        "far_steps_2": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.492,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.0,
+          "logit_interaction": 0.5671490115076303
+        },
+        "far_steps_3": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.498,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.002,
+          "logit_interaction": 1.487948876630515
+        },
+        "far_steps_4": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.543,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.017,
+          "logit_interaction": 3.320094863522798
+        },
+        "extended_steps_3": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.50125,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.004,
+          "logit_interaction": 1.6294679666757583
+        },
+        "extended_steps_4": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.55125,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.02,
+          "logit_interaction": 3.4523656163290144
+        },
+        "extended_steps_6": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.8985,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.71,
+          "logit_interaction": 9.481711135216058
+        },
+        "extended_steps_8": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.935,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.849,
+          "logit_interaction": 15.381117814660072
+        },
+        "extended_steps_12": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.938,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.849,
+          "logit_interaction": 19.724074802652
+        },
+        "extended_transport_off": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.499,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.0,
+          "logit_interaction": 3.579854965209961e-07
+        },
+        "far_geometry_only": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.902,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.706,
+          "logit_interaction": 11.774191934585572
+        },
+        "extended_no_relays": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.9315,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.829,
+          "logit_interaction": 14.960354935377836
+        },
+        "extended_geometry_only": {
+          "left": 0.9615,
+          "right": 0.9635,
+          "xor": 0.90925,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.731,
+          "logit_interaction": 11.867049638345838
+        }
+      },
+      "elapsed_seconds": 18.56750858388841
+    },
+    {
+      "mode": "no_transport",
+      "seed": 0,
+      "parameters": 8419,
+      "train_loss": [
+        0.2987881819407145,
+        0.2671259367465973,
+        0.2556615982453028,
+        0.2519276138146718,
+        0.24940620720386505,
+        0.24814559002717337,
+        0.24786487917105357,
+        0.24588679313659667,
+        0.2447775548696518,
+        0.2443016868829727,
+        0.2433963785568873,
+        0.24290054341157277
+      ],
+      "tests": {
+        "near": {
+          "left": 0.9685,
+          "right": 0.964,
+          "xor": 0.508,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 5.616806447505951e-09,
+          "forward_us_per_pair": 10.907559044426307
+        },
+        "far": {
+          "left": 0.9685,
+          "right": 0.964,
+          "xor": 0.508,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 5.616806447505951e-09,
+          "forward_us_per_pair": 10.634441423462704
+        },
+        "far_no_relays": {
+          "left": 0.9685,
+          "right": 0.964,
+          "xor": 0.508,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 5.616806447505951e-09
+        },
+        "extended": {
+          "left": 0.9685,
+          "right": 0.964,
+          "xor": 0.508,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 5.616806447505951e-09,
+          "forward_us_per_pair": 14.541667042067274
+        },
+        "far_transport_off": {
+          "left": 0.9685,
+          "right": 0.964,
+          "xor": 0.508,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 5.616806447505951e-09
+        },
+        "far_steps_0": {
+          "left": 0.9685,
+          "right": 0.964,
+          "xor": 0.57025,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 1.0979361832141876e-08
+        },
+        "far_steps_1": {
+          "left": 0.9685,
+          "right": 0.964,
+          "xor": 0.5975,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 8.658505976200104e-09
+        },
+        "far_steps_2": {
+          "left": 0.9685,
+          "right": 0.964,
+          "xor": 0.5245,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 7.645227015018463e-09
+        },
+        "far_steps_3": {
+          "left": 0.9685,
+          "right": 0.964,
+          "xor": 0.49675,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 7.029622793197632e-09
+        },
+        "far_steps_4": {
+          "left": 0.9685,
+          "right": 0.964,
+          "xor": 0.5115,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 6.745569407939911e-09
+        },
+        "extended_steps_3": {
+          "left": 0.9685,
+          "right": 0.964,
+          "xor": 0.49675,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 7.029622793197632e-09
+        },
+        "extended_steps_4": {
+          "left": 0.9685,
+          "right": 0.964,
+          "xor": 0.5115,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 6.745569407939911e-09
+        },
+        "extended_steps_6": {
+          "left": 0.9685,
+          "right": 0.964,
+          "xor": 0.505,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 5.894340574741363e-09
+        },
+        "extended_steps_8": {
+          "left": 0.9685,
+          "right": 0.964,
+          "xor": 0.508,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 5.616806447505951e-09
+        },
+        "extended_steps_12": {
+          "left": 0.9685,
+          "right": 0.964,
+          "xor": 0.49825,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 5.432404577732086e-09
+        },
+        "extended_transport_off": {
+          "left": 0.9685,
+          "right": 0.964,
+          "xor": 0.508,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 5.616806447505951e-09
+        },
+        "extended_no_relays": {
+          "left": 0.9685,
+          "right": 0.964,
+          "xor": 0.508,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 5.616806447505951e-09
+        }
+      },
+      "elapsed_seconds": 5.852702207863331
+    },
+    {
+      "mode": "local_distance",
+      "seed": 1,
+      "parameters": 8419,
+      "train_loss": [
+        0.30530859231948854,
+        0.27215036352475486,
+        0.2590678600470225,
+        0.25280073980490364,
+        0.25006268084049227,
+        0.24781200687090557,
+        0.24615121205647786,
+        0.2457477621237437,
+        0.2402487842241923,
+        0.2414364818731944,
+        0.23122785766919454,
+        0.23206184804439545
+      ],
+      "tests": {
+        "near": {
+          "left": 0.9505,
+          "right": 0.9395,
+          "xor": 0.61875,
+          "xor_from_parity_heads": 0.895,
+          "all_four": 0.075,
+          "logit_interaction": 1.003212584529072,
+          "forward_us_per_pair": 21.2151680898387
+        },
+        "far": {
+          "left": 0.9505,
+          "right": 0.9395,
+          "xor": 0.86775,
+          "xor_from_parity_heads": 0.895,
+          "all_four": 0.715,
+          "logit_interaction": 10.64395266894065,
+          "forward_us_per_pair": 20.797695469809696
+        },
+        "far_no_relays": {
+          "left": 0.9505,
+          "right": 0.9395,
+          "xor": 0.494,
+          "xor_from_parity_heads": 0.895,
+          "all_four": 0.0,
+          "logit_interaction": 3.75392846763134e-07
+        },
+        "extended": {
+          "left": 0.9505,
+          "right": 0.9395,
+          "xor": 0.86975,
+          "xor_from_parity_heads": 0.895,
+          "all_four": 0.723,
+          "logit_interaction": 2.476207582935691,
+          "forward_us_per_pair": 26.51904651429504
+        },
+        "far_transport_off": {
+          "left": 0.9505,
+          "right": 0.9395,
+          "xor": 0.494,
+          "xor_from_parity_heads": 0.895,
+          "all_four": 0.0,
+          "logit_interaction": 3.75392846763134e-07
+        },
+        "far_steps_0": {
+          "left": 0.9505,
+          "right": 0.9395,
+          "xor": 0.5065,
+          "xor_from_parity_heads": 0.895,
+          "all_four": 0.0,
+          "logit_interaction": 9.094737470149994e-08
+        },
+        "far_steps_1": {
+          "left": 0.9505,
+          "right": 0.9395,
+          "xor": 0.4915,
+          "xor_from_parity_heads": 0.895,
+          "all_four": 0.0,
+          "logit_interaction": 1.2200511991977693e-07
+        },
+        "far_steps_2": {
+          "left": 0.9505,
+          "right": 0.9395,
+          "xor": 0.55525,
+          "xor_from_parity_heads": 0.895,
+          "all_four": 0.005,
+          "logit_interaction": 0.37955316971614955
+        },
+        "far_steps_3": {
+          "left": 0.9505,
+          "right": 0.9395,
+          "xor": 0.759,
+          "xor_from_parity_heads": 0.895,
+          "all_four": 0.303,
+          "logit_interaction": 1.398981836412102
+        },
+        "far_steps_4": {
+          "left": 0.9505,
+          "right": 0.9395,
+          "xor": 0.855,
+          "xor_from_parity_heads": 0.895,
+          "all_four": 0.648,
+          "logit_interaction": 2.8713947173487395
+        },
+        "extended_steps_3": {
+          "left": 0.9505,
+          "right": 0.9395,
+          "xor": 0.496,
+          "xor_from_parity_heads": 0.895,
+          "all_four": 0.0,
+          "logit_interaction": 2.1101534366607665e-07
+        },
+        "extended_steps_4": {
+          "left": 0.9505,
+          "right": 0.9395,
+          "xor": 0.507,
+          "xor_from_parity_heads": 0.895,
+          "all_four": 0.0,
+          "logit_interaction": 0.09875636101793497
+        },
+        "extended_steps_6": {
+          "left": 0.9505,
+          "right": 0.9395,
+          "xor": 0.716,
+          "xor_from_parity_heads": 0.895,
+          "all_four": 0.279,
+          "logit_interaction": 0.8937696513095871
+        },
+        "extended_steps_8": {
+          "left": 0.9505,
+          "right": 0.9395,
+          "xor": 0.86975,
+          "xor_from_parity_heads": 0.895,
+          "all_four": 0.723,
+          "logit_interaction": 2.476207582935691
+        },
+        "extended_steps_12": {
+          "left": 0.9505,
+          "right": 0.9395,
+          "xor": 0.87025,
+          "xor_from_parity_heads": 0.895,
+          "all_four": 0.737,
+          "logit_interaction": 6.989487365059555
+        },
+        "extended_transport_off": {
+          "left": 0.9505,
+          "right": 0.9395,
+          "xor": 0.494,
+          "xor_from_parity_heads": 0.895,
+          "all_four": 0.0,
+          "logit_interaction": 3.75392846763134e-07
+        },
+        "extended_no_relays": {
+          "left": 0.9505,
+          "right": 0.9395,
+          "xor": 0.494,
+          "xor_from_parity_heads": 0.895,
+          "all_four": 0.0,
+          "logit_interaction": 3.75392846763134e-07
+        }
+      },
+      "elapsed_seconds": 10.549250500276685
+    },
+    {
+      "mode": "local_attention",
+      "seed": 1,
+      "parameters": 8419,
+      "train_loss": [
+        0.30219377199808756,
+        0.2159274125099182,
+        0.14772959142923356,
+        0.1364463954170545,
+        0.12131370678544044,
+        0.11064015299081803,
+        0.09880866333842278,
+        0.09511376172304153,
+        0.09593815137942632,
+        0.08579165091117223,
+        0.07782359865804513,
+        0.07389729594190915
+      ],
+      "tests": {
+        "near": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.682,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.152,
+          "logit_interaction": 5.531836482450366,
+          "forward_us_per_pair": 33.096355764428154
+        },
+        "far": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.8965,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.704,
+          "logit_interaction": 12.285938710913062,
+          "forward_us_per_pair": 35.59732795110904
+        },
+        "far_no_relays": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.49625,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.0,
+          "logit_interaction": 3.070980310440064e-07
+        },
+        "extended": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.91775,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.826,
+          "logit_interaction": 12.737496493801475,
+          "forward_us_per_pair": 45.57503052637912
+        },
+        "far_transport_off": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.49625,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.0,
+          "logit_interaction": 3.0906498432159423e-07
+        },
+        "far_steps_0": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.49875,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.0,
+          "logit_interaction": 7.912889122962952e-08
+        },
+        "far_steps_1": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.51075,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.0,
+          "logit_interaction": 9.541958570480347e-08
+        },
+        "far_steps_2": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.69175,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.138,
+          "logit_interaction": 1.5963734601438047
+        },
+        "far_steps_3": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.83775,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.507,
+          "logit_interaction": 4.068649518363178
+        },
+        "far_steps_4": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.8835,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.678,
+          "logit_interaction": 6.711210581317544
+        },
+        "extended_steps_3": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.48425,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.0,
+          "logit_interaction": 1.6959011554718018e-07
+        },
+        "extended_steps_4": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.514,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.005,
+          "logit_interaction": 1.1584043492302298
+        },
+        "extended_steps_6": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.89225,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.734,
+          "logit_interaction": 6.405919143036008
+        },
+        "extended_steps_8": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.91775,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.826,
+          "logit_interaction": 12.737496493801475
+        },
+        "extended_steps_12": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.9185,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.807,
+          "logit_interaction": 20.27363962778449
+        },
+        "extended_transport_off": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.49625,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.0,
+          "logit_interaction": 3.0906498432159423e-07
+        },
+        "far_geometry_only": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.917,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.818,
+          "logit_interaction": 8.394936019130052
+        },
+        "extended_no_relays": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.49625,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.0,
+          "logit_interaction": 3.070980310440064e-07
+        },
+        "extended_geometry_only": {
+          "left": 0.9635,
+          "right": 0.9585,
+          "xor": 0.4965,
+          "xor_from_parity_heads": 0.925,
+          "all_four": 0.0,
+          "logit_interaction": 1.0744232227504253
+        }
+      },
+      "elapsed_seconds": 18.67035416699946
+    },
+    {
+      "mode": "local_flow",
+      "seed": 1,
+      "parameters": 8419,
+      "train_loss": [
+        0.3029467217127482,
+        0.26895671725273135,
+        0.2166460641225179,
+        0.19644362946351368,
+        0.15039234906435012,
+        0.15324528733889262,
+        0.1579105231165886,
+        0.14785434554020563,
+        0.10986113220453263,
+        0.10043263837695121,
+        0.10557782491048177,
+        0.09297141974171003
+      ],
+      "tests": {
+        "near": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.6765,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.135,
+          "logit_interaction": 5.639744611293078,
+          "forward_us_per_pair": 39.077312976587564
+        },
+        "far": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.881,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.659,
+          "logit_interaction": 12.32876897622645,
+          "forward_us_per_pair": 39.922844734974205
+        },
+        "far_no_relays": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.49875,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.0,
+          "logit_interaction": 3.879964351654053e-07
+        },
+        "extended": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.9065,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.796,
+          "logit_interaction": 12.084479664757847,
+          "forward_us_per_pair": 44.589680328499526
+        },
+        "far_transport_off": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.49875,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.0,
+          "logit_interaction": 3.8808584213256837e-07
+        },
+        "far_steps_0": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.49575,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.0,
+          "logit_interaction": 9.590387344360351e-08
+        },
+        "far_steps_1": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.50025,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.0,
+          "logit_interaction": 1.5190243721008302e-07
+        },
+        "far_steps_2": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.49925,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.001,
+          "logit_interaction": 1.0629924129247665
+        },
+        "far_steps_3": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.7605,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.378,
+          "logit_interaction": 3.7916116345152258
+        },
+        "far_steps_4": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.86775,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.67,
+          "logit_interaction": 6.86411049143225
+        },
+        "extended_steps_3": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.474,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.0,
+          "logit_interaction": 2.3833662271499634e-07
+        },
+        "extended_steps_4": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.47825,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.0,
+          "logit_interaction": 0.9486803921610117
+        },
+        "extended_steps_6": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.86875,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.672,
+          "logit_interaction": 6.24362886376679
+        },
+        "extended_steps_8": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.9065,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.796,
+          "logit_interaction": 12.084479664757847
+        },
+        "extended_steps_12": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.902,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.751,
+          "logit_interaction": 19.100806963026525
+        },
+        "extended_transport_off": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.49875,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.0,
+          "logit_interaction": 3.8808584213256837e-07
+        },
+        "far_geometry_only": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.78225,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.372,
+          "logit_interaction": 6.444012671895325
+        },
+        "far_positions_frozen": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.883,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.667,
+          "logit_interaction": 12.624725788533688
+        },
+        "extended_no_relays": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.49875,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.0,
+          "logit_interaction": 3.879964351654053e-07
+        },
+        "extended_geometry_only": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.49775,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.0,
+          "logit_interaction": 1.0848503369390965
+        },
+        "extended_positions_frozen": {
+          "left": 0.953,
+          "right": 0.9485,
+          "xor": 0.90675,
+          "xor_from_parity_heads": 0.9065,
+          "all_four": 0.796,
+          "logit_interaction": 11.887320540323854
+        }
+      },
+      "elapsed_seconds": 20.007613417692482
+    },
+    {
+      "mode": "global_attention",
+      "seed": 1,
+      "parameters": 8419,
+      "train_loss": [
+        0.28625776767730715,
+        0.22467980086803435,
+        0.14837855448325474,
+        0.11948506583770116,
+        0.1009475510319074,
+        0.0968410487473011,
+        0.08756389662623405,
+        0.08318453128139178,
+        0.07930075933535893,
+        0.07112432641287644,
+        0.06895409343143304,
+        0.06792083151638507
+      ],
+      "tests": {
+        "near": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.9235,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.808,
+          "logit_interaction": 13.76285772936046,
+          "forward_us_per_pair": 34.1179984388873
+        },
+        "far": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.9255,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.816,
+          "logit_interaction": 14.035445732850581,
+          "forward_us_per_pair": 33.90234269318171
+        },
+        "far_no_relays": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.92475,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.813,
+          "logit_interaction": 13.450805591274053
+        },
+        "extended": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.92425,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.812,
+          "logit_interaction": 13.956169557709247,
+          "forward_us_per_pair": 44.90462379180826
+        },
+        "far_transport_off": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.5,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.0,
+          "logit_interaction": 2.771206200122833e-07
+        },
+        "far_steps_0": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.4735,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.0,
+          "logit_interaction": 4.982948303222656e-08
+        },
+        "far_steps_1": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.49525,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.0,
+          "logit_interaction": 0.15202910667285324
+        },
+        "far_steps_2": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.5,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.0,
+          "logit_interaction": 0.7457942559905351
+        },
+        "far_steps_3": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.5205,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.004,
+          "logit_interaction": 2.1658994646631182
+        },
+        "far_steps_4": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.685,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.177,
+          "logit_interaction": 4.520037471737712
+        },
+        "extended_steps_3": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.51825,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.004,
+          "logit_interaction": 2.1225472067445517
+        },
+        "extended_steps_4": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.6725,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.143,
+          "logit_interaction": 4.38596907106787
+        },
+        "extended_steps_6": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.92175,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.806,
+          "logit_interaction": 10.11823416010663
+        },
+        "extended_steps_8": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.92425,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.812,
+          "logit_interaction": 13.956169557709247
+        },
+        "extended_steps_12": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.92025,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.793,
+          "logit_interaction": 11.821941699255257
+        },
+        "extended_transport_off": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.5,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.0,
+          "logit_interaction": 2.771206200122833e-07
+        },
+        "far_geometry_only": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.91025,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.761,
+          "logit_interaction": 10.807566899698228
+        },
+        "extended_no_relays": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.92475,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.813,
+          "logit_interaction": 13.439513787962497
+        },
+        "extended_geometry_only": {
+          "left": 0.96,
+          "right": 0.963,
+          "xor": 0.9135,
+          "xor_from_parity_heads": 0.9235,
+          "all_four": 0.773,
+          "logit_interaction": 10.900094606917351
+        }
+      },
+      "elapsed_seconds": 17.431854750029743
+    },
+    {
+      "mode": "no_transport",
+      "seed": 1,
+      "parameters": 8419,
+      "train_loss": [
+        0.30541403611501056,
+        0.2722472620010376,
+        0.2587102967500687,
+        0.2527346658706665,
+        0.2498634151617686,
+        0.2478392857313156,
+        0.24674930651982627,
+        0.2459040089448293,
+        0.24472976207733155,
+        0.24397435983022053,
+        0.24430456360181171,
+        0.24300548136234285
+      ],
+      "tests": {
+        "near": {
+          "left": 0.9665,
+          "right": 0.9675,
+          "xor": 0.503,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 1.1557713150978089e-08,
+          "forward_us_per_pair": 24.490233045071363
+        },
+        "far": {
+          "left": 0.9665,
+          "right": 0.9675,
+          "xor": 0.503,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 1.1557713150978089e-08,
+          "forward_us_per_pair": 13.783690519630909
+        },
+        "far_no_relays": {
+          "left": 0.9665,
+          "right": 0.9675,
+          "xor": 0.503,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 1.1557713150978089e-08
+        },
+        "extended": {
+          "left": 0.9665,
+          "right": 0.9675,
+          "xor": 0.503,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 1.1557713150978089e-08,
+          "forward_us_per_pair": 14.07194577041082
+        },
+        "far_transport_off": {
+          "left": 0.9665,
+          "right": 0.9675,
+          "xor": 0.503,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 1.1557713150978089e-08
+        },
+        "far_steps_0": {
+          "left": 0.9665,
+          "right": 0.9675,
+          "xor": 0.502,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 1.2272968888282777e-08
+        },
+        "far_steps_1": {
+          "left": 0.9665,
+          "right": 0.9675,
+          "xor": 0.49475,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 1.2228265404701234e-08
+        },
+        "far_steps_2": {
+          "left": 0.9665,
+          "right": 0.9675,
+          "xor": 0.51625,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 1.173652708530426e-08
+        },
+        "far_steps_3": {
+          "left": 0.9665,
+          "right": 0.9675,
+          "xor": 0.538,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 1.210346817970276e-08
+        },
+        "far_steps_4": {
+          "left": 0.9665,
+          "right": 0.9675,
+          "xor": 0.53425,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 1.1956319212913512e-08
+        },
+        "extended_steps_3": {
+          "left": 0.9665,
+          "right": 0.9675,
+          "xor": 0.538,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 1.210346817970276e-08
+        },
+        "extended_steps_4": {
+          "left": 0.9665,
+          "right": 0.9675,
+          "xor": 0.53425,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 1.1956319212913512e-08
+        },
+        "extended_steps_6": {
+          "left": 0.9665,
+          "right": 0.9675,
+          "xor": 0.5035,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 1.1701136827468872e-08
+        },
+        "extended_steps_8": {
+          "left": 0.9665,
+          "right": 0.9675,
+          "xor": 0.503,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 1.1557713150978089e-08
+        },
+        "extended_steps_12": {
+          "left": 0.9665,
+          "right": 0.9675,
+          "xor": 0.5105,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 9.866431355476379e-09
+        },
+        "extended_transport_off": {
+          "left": 0.9665,
+          "right": 0.9675,
+          "xor": 0.503,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 1.1557713150978089e-08
+        },
+        "extended_no_relays": {
+          "left": 0.9665,
+          "right": 0.9675,
+          "xor": 0.503,
+          "xor_from_parity_heads": 0.934,
+          "all_four": 0.0,
+          "logit_interaction": 1.1557713150978089e-08
+        }
+      },
+      "elapsed_seconds": 6.088747999630868
+    },
+    {
+      "mode": "local_distance",
+      "seed": 2,
+      "parameters": 8419,
+      "train_loss": [
+        0.3046317950884501,
+        0.28345385789871214,
+        0.26100750585397087,
+        0.25197953104972837,
+        0.24835493803024292,
+        0.2471178718407949,
+        0.24567059218883514,
+        0.24238828678925833,
+        0.24351097583770753,
+        0.2546737716595332,
+        0.23875850995381673,
+        0.22123588939507802
+      ],
+      "tests": {
+        "near": {
+          "left": 0.9515,
+          "right": 0.9465,
+          "xor": 0.5795,
+          "xor_from_parity_heads": 0.903,
+          "all_four": 0.036,
+          "logit_interaction": 1.4847163568139077,
+          "forward_us_per_pair": 19.701492419699207
+        },
+        "far": {
+          "left": 0.9515,
+          "right": 0.9465,
+          "xor": 0.8555,
+          "xor_from_parity_heads": 0.903,
+          "all_four": 0.704,
+          "logit_interaction": 10.787726249456405,
+          "forward_us_per_pair": 19.394363334868103
+        },
+        "far_no_relays": {
+          "left": 0.9515,
+          "right": 0.9465,
+          "xor": 0.50075,
+          "xor_from_parity_heads": 0.903,
+          "all_four": 0.0,
+          "logit_interaction": 4.769861698150634e-07
+        },
+        "extended": {
+          "left": 0.9515,
+          "right": 0.9465,
+          "xor": 0.788,
+          "xor_from_parity_heads": 0.903,
+          "all_four": 0.486,
+          "logit_interaction": 2.6002948681265114,
+          "forward_us_per_pair": 25.158689823001623
+        },
+        "far_transport_off": {
+          "left": 0.9515,
+          "right": 0.9465,
+          "xor": 0.50075,
+          "xor_from_parity_heads": 0.903,
+          "all_four": 0.0,
+          "logit_interaction": 4.769861698150634e-07
+        },
+        "far_steps_0": {
+          "left": 0.9515,
+          "right": 0.9465,
+          "xor": 0.46875,
+          "xor_from_parity_heads": 0.903,
+          "all_four": 0.0,
+          "logit_interaction": 1.346096396446228e-07
+        },
+        "far_steps_1": {
+          "left": 0.9515,
+          "right": 0.9465,
+          "xor": 0.48875,
+          "xor_from_parity_heads": 0.903,
+          "all_four": 0.0,
+          "logit_interaction": 1.482367515563965e-07
+        },
+        "far_steps_2": {
+          "left": 0.9515,
+          "right": 0.9465,
+          "xor": 0.52075,
+          "xor_from_parity_heads": 0.903,
+          "all_four": 0.001,
+          "logit_interaction": 0.42269668170809743
+        },
+        "far_steps_3": {
+          "left": 0.9515,
+          "right": 0.9465,
+          "xor": 0.673,
+          "xor_from_parity_heads": 0.903,
+          "all_four": 0.115,
+          "logit_interaction": 1.507730388984084
+        },
+        "far_steps_4": {
+          "left": 0.9515,
+          "right": 0.9465,
+          "xor": 0.8235,
+          "xor_from_parity_heads": 0.903,
+          "all_four": 0.507,
+          "logit_interaction": 2.9509337693303825
+        },
+        "extended_steps_3": {
+          "left": 0.9515,
+          "right": 0.9465,
+          "xor": 0.45075,
+          "xor_from_parity_heads": 0.903,
+          "all_four": 0.0,
+          "logit_interaction": 2.6588141918182373e-07
+        },
+        "extended_steps_4": {
+          "left": 0.9515,
+          "right": 0.9465,
+          "xor": 0.484,
+          "xor_from_parity_heads": 0.903,
+          "all_four": 0.0,
+          "logit_interaction": 0.09146643112599849
+        },
+        "extended_steps_6": {
+          "left": 0.9515,
+          "right": 0.9465,
+          "xor": 0.51525,
+          "xor_from_parity_heads": 0.903,
+          "all_four": 0.004,
+          "logit_interaction": 0.9258498309105635
+        },
+        "extended_steps_8": {
+          "left": 0.9515,
+          "right": 0.9465,
+          "xor": 0.788,
+          "xor_from_parity_heads": 0.903,
+          "all_four": 0.486,
+          "logit_interaction": 2.6002948681265114
+        },
+        "extended_steps_12": {
+          "left": 0.9515,
+          "right": 0.9465,
+          "xor": 0.85275,
+          "xor_from_parity_heads": 0.903,
+          "all_four": 0.716,
+          "logit_interaction": 6.635200041621923
+        },
+        "extended_transport_off": {
+          "left": 0.9515,
+          "right": 0.9465,
+          "xor": 0.50075,
+          "xor_from_parity_heads": 0.903,
+          "all_four": 0.0,
+          "logit_interaction": 4.769861698150634e-07
+        },
+        "extended_no_relays": {
+          "left": 0.9515,
+          "right": 0.9465,
+          "xor": 0.50075,
+          "xor_from_parity_heads": 0.903,
+          "all_four": 0.0,
+          "logit_interaction": 4.769861698150634e-07
+        }
+      },
+      "elapsed_seconds": 10.869265208020806
+    },
+    {
+      "mode": "local_attention",
+      "seed": 2,
+      "parameters": 8419,
+      "train_loss": [
+        0.3010043581326803,
+        0.2208467678229014,
+        0.1723415986696879,
+        0.14109784712394077,
+        0.12270279814799627,
+        0.10146839166680972,
+        0.09620848352710407,
+        0.08648150707284609,
+        0.08420389254887899,
+        0.09288509219884872,
+        0.08068526049455006,
+        0.07268453826506932
+      ],
+      "tests": {
+        "near": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.626,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.079,
+          "logit_interaction": 5.61729647834599,
+          "forward_us_per_pair": 35.710287193069234
+        },
+        "far": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.848,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.521,
+          "logit_interaction": 9.720239505186678,
+          "forward_us_per_pair": 36.291668948251754
+        },
+        "far_no_relays": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.501,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.0,
+          "logit_interaction": 3.8754940032958983e-07
+        },
+        "extended": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.93325,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.841,
+          "logit_interaction": 13.963553678423166,
+          "forward_us_per_pair": 50.69482358521782
+        },
+        "far_transport_off": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.501,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.0,
+          "logit_interaction": 3.814697265625e-07
+        },
+        "far_steps_0": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.53475,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.0,
+          "logit_interaction": 8.822232484817504e-08
+        },
+        "far_steps_1": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.519,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.0,
+          "logit_interaction": 1.0811537504196166e-07
+        },
+        "far_steps_2": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.65875,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.098,
+          "logit_interaction": 1.9274014442190528
+        },
+        "far_steps_3": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.85175,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.579,
+          "logit_interaction": 4.6728321911245585
+        },
+        "far_steps_4": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.906,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.764,
+          "logit_interaction": 7.283079099535942
+        },
+        "extended_steps_3": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.48225,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.0,
+          "logit_interaction": 1.9034743309020995e-07
+        },
+        "extended_steps_4": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.511,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.001,
+          "logit_interaction": 1.2770114728957416
+        },
+        "extended_steps_6": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.91675,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.79,
+          "logit_interaction": 7.9675351048260925
+        },
+        "extended_steps_8": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.93325,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.841,
+          "logit_interaction": 13.963553678423166
+        },
+        "extended_steps_12": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.907,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.72,
+          "logit_interaction": 14.913162628889085
+        },
+        "extended_transport_off": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.501,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.0,
+          "logit_interaction": 3.814697265625e-07
+        },
+        "far_geometry_only": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.90175,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.736,
+          "logit_interaction": 8.44138396331668
+        },
+        "extended_no_relays": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.501,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.0,
+          "logit_interaction": 3.8754940032958983e-07
+        },
+        "extended_geometry_only": {
+          "left": 0.957,
+          "right": 0.955,
+          "xor": 0.5015,
+          "xor_from_parity_heads": 0.9155,
+          "all_four": 0.0,
+          "logit_interaction": 1.2570389351546765
+        }
+      },
+      "elapsed_seconds": 17.32981870882213
+    },
+    {
+      "mode": "local_flow",
+      "seed": 2,
+      "parameters": 8419,
+      "train_loss": [
+        0.29406063119570414,
+        0.2249857892592748,
+        0.16320162852605183,
+        0.13176500568787256,
+        0.11055744667847951,
+        0.1013296083609263,
+        0.09797315195202827,
+        0.08411023368438085,
+        0.07582026109099388,
+        0.0750737498452266,
+        0.07272253404060999,
+        0.06710389281312625
+      ],
+      "tests": {
+        "near": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.66175,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.127,
+          "logit_interaction": 5.664377367068082,
+          "forward_us_per_pair": 35.2532479155343
+        },
+        "far": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.84725,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.527,
+          "logit_interaction": 10.000127284023911,
+          "forward_us_per_pair": 39.76024891017005
+        },
+        "far_no_relays": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.5005,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.0,
+          "logit_interaction": 5.906671285629273e-07
+        },
+        "extended": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.92525,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.83,
+          "logit_interaction": 13.31901921140775,
+          "forward_us_per_pair": 46.34765718947165
+        },
+        "far_transport_off": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.5005,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.0,
+          "logit_interaction": 5.992352962493896e-07
+        },
+        "far_steps_0": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.49825,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.0,
+          "logit_interaction": 7.504597306251526e-08
+        },
+        "far_steps_1": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.484,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.0,
+          "logit_interaction": 1.076050102710724e-07
+        },
+        "far_steps_2": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.70325,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.154,
+          "logit_interaction": 1.6143497036658228
+        },
+        "far_steps_3": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.8605,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.559,
+          "logit_interaction": 4.323537507411093
+        },
+        "far_steps_4": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.9045,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.721,
+          "logit_interaction": 6.979669394928962
+        },
+        "extended_steps_3": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.50175,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.0,
+          "logit_interaction": 2.2342801094055175e-07
+        },
+        "extended_steps_4": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.5295,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.001,
+          "logit_interaction": 1.170913295134902
+        },
+        "extended_steps_6": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.90475,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.74,
+          "logit_interaction": 6.853585609871894
+        },
+        "extended_steps_8": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.92525,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.83,
+          "logit_interaction": 13.31901921140775
+        },
+        "extended_steps_12": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.8995,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.7,
+          "logit_interaction": 15.194923876427113
+        },
+        "extended_transport_off": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.5005,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.0,
+          "logit_interaction": 5.992352962493896e-07
+        },
+        "far_geometry_only": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.63325,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.032,
+          "logit_interaction": 4.930731992922723
+        },
+        "far_positions_frozen": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.85425,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.552,
+          "logit_interaction": 10.440826420668513
+        },
+        "extended_no_relays": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.5005,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.0,
+          "logit_interaction": 5.906671285629273e-07
+        },
+        "extended_geometry_only": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.50125,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.0,
+          "logit_interaction": 1.1607577377222478
+        },
+        "extended_positions_frozen": {
+          "left": 0.959,
+          "right": 0.957,
+          "xor": 0.9255,
+          "xor_from_parity_heads": 0.918,
+          "all_four": 0.828,
+          "logit_interaction": 12.94306786084175
+        }
+      },
+      "elapsed_seconds": 20.492737958207726
+    },
+    {
+      "mode": "global_attention",
+      "seed": 2,
+      "parameters": 8419,
+      "train_loss": [
+        0.2803419653574626,
+        0.21604954580465952,
+        0.1494665890932083,
+        0.11706996967395146,
+        0.10759014586607615,
+        0.094337534258763,
+        0.08696672707796096,
+        0.07924413030346235,
+        0.07461545079946517,
+        0.06978979592521985,
+        0.06791695470611255,
+        0.06371987988551457
+      ],
+      "tests": {
+        "near": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.93475,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.842,
+          "logit_interaction": 14.245162125229836,
+          "forward_us_per_pair": 44.53678411664441
+        },
+        "far": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.9365,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.852,
+          "logit_interaction": 13.965596299231052,
+          "forward_us_per_pair": 47.941244702087715
+        },
+        "far_no_relays": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.926,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.801,
+          "logit_interaction": 11.865062751546501
+        },
+        "extended": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.93575,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.852,
+          "logit_interaction": 14.038838971674442,
+          "forward_us_per_pair": 61.77896648296155
+        },
+        "far_transport_off": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.50075,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.0,
+          "logit_interaction": 3.2170116901397703e-07
+        },
+        "far_steps_0": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.39325,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.0,
+          "logit_interaction": 8.675456047058106e-08
+        },
+        "far_steps_1": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.45925,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.0,
+          "logit_interaction": 0.23804151511192323
+        },
+        "far_steps_2": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.5045,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.001,
+          "logit_interaction": 0.9179086078777909
+        },
+        "far_steps_3": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.56575,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.021,
+          "logit_interaction": 2.3883998520746825
+        },
+        "far_steps_4": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.718,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.207,
+          "logit_interaction": 4.735631078571081
+        },
+        "extended_steps_3": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.56125,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.014,
+          "logit_interaction": 2.3324976666644215
+        },
+        "extended_steps_4": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.71625,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.187,
+          "logit_interaction": 4.634535180784762
+        },
+        "extended_steps_6": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.92575,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.806,
+          "logit_interaction": 10.529696626231074
+        },
+        "extended_steps_8": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.93575,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.852,
+          "logit_interaction": 14.038838971674442
+        },
+        "extended_steps_12": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.92325,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.795,
+          "logit_interaction": 11.387524836927652
+        },
+        "extended_transport_off": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.50075,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.0,
+          "logit_interaction": 3.2170116901397703e-07
+        },
+        "far_geometry_only": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.86975,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.595,
+          "logit_interaction": 7.982725399151445
+        },
+        "extended_no_relays": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.92675,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.802,
+          "logit_interaction": 11.858416430443524
+        },
+        "extended_geometry_only": {
+          "left": 0.963,
+          "right": 0.9615,
+          "xor": 0.882,
+          "xor_from_parity_heads": 0.9265,
+          "all_four": 0.64,
+          "logit_interaction": 8.166335211776197
+        }
+      },
+      "elapsed_seconds": 21.706096041947603
+    },
+    {
+      "mode": "no_transport",
+      "seed": 2,
+      "parameters": 8419,
+      "train_loss": [
+        0.3046846119562785,
+        0.28355485677719117,
+        0.2606919934352239,
+        0.25173512935638426,
+        0.2483815821011861,
+        0.2470150774717331,
+        0.24580364267031352,
+        0.24468292872111003,
+        0.24392350316047667,
+        0.2428762423992157,
+        0.2420604987939199,
+        0.24215033173561096
+      ],
+      "tests": {
+        "near": {
+          "left": 0.9645,
+          "right": 0.9685,
+          "xor": 0.57225,
+          "xor_from_parity_heads": 0.9345,
+          "all_four": 0.0,
+          "logit_interaction": 9.388197213411332e-09,
+          "forward_us_per_pair": 15.108558727661148
+        },
+        "far": {
+          "left": 0.9645,
+          "right": 0.9685,
+          "xor": 0.57225,
+          "xor_from_parity_heads": 0.9345,
+          "all_four": 0.0,
+          "logit_interaction": 9.388197213411332e-09,
+          "forward_us_per_pair": 13.947756087873131
+        },
+        "far_no_relays": {
+          "left": 0.9645,
+          "right": 0.9685,
+          "xor": 0.57225,
+          "xor_from_parity_heads": 0.9345,
+          "all_four": 0.0,
+          "logit_interaction": 9.388197213411332e-09
+        },
+        "extended": {
+          "left": 0.9645,
+          "right": 0.9685,
+          "xor": 0.57225,
+          "xor_from_parity_heads": 0.9345,
+          "all_four": 0.0,
+          "logit_interaction": 9.388197213411332e-09,
+          "forward_us_per_pair": 18.459475541021675
+        },
+        "far_transport_off": {
+          "left": 0.9645,
+          "right": 0.9685,
+          "xor": 0.57225,
+          "xor_from_parity_heads": 0.9345,
+          "all_four": 0.0,
+          "logit_interaction": 9.388197213411332e-09
+        },
+        "far_steps_0": {
+          "left": 0.9645,
+          "right": 0.9685,
+          "xor": 0.43675,
+          "xor_from_parity_heads": 0.9345,
+          "all_four": 0.0,
+          "logit_interaction": 1.3221520930528641e-08
+        },
+        "far_steps_1": {
+          "left": 0.9645,
+          "right": 0.9685,
+          "xor": 0.46575,
+          "xor_from_parity_heads": 0.9345,
+          "all_four": 0.0,
+          "logit_interaction": 1.2722332030534745e-08
+        },
+        "far_steps_2": {
+          "left": 0.9645,
+          "right": 0.9685,
+          "xor": 0.49575,
+          "xor_from_parity_heads": 0.9345,
+          "all_four": 0.0,
+          "logit_interaction": 1.0482035577297211e-08
+        },
+        "far_steps_3": {
+          "left": 0.9645,
+          "right": 0.9685,
+          "xor": 0.5035,
+          "xor_from_parity_heads": 0.9345,
+          "all_four": 0.0,
+          "logit_interaction": 9.757932275533675e-09
+        },
+        "far_steps_4": {
+          "left": 0.9645,
+          "right": 0.9685,
+          "xor": 0.52375,
+          "xor_from_parity_heads": 0.9345,
+          "all_four": 0.0,
+          "logit_interaction": 9.287148714065551e-09
+        },
+        "extended_steps_3": {
+          "left": 0.9645,
+          "right": 0.9685,
+          "xor": 0.5035,
+          "xor_from_parity_heads": 0.9345,
+          "all_four": 0.0,
+          "logit_interaction": 9.757932275533675e-09
+        },
+        "extended_steps_4": {
+          "left": 0.9645,
+          "right": 0.9685,
+          "xor": 0.52375,
+          "xor_from_parity_heads": 0.9345,
+          "all_four": 0.0,
+          "logit_interaction": 9.287148714065551e-09
+        },
+        "extended_steps_6": {
+          "left": 0.9645,
+          "right": 0.9685,
+          "xor": 0.56825,
+          "xor_from_parity_heads": 0.9345,
+          "all_four": 0.0,
+          "logit_interaction": 9.458977729082107e-09
+        },
+        "extended_steps_8": {
+          "left": 0.9645,
+          "right": 0.9685,
+          "xor": 0.57225,
+          "xor_from_parity_heads": 0.9345,
+          "all_four": 0.0,
+          "logit_interaction": 9.388197213411332e-09
+        },
+        "extended_steps_12": {
+          "left": 0.9645,
+          "right": 0.9685,
+          "xor": 0.53725,
+          "xor_from_parity_heads": 0.9345,
+          "all_four": 0.0,
+          "logit_interaction": 9.140465408563615e-09
+        },
+        "extended_transport_off": {
+          "left": 0.9645,
+          "right": 0.9685,
+          "xor": 0.57225,
+          "xor_from_parity_heads": 0.9345,
+          "all_four": 0.0,
+          "logit_interaction": 9.388197213411332e-09
+        },
+        "extended_no_relays": {
+          "left": 0.9645,
+          "right": 0.9685,
+          "xor": 0.57225,
+          "xor_from_parity_heads": 0.9345,
+          "all_four": 0.0,
+          "logit_interaction": 9.388197213411332e-09
+        }
+      },
+      "elapsed_seconds": 7.614396249875426
+    }
+  ],
+  "summary": {
+    "local_distance": {
+      "parameters": 8419,
+      "tests": {
+        "near": {
+          "left": {
+            "mean": 0.9558333333333333,
+            "sd": 0.00838649708360609
+          },
+          "right": {
+            "mean": 0.9506666666666667,
+            "sd": 0.01373256470340966
+          },
+          "xor": {
+            "mean": 0.6022500000000001,
+            "sd": 0.020357738086536046
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9103333333333333,
+            "sd": 0.020033305601755643
+          },
+          "all_four": {
+            "mean": 0.06533333333333333,
+            "sd": 0.02589079630550852
+          },
+          "logit_interaction": {
+            "mean": 0.891281613835444,
+            "sd": 0.6565950526764849
+          },
+          "forward_us_per_pair": {
+            "mean": 20.284936908865348,
+            "sd": 0.8142476685898472
+          }
+        },
+        "far": {
+          "left": {
+            "mean": 0.9558333333333333,
+            "sd": 0.00838649708360609
+          },
+          "right": {
+            "mean": 0.9506666666666667,
+            "sd": 0.01373256470340966
+          },
+          "xor": {
+            "mean": 0.7998333333333334,
+            "sd": 0.10720142645195228
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9103333333333333,
+            "sd": 0.020033305601755643
+          },
+          "all_four": {
+            "mean": 0.5173333333333333,
+            "sd": 0.3328878690089702
+          },
+          "logit_interaction": {
+            "mean": 7.416431797424331,
+            "sd": 5.715193825788972
+          },
+          "forward_us_per_pair": {
+            "mean": 20.6094300665427,
+            "sd": 1.1327294453022054
+          }
+        },
+        "far_no_relays": {
+          "left": {
+            "mean": 0.9558333333333333,
+            "sd": 0.00838649708360609
+          },
+          "right": {
+            "mean": 0.9506666666666667,
+            "sd": 0.01373256470340966
+          },
+          "xor": {
+            "mean": 0.4915833333333333,
+            "sd": 0.01058398948097237
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9103333333333333,
+            "sd": 0.020033305601755643
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 2.991243576010068e-07,
+            "sd": 2.2586933917720203e-07
+          }
+        },
+        "extended": {
+          "left": {
+            "mean": 0.9558333333333333,
+            "sd": 0.00838649708360609
+          },
+          "right": {
+            "mean": 0.9506666666666667,
+            "sd": 0.01373256470340966
+          },
+          "xor": {
+            "mean": 0.7756666666666667,
+            "sd": 0.10081738854648703
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9103333333333333,
+            "sd": 0.020033305601755643
+          },
+          "all_four": {
+            "mean": 0.44266666666666665,
+            "sd": 0.30432274534338266
+          },
+          "logit_interaction": {
+            "mean": 1.7634988338301578,
+            "sd": 1.3433440433952513
+          },
+          "forward_us_per_pair": {
+            "mean": 25.91221952267612,
+            "sd": 0.6919420823304677
+          }
+        },
+        "far_transport_off": {
+          "left": {
+            "mean": 0.9558333333333333,
+            "sd": 0.00838649708360609
+          },
+          "right": {
+            "mean": 0.9506666666666667,
+            "sd": 0.01373256470340966
+          },
+          "xor": {
+            "mean": 0.4915833333333333,
+            "sd": 0.01058398948097237
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9103333333333333,
+            "sd": 0.020033305601755643
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 2.991243576010068e-07,
+            "sd": 2.2586933917720203e-07
+          }
+        },
+        "far_steps_0": {
+          "left": {
+            "mean": 0.9558333333333333,
+            "sd": 0.00838649708360609
+          },
+          "right": {
+            "mean": 0.9506666666666667,
+            "sd": 0.01373256470340966
+          },
+          "xor": {
+            "mean": 0.5335833333333333,
+            "sd": 0.08180935663683787
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9103333333333333,
+            "sd": 0.020033305601755643
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 8.533832927544911e-08,
+            "sd": 5.2301897041586245e-08
+          }
+        },
+        "far_steps_1": {
+          "left": {
+            "mean": 0.9558333333333333,
+            "sd": 0.00838649708360609
+          },
+          "right": {
+            "mean": 0.9506666666666667,
+            "sd": 0.01373256470340966
+          },
+          "xor": {
+            "mean": 0.5000833333333333,
+            "sd": 0.017303058496500944
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9103333333333333,
+            "sd": 0.020033305601755643
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 9.861402213573457e-08,
+            "sd": 6.45777736290795e-08
+          }
+        },
+        "far_steps_2": {
+          "left": {
+            "mean": 0.9558333333333333,
+            "sd": 0.00838649708360609
+          },
+          "right": {
+            "mean": 0.9506666666666667,
+            "sd": 0.01373256470340966
+          },
+          "xor": {
+            "mean": 0.5303333333333333,
+            "sd": 0.021769148658901047
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9103333333333333,
+            "sd": 0.020033305601755643
+          },
+          "all_four": {
+            "mean": 0.002,
+            "sd": 0.0026457513110645908
+          },
+          "logit_interaction": {
+            "mean": 0.27853495222950975,
+            "sd": 0.21342503473621285
+          }
+        },
+        "far_steps_3": {
+          "left": {
+            "mean": 0.9558333333333333,
+            "sd": 0.00838649708360609
+          },
+          "right": {
+            "mean": 0.9506666666666667,
+            "sd": 0.01373256470340966
+          },
+          "xor": {
+            "mean": 0.6675,
+            "sd": 0.09437028133898934
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9103333333333333,
+            "sd": 0.020033305601755643
+          },
+          "all_four": {
+            "mean": 0.141,
+            "sd": 0.15069173832695673
+          },
+          "logit_interaction": {
+            "mean": 1.0145393675503631,
+            "sd": 0.7619953867234162
+          }
+        },
+        "far_steps_4": {
+          "left": {
+            "mean": 0.9558333333333333,
+            "sd": 0.00838649708360609
+          },
+          "right": {
+            "mean": 0.9506666666666667,
+            "sd": 0.01373256470340966
+          },
+          "xor": {
+            "mean": 0.76575,
+            "sd": 0.12827631309014145
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9103333333333333,
+            "sd": 0.020033305601755643
+          },
+          "all_four": {
+            "mean": 0.4013333333333333,
+            "sd": 0.31316821890692126
+          },
+          "logit_interaction": {
+            "mean": 2.0349593516259143,
+            "sd": 1.5181523810165778
+          }
+        },
+        "extended_steps_3": {
+          "left": {
+            "mean": 0.9558333333333333,
+            "sd": 0.00838649708360609
+          },
+          "right": {
+            "mean": 0.9506666666666667,
+            "sd": 0.01373256470340966
+          },
+          "xor": {
+            "mean": 0.48674999999999996,
+            "sd": 0.03238151478853328
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9103333333333333,
+            "sd": 0.020033305601755643
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 1.7001728216807047e-07,
+            "sd": 1.2165943283087055e-07
+          }
+        },
+        "extended_steps_4": {
+          "left": {
+            "mean": 0.9558333333333333,
+            "sd": 0.00838649708360609
+          },
+          "right": {
+            "mean": 0.9506666666666667,
+            "sd": 0.01373256470340966
+          },
+          "xor": {
+            "mean": 0.5,
+            "sd": 0.013892443989449816
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9103333333333333,
+            "sd": 0.020033305601755643
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 0.06608586494221041,
+            "sd": 0.05040565584883007
+          }
+        },
+        "extended_steps_6": {
+          "left": {
+            "mean": 0.9558333333333333,
+            "sd": 0.00838649708360609
+          },
+          "right": {
+            "mean": 0.9506666666666667,
+            "sd": 0.01373256470340966
+          },
+          "xor": {
+            "mean": 0.6019166666666667,
+            "sd": 0.10314502330860821
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9103333333333333,
+            "sd": 0.020033305601755643
+          },
+          "all_four": {
+            "mean": 0.09833333333333334,
+            "sd": 0.15651304524969584
+          },
+          "logit_interaction": {
+            "mean": 0.6330801330211883,
+            "sd": 0.4795780566913948
+          }
+        },
+        "extended_steps_8": {
+          "left": {
+            "mean": 0.9558333333333333,
+            "sd": 0.00838649708360609
+          },
+          "right": {
+            "mean": 0.9506666666666667,
+            "sd": 0.01373256470340966
+          },
+          "xor": {
+            "mean": 0.7756666666666667,
+            "sd": 0.10081738854648703
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9103333333333333,
+            "sd": 0.020033305601755643
+          },
+          "all_four": {
+            "mean": 0.44266666666666665,
+            "sd": 0.30432274534338266
+          },
+          "logit_interaction": {
+            "mean": 1.7634988338301578,
+            "sd": 1.3433440433952513
+          }
+        },
+        "extended_steps_12": {
+          "left": {
+            "mean": 0.9558333333333333,
+            "sd": 0.00838649708360609
+          },
+          "right": {
+            "mean": 0.9506666666666667,
+            "sd": 0.01373256470340966
+          },
+          "xor": {
+            "mean": 0.8315,
+            "sd": 0.05269309727089499
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9103333333333333,
+            "sd": 0.020033305601755643
+          },
+          "all_four": {
+            "mean": 0.578,
+            "sd": 0.25742377512576414
+          },
+          "logit_interaction": {
+            "mean": 4.710462863015632,
+            "sd": 3.644871613330775
+          }
+        },
+        "extended_transport_off": {
+          "left": {
+            "mean": 0.9558333333333333,
+            "sd": 0.00838649708360609
+          },
+          "right": {
+            "mean": 0.9506666666666667,
+            "sd": 0.01373256470340966
+          },
+          "xor": {
+            "mean": 0.4915833333333333,
+            "sd": 0.01058398948097237
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9103333333333333,
+            "sd": 0.020033305601755643
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 2.991243576010068e-07,
+            "sd": 2.2586933917720203e-07
+          }
+        },
+        "extended_no_relays": {
+          "left": {
+            "mean": 0.9558333333333333,
+            "sd": 0.00838649708360609
+          },
+          "right": {
+            "mean": 0.9506666666666667,
+            "sd": 0.01373256470340966
+          },
+          "xor": {
+            "mean": 0.4915833333333333,
+            "sd": 0.01058398948097237
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9103333333333333,
+            "sd": 0.020033305601755643
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 2.991243576010068e-07,
+            "sd": 2.2586933917720203e-07
+          }
+        }
+      }
+    },
+    "local_attention": {
+      "parameters": 8419,
+      "tests": {
+        "near": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.6586666666666667,
+            "sd": 0.029143323992525883
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.12,
+            "sd": 0.03732291521304305
+          },
+          "logit_interaction": {
+            "mean": 5.544424339001377,
+            "sd": 0.06746479666147506
+          },
+          "forward_us_per_pair": {
+            "mean": 33.10020717132526,
+            "sd": 2.6081564510290325
+          }
+        },
+        "far": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.8694166666666666,
+            "sd": 0.02474158105969246
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.609,
+            "sd": 0.09170059977993598
+          },
+          "logit_interaction": {
+            "mean": 11.074326889360945,
+            "sd": 1.2887697886064147
+          },
+          "forward_us_per_pair": {
+            "mean": 34.145940541444965,
+            "sd": 3.1344790640402884
+          }
+        },
+        "far_no_relays": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.4990833333333333,
+            "sd": 0.0025041632002194398
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 3.499537706375122e-07,
+            "sd": 4.04828021771302e-08
+          }
+        },
+        "extended": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.9164166666666667,
+            "sd": 0.01753805386390787
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.8133333333333334,
+            "sd": 0.03572580766523454
+          },
+          "logit_interaction": {
+            "mean": 12.767020782699188,
+            "sd": 1.1820473219357819
+          },
+          "forward_us_per_pair": {
+            "mean": 46.16232642244237,
+            "sd": 4.269254035248298
+          }
+        },
+        "far_transport_off": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.4990833333333333,
+            "sd": 0.0025041632002194398
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 3.485331932703654e-07,
+            "sd": 3.6641626122562105e-08
+          }
+        },
+        "far_steps_0": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.5109166666666667,
+            "sd": 0.02064178609842984
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 8.065874377886454e-08,
+            "sd": 6.9265462991452436e-09
+          }
+        },
+        "far_steps_1": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.517,
+            "sd": 0.005528336096873974
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 1.0391573111216227e-07,
+            "sd": 7.3580371318292175e-09
+          }
+        },
+        "far_steps_2": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.6695,
+            "sd": 0.019272713872208025
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.10833333333333334,
+            "sd": 0.02608320021265285
+          },
+          "logit_interaction": {
+            "mean": 1.7381109344934424,
+            "sd": 0.170560399683901
+          }
+        },
+        "far_steps_3": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.8400833333333333,
+            "sd": 0.010692676621563636
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.5306666666666666,
+            "sd": 0.04186088070422469
+          },
+          "logit_interaction": {
+            "mean": 4.305649505349497,
+            "sd": 0.32244352499966816
+          }
+        },
+        "far_steps_4": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.887,
+            "sd": 0.01751427988813699
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.6993333333333334,
+            "sd": 0.05707305260219863
+          },
+          "logit_interaction": {
+            "mean": 6.890918788872659,
+            "sd": 0.34001517998265784
+          }
+        },
+        "extended_steps_3": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.4841666666666667,
+            "sd": 0.0018763883748662718
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 1.8244733413060506e-07,
+            "sd": 1.1231488508616689e-08
+          }
+        },
+        "extended_steps_4": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.5140833333333333,
+            "sd": 0.003125833222251831
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.003,
+            "sd": 0.002
+          },
+          "logit_interaction": {
+            "mean": 1.2251551498447855,
+            "sd": 0.06069016841689376
+          }
+        },
+        "extended_steps_6": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.8938333333333334,
+            "sd": 0.022167449860850733
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.7366666666666667,
+            "sd": 0.05205125678918168
+          },
+          "logit_interaction": {
+            "mean": 6.817392292591433,
+            "sd": 1.0093987100999207
+          }
+        },
+        "extended_steps_8": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.9164166666666667,
+            "sd": 0.01753805386390787
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.8133333333333334,
+            "sd": 0.03572580766523454
+          },
+          "logit_interaction": {
+            "mean": 12.767020782699188,
+            "sd": 1.1820473219357819
+          }
+        },
+        "extended_steps_12": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.9075833333333333,
+            "sd": 0.010637003024035164
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.7526666666666667,
+            "sd": 0.047374395334751636
+          },
+          "logit_interaction": {
+            "mean": 18.152857348889114,
+            "sd": 2.8500267019917107
+          }
+        },
+        "extended_transport_off": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.4990833333333333,
+            "sd": 0.0025041632002194398
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 3.485331932703654e-07,
+            "sd": 3.6641626122562105e-08
+          }
+        },
+        "far_geometry_only": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.9015833333333334,
+            "sd": 0.015500672028442308
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.7576666666666666,
+            "sd": 0.052937069557478636
+          },
+          "logit_interaction": {
+            "mean": 8.112210349890093,
+            "sd": 0.5304289792004818
+          }
+        },
+        "extended_no_relays": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.4990833333333333,
+            "sd": 0.0025041632002194398
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 3.499537706375122e-07,
+            "sd": 4.04828021771302e-08
+          }
+        },
+        "extended_geometry_only": {
+          "left": {
+            "mean": 0.9586666666666667,
+            "sd": 0.004252450274057706
+          },
+          "right": {
+            "mean": 0.9565,
+            "sd": 0.001802775637732027
+          },
+          "xor": {
+            "mean": 0.4995833333333333,
+            "sd": 0.002696448281227228
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9186666666666666,
+            "sd": 0.005484827557301481
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 1.124040544807911,
+            "sd": 0.11641059451795704
+          }
+        }
+      }
+    },
+    "local_flow": {
+      "parameters": 8419,
+      "tests": {
+        "near": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.6695,
+            "sd": 0.007403546447480446
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.129,
+            "sd": 0.005291502622129186
+          },
+          "logit_interaction": {
+            "mean": 5.432699245167896,
+            "sd": 0.38014525825416545
+          },
+          "forward_us_per_pair": {
+            "mean": 38.09505021005558,
+            "sd": 2.4998567638782987
+          }
+        },
+        "far": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.8638333333333333,
+            "sd": 0.016882560034939438
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.5906666666666667,
+            "sd": 0.06612362159873984
+          },
+          "logit_interaction": {
+            "mean": 10.663883355764051,
+            "sd": 1.4516674249495296
+          },
+          "forward_us_per_pair": {
+            "mean": 39.9444397771731,
+            "sd": 0.19588320724475308
+          }
+        },
+        "far_no_relays": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.4999166666666666,
+            "sd": 0.001010362971081798
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 4.567947859565417e-07,
+            "sd": 1.159518037748289e-07
+          }
+        },
+        "extended": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.9165,
+            "sd": 0.009437293044088456
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.8146666666666667,
+            "sd": 0.017243356208503372
+          },
+          "logit_interaction": {
+            "mean": 11.87070952396964,
+            "sd": 1.566174954980527
+          },
+          "forward_us_per_pair": {
+            "mean": 47.148438170552254,
+            "sd": 3.039325005496028
+          }
+        },
+        "far_transport_off": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.4999166666666666,
+            "sd": 0.001010362971081798
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 4.5901009192069373e-07,
+            "sd": 1.2144130153548903e-07
+          }
+        },
+        "far_steps_0": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.5385,
+            "sd": 0.07189097648523077
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 1.0026401529709498e-07,
+            "sd": 2.7657091903121722e-08
+          }
+        },
+        "far_steps_1": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.5151666666666667,
+            "sd": 0.040728010426895826
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 1.3316453744967778e-07,
+            "sd": 2.2923055180948314e-08
+          }
+        },
+        "far_steps_2": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.6428333333333334,
+            "sd": 0.12486601152168403
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.09666666666666666,
+            "sd": 0.08339264555902597
+          },
+          "logit_interaction": {
+            "mean": 1.6092833944198985,
+            "sd": 0.5437755280460645
+          }
+        },
+        "far_steps_3": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.8171666666666667,
+            "sd": 0.05131601439446889
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.467,
+            "sd": 0.09053728513711909
+          },
+          "logit_interaction": {
+            "mean": 4.036762157682019,
+            "sd": 0.26839477119303656
+          }
+        },
+        "far_steps_4": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.8849166666666667,
+            "sd": 0.018493805269152494
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.6910000000000001,
+            "sd": 0.02666458325194673
+          },
+          "logit_interaction": {
+            "mean": 6.674984822483733,
+            "sd": 0.43153780937868264
+          }
+        },
+        "extended_steps_3": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.4855833333333333,
+            "sd": 0.014431591503827087
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 2.250615507364273e-07,
+            "sd": 1.2538366318256664e-08
+          }
+        },
+        "extended_steps_4": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.5166666666666666,
+            "sd": 0.03387507687568152
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.0023333333333333335,
+            "sd": 0.0032145502536643183
+          },
+          "logit_interaction": {
+            "mean": 1.1497923527651777,
+            "sd": 0.19142737728667228
+          }
+        },
+        "extended_steps_6": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.8923333333333333,
+            "sd": 0.020433326536159823
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.7193333333333334,
+            "sd": 0.04110150037812891
+          },
+          "logit_interaction": {
+            "mean": 6.2849661526915925,
+            "sd": 0.5491189959835175
+          }
+        },
+        "extended_steps_8": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.9165,
+            "sd": 0.009437293044088456
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.8146666666666667,
+            "sd": 0.017243356208503372
+          },
+          "logit_interaction": {
+            "mean": 11.87070952396964,
+            "sd": 1.566174954980527
+          }
+        },
+        "extended_steps_12": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.9027499999999999,
+            "sd": 0.0036827299656640414
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.736,
+            "sd": 0.03132091952673168
+          },
+          "logit_interaction": {
+            "mean": 16.614910280920256,
+            "sd": 2.160116712468752
+          }
+        },
+        "extended_transport_off": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.4999166666666666,
+            "sd": 0.001010362971081798
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 4.5901009192069373e-07,
+            "sd": 1.2144130153548903e-07
+          }
+        },
+        "far_geometry_only": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.6899166666666666,
+            "sd": 0.08064944719794014
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.15066666666666667,
+            "sd": 0.1918471613898244
+          },
+          "logit_interaction": {
+            "mean": 5.115486568868781,
+            "sd": 1.2464608228732925
+          }
+        },
+        "far_positions_frozen": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.8693333333333333,
+            "sd": 0.014427260077136413
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.611,
+            "sd": 0.057558665724632634
+          },
+          "logit_interaction": {
+            "mean": 10.9856577835707,
+            "sd": 1.4458110124984702
+          }
+        },
+        "extended_no_relays": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.4999166666666666,
+            "sd": 0.001010362971081798
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 4.567947859565417e-07,
+            "sd": 1.159518037748289e-07
+          }
+        },
+        "extended_geometry_only": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.5001666666666666,
+            "sd": 0.002096624270901482
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 1.0767759631661078,
+            "sd": 0.08829628648651887
+          }
+        },
+        "extended_positions_frozen": {
+          "left": {
+            "mean": 0.9546666666666667,
+            "sd": 0.0037859388972001857
+          },
+          "right": {
+            "mean": 0.9528333333333333,
+            "sd": 0.004252450274057667
+          },
+          "xor": {
+            "mean": 0.9166666666666666,
+            "sd": 0.009421827494352343
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9113333333333333,
+            "sd": 0.005965176722724463
+          },
+          "all_four": {
+            "mean": 0.8146666666666667,
+            "sd": 0.016653327995729016
+          },
+          "logit_interaction": {
+            "mean": 11.565894772434918,
+            "sd": 1.5628752852202092
+          }
+        }
+      }
+    },
+    "global_attention": {
+      "parameters": 8419,
+      "tests": {
+        "near": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.93075,
+            "sd": 0.006289872812704573
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.831,
+            "sd": 0.01992485884517123
+          },
+          "logit_interaction": {
+            "mean": 14.538689271390439,
+            "sd": 0.9569746002769559
+          },
+          "forward_us_per_pair": {
+            "mean": 38.66802217089571,
+            "sd": 5.333111343957052
+          }
+        },
+        "far": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.93225,
+            "sd": 0.005910795208768444
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.839,
+            "sd": 0.019974984355438197
+          },
+          "logit_interaction": {
+            "mean": 14.569335029682765,
+            "sd": 0.985833597617078
+          },
+          "forward_us_per_pair": {
+            "mean": 39.93706559413113,
+            "sd": 7.223694395349624
+          }
+        },
+        "far_no_relays": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.92725,
+            "sd": 0.0033071891388307727
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.8143333333333334,
+            "sd": 0.014047538337136945
+          },
+          "logit_interaction": {
+            "mean": 13.437800891514867,
+            "sd": 1.5662762820833598
+          }
+        },
+        "extended": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.9316666666666666,
+            "sd": 0.006433959382319201
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.8376666666666667,
+            "sd": 0.022278539748675885
+          },
+          "logit_interaction": {
+            "mean": 14.458708781347921,
+            "sd": 0.799898353888312
+          },
+          "forward_us_per_pair": {
+            "mean": 51.2052926448329,
+            "sd": 9.2130227947543
+          }
+        },
+        "far_transport_off": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.4999166666666667,
+            "sd": 0.0008779711460710756
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 3.1893576184908546e-07,
+            "sd": 4.050330444276205e-08
+          }
+        },
+        "far_steps_0": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.45558333333333334,
+            "sd": 0.05558458269460457
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 7.297595342000325e-08,
+            "sd": 2.0166382511135837e-08
+          }
+        },
+        "far_steps_1": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.4835,
+            "sd": 0.02100446381129498
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 0.1892120720955233,
+            "sd": 0.04417311322092081
+          }
+        },
+        "far_steps_2": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.4988333333333333,
+            "sd": 0.006331139971074174
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.0003333333333333333,
+            "sd": 0.0005773502691896258
+          },
+          "logit_interaction": {
+            "mean": 0.7436172917919854,
+            "sd": 0.17538993127109898
+          }
+        },
+        "far_steps_3": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.5280833333333333,
+            "sd": 0.034505736238100077
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.009000000000000001,
+            "sd": 0.01044030650891055
+          },
+          "logit_interaction": {
+            "mean": 2.014082731122772,
+            "sd": 0.46903009523028866
+          }
+        },
+        "far_steps_4": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.6486666666666667,
+            "sd": 0.09298566197717435
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.13366666666666666,
+            "sd": 0.10214368964029708
+          },
+          "logit_interaction": {
+            "mean": 4.191921137943863,
+            "sd": 0.7626801035854036
+          }
+        },
+        "extended_steps_3": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.5269166666666667,
+            "sd": 0.03092463958291729
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.007333333333333333,
+            "sd": 0.005773502691896258
+          },
+          "logit_interaction": {
+            "mean": 2.0281709466949103,
+            "sd": 0.36089174084793846
+          }
+        },
+        "extended_steps_4": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.6466666666666667,
+            "sd": 0.08547965157470715
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.11666666666666667,
+            "sd": 0.0865582655402321
+          },
+          "logit_interaction": {
+            "mean": 4.157623289393882,
+            "sd": 0.623287707874623
+          }
+        },
+        "extended_steps_6": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.9153333333333333,
+            "sd": 0.014714646898017405
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.774,
+            "sd": 0.055425625842204125
+          },
+          "logit_interaction": {
+            "mean": 10.043213973851254,
+            "sd": 0.5280051312287026
+          }
+        },
+        "extended_steps_8": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.9316666666666666,
+            "sd": 0.006433959382319201
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.8376666666666667,
+            "sd": 0.022278539748675885
+          },
+          "logit_interaction": {
+            "mean": 14.458708781347921,
+            "sd": 0.799898353888312
+          }
+        },
+        "extended_steps_12": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.9271666666666667,
+            "sd": 0.009501096427956754
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.8123333333333334,
+            "sd": 0.03177000681985025
+          },
+          "logit_interaction": {
+            "mean": 14.311180446278303,
+            "sd": 4.692733583692485
+          }
+        },
+        "extended_transport_off": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.4999166666666667,
+            "sd": 0.0008779711460710756
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 3.1893576184908546e-07,
+            "sd": 4.050330444276205e-08
+          }
+        },
+        "far_geometry_only": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.894,
+            "sd": 0.021402394725824486
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.6873333333333334,
+            "sd": 0.08455964364478682
+          },
+          "logit_interaction": {
+            "mean": 10.188161411145082,
+            "sd": 1.9701654731942029
+          }
+        },
+        "extended_no_relays": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.9276666666666666,
+            "sd": 0.003467107343785805
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.8146666666666667,
+            "sd": 0.013576941236277494
+          },
+          "logit_interaction": {
+            "mean": 13.41942838459462,
+            "sd": 1.551066790847469
+          }
+        },
+        "extended_geometry_only": {
+          "left": {
+            "mean": 0.9615,
+            "sd": 0.0015000000000000013
+          },
+          "right": {
+            "mean": 0.9626666666666667,
+            "sd": 0.0010408329997330585
+          },
+          "xor": {
+            "mean": 0.9015833333333333,
+            "sd": 0.017092274083144496
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9255,
+            "sd": 0.001732050807568879
+          },
+          "all_four": {
+            "mean": 0.7146666666666667,
+            "sd": 0.06798774399355617
+          },
+          "logit_interaction": {
+            "mean": 10.31115981901313,
+            "sd": 1.9193631639317275
+          }
+        }
+      }
+    },
+    "no_transport": {
+      "parameters": 8419,
+      "tests": {
+        "near": {
+          "left": {
+            "mean": 0.9665,
+            "sd": 0.0020000000000000018
+          },
+          "right": {
+            "mean": 0.9666666666666667,
+            "sd": 0.0023629078131263376
+          },
+          "xor": {
+            "mean": 0.52775,
+            "sd": 0.03861913385874936
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9341666666666667,
+            "sd": 0.0002886751345947811
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 8.854238937298457e-09,
+            "sd": 3.006231311012531e-09
+          },
+          "forward_us_per_pair": {
+            "mean": 16.83545027238627,
+            "sd": 6.954054504918849
+          }
+        },
+        "far": {
+          "left": {
+            "mean": 0.9665,
+            "sd": 0.0020000000000000018
+          },
+          "right": {
+            "mean": 0.9666666666666667,
+            "sd": 0.0023629078131263376
+          },
+          "xor": {
+            "mean": 0.52775,
+            "sd": 0.03861913385874936
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9341666666666667,
+            "sd": 0.0002886751345947811
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 8.854238937298457e-09,
+            "sd": 3.006231311012531e-09
+          },
+          "forward_us_per_pair": {
+            "mean": 12.78862934365558,
+            "sd": 1.8673841528457253
+          }
+        },
+        "far_no_relays": {
+          "left": {
+            "mean": 0.9665,
+            "sd": 0.0020000000000000018
+          },
+          "right": {
+            "mean": 0.9666666666666667,
+            "sd": 0.0023629078131263376
+          },
+          "xor": {
+            "mean": 0.52775,
+            "sd": 0.03861913385874936
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9341666666666667,
+            "sd": 0.0002886751345947811
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 8.854238937298457e-09,
+            "sd": 3.006231311012531e-09
+          }
+        },
+        "extended": {
+          "left": {
+            "mean": 0.9665,
+            "sd": 0.0020000000000000018
+          },
+          "right": {
+            "mean": 0.9666666666666667,
+            "sd": 0.0023629078131263376
+          },
+          "xor": {
+            "mean": 0.52775,
+            "sd": 0.03861913385874936
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9341666666666667,
+            "sd": 0.0002886751345947811
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 8.854238937298457e-09,
+            "sd": 3.006231311012531e-09
+          },
+          "forward_us_per_pair": {
+            "mean": 15.69102945116659,
+            "sd": 2.409020513110478
+          }
+        },
+        "far_transport_off": {
+          "left": {
+            "mean": 0.9665,
+            "sd": 0.0020000000000000018
+          },
+          "right": {
+            "mean": 0.9666666666666667,
+            "sd": 0.0023629078131263376
+          },
+          "xor": {
+            "mean": 0.52775,
+            "sd": 0.03861913385874936
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9341666666666667,
+            "sd": 0.0002886751345947811
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 8.854238937298457e-09,
+            "sd": 3.006231311012531e-09
+          }
+        },
+        "far_steps_0": {
+          "left": {
+            "mean": 0.9665,
+            "sd": 0.0020000000000000018
+          },
+          "right": {
+            "mean": 0.9666666666666667,
+            "sd": 0.0023629078131263376
+          },
+          "xor": {
+            "mean": 0.503,
+            "sd": 0.06675561774113098
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9341666666666667,
+            "sd": 0.0002886751345947811
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 1.2157950550317765e-08,
+            "sd": 1.1254960102864929e-09
+          }
+        },
+        "far_steps_1": {
+          "left": {
+            "mean": 0.9665,
+            "sd": 0.0020000000000000018
+          },
+          "right": {
+            "mean": 0.9666666666666667,
+            "sd": 0.0023629078131263376
+          },
+          "xor": {
+            "mean": 0.5193333333333333,
+            "sd": 0.0692298406276754
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9341666666666667,
+            "sd": 0.0002886751345947811
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 1.1203034470478694e-08,
+            "sd": 2.21742968351589e-09
+          }
+        },
+        "far_steps_2": {
+          "left": {
+            "mean": 0.9665,
+            "sd": 0.0020000000000000018
+          },
+          "right": {
+            "mean": 0.9666666666666667,
+            "sd": 0.0023629078131263376
+          },
+          "xor": {
+            "mean": 0.5121666666666667,
+            "sd": 0.01480357501866804
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9341666666666667,
+            "sd": 0.0002886751345947811
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 9.954596559206644e-09,
+            "sd": 2.096026718492252e-09
+          }
+        },
+        "far_steps_3": {
+          "left": {
+            "mean": 0.9665,
+            "sd": 0.0020000000000000018
+          },
+          "right": {
+            "mean": 0.9666666666666667,
+            "sd": 0.0023629078131263376
+          },
+          "xor": {
+            "mean": 0.51275,
+            "sd": 0.022126059296675514
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9341666666666667,
+            "sd": 0.0002886751345947811
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 9.630341082811356e-09,
+            "sd": 2.5393279398071194e-09
+          }
+        },
+        "far_steps_4": {
+          "left": {
+            "mean": 0.9665,
+            "sd": 0.0020000000000000018
+          },
+          "right": {
+            "mean": 0.9666666666666667,
+            "sd": 0.0023629078131263376
+          },
+          "xor": {
+            "mean": 0.5231666666666667,
+            "sd": 0.011386212422633522
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9341666666666667,
+            "sd": 0.0002886751345947811
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 9.329679111639659e-09,
+            "sd": 2.605635240885889e-09
+          }
+        },
+        "extended_steps_3": {
+          "left": {
+            "mean": 0.9665,
+            "sd": 0.0020000000000000018
+          },
+          "right": {
+            "mean": 0.9666666666666667,
+            "sd": 0.0023629078131263376
+          },
+          "xor": {
+            "mean": 0.51275,
+            "sd": 0.022126059296675514
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9341666666666667,
+            "sd": 0.0002886751345947811
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 9.630341082811356e-09,
+            "sd": 2.5393279398071194e-09
+          }
+        },
+        "extended_steps_4": {
+          "left": {
+            "mean": 0.9665,
+            "sd": 0.0020000000000000018
+          },
+          "right": {
+            "mean": 0.9666666666666667,
+            "sd": 0.0023629078131263376
+          },
+          "xor": {
+            "mean": 0.5231666666666667,
+            "sd": 0.011386212422633522
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9341666666666667,
+            "sd": 0.0002886751345947811
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 9.329679111639659e-09,
+            "sd": 2.605635240885889e-09
+          }
+        },
+        "extended_steps_6": {
+          "left": {
+            "mean": 0.9665,
+            "sd": 0.0020000000000000018
+          },
+          "right": {
+            "mean": 0.9666666666666667,
+            "sd": 0.0023629078131263376
+          },
+          "xor": {
+            "mean": 0.5255833333333333,
+            "sd": 0.03695802799573235
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9341666666666667,
+            "sd": 0.0002886751345947811
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 9.018151710430781e-09,
+            "sd": 2.9283897220507628e-09
+          }
+        },
+        "extended_steps_8": {
+          "left": {
+            "mean": 0.9665,
+            "sd": 0.0020000000000000018
+          },
+          "right": {
+            "mean": 0.9666666666666667,
+            "sd": 0.0023629078131263376
+          },
+          "xor": {
+            "mean": 0.52775,
+            "sd": 0.03861913385874936
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9341666666666667,
+            "sd": 0.0002886751345947811
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 8.854238937298457e-09,
+            "sd": 3.006231311012531e-09
+          }
+        },
+        "extended_steps_12": {
+          "left": {
+            "mean": 0.9665,
+            "sd": 0.0020000000000000018
+          },
+          "right": {
+            "mean": 0.9666666666666667,
+            "sd": 0.0023629078131263376
+          },
+          "xor": {
+            "mean": 0.5153333333333333,
+            "sd": 0.019944192972726
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9341666666666667,
+            "sd": 0.0002886751345947811
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 8.146433780590693e-09,
+            "sd": 2.378281422476371e-09
+          }
+        },
+        "extended_transport_off": {
+          "left": {
+            "mean": 0.9665,
+            "sd": 0.0020000000000000018
+          },
+          "right": {
+            "mean": 0.9666666666666667,
+            "sd": 0.0023629078131263376
+          },
+          "xor": {
+            "mean": 0.52775,
+            "sd": 0.03861913385874936
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9341666666666667,
+            "sd": 0.0002886751345947811
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 8.854238937298457e-09,
+            "sd": 3.006231311012531e-09
+          }
+        },
+        "extended_no_relays": {
+          "left": {
+            "mean": 0.9665,
+            "sd": 0.0020000000000000018
+          },
+          "right": {
+            "mean": 0.9666666666666667,
+            "sd": 0.0023629078131263376
+          },
+          "xor": {
+            "mean": 0.52775,
+            "sd": 0.03861913385874936
+          },
+          "xor_from_parity_heads": {
+            "mean": 0.9341666666666667,
+            "sd": 0.0002886751345947811
+          },
+          "all_four": {
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "logit_interaction": {
+            "mean": 8.854238937298457e-09,
+            "sd": 3.006231311012531e-09
+          }
+        }
+      }
+    }
+  }
+}

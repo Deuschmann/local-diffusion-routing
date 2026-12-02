@@ -1,0 +1,386 @@
+{
+  "dense_accuracy": 0.9023333333333333,
+  "dense_backbone_parameters": 306954,
+  "routes": {
+    "one": {
+      "0.1": {
+        "accuracy": 0.6663333333333333,
+        "dense_agreement": 0.678,
+        "region_fraction": 0.099828125,
+        "executed_rows": 19167,
+        "validation_budget_feasible": true,
+        "rows_by_round": [
+          6.389
+        ],
+        "no_region": 0.004333333333333333,
+        "p95_regions": 10.0,
+        "frozen_region_audit": {
+          "executed_rows": 220,
+          "full_rows": 2048,
+          "max_logit_error": 0.0,
+          "fractional_gate_share": 0.05454545454545454
+        },
+        "timing": [
+          {
+            "batch": 1,
+            "sparse_ms": 0.20925000000004967,
+            "dense_ms": 0.17837499999995288,
+            "sparse_p95_ms": 0.24366689999995028,
+            "dense_p95_ms": 0.18918749999994322,
+            "paired_batches": 24
+          },
+          {
+            "batch": 32,
+            "sparse_ms": 0.8409794999999498,
+            "dense_ms": 3.126270500000028,
+            "sparse_p95_ms": 1.0010277499999498,
+            "dense_p95_ms": 3.5833607500000197,
+            "paired_batches": 24
+          }
+        ]
+      },
+      "0.2": {
+        "accuracy": 0.8423333333333334,
+        "dense_agreement": 0.8703333333333333,
+        "region_fraction": 0.20005729166666666,
+        "executed_rows": 38411,
+        "validation_budget_feasible": true,
+        "rows_by_round": [
+          12.803666666666667
+        ],
+        "no_region": 0.0,
+        "p95_regions": 18.0,
+        "frozen_region_audit": {
+          "executed_rows": 433,
+          "full_rows": 2048,
+          "max_logit_error": 0.0,
+          "fractional_gate_share": 0.009237875288683603
+        },
+        "timing": [
+          {
+            "batch": 1,
+            "sparse_ms": 0.22295849999998119,
+            "dense_ms": 0.18297899999997203,
+            "sparse_p95_ms": 0.2656919499999577,
+            "dense_p95_ms": 0.20099994999993595,
+            "paired_batches": 24
+          },
+          {
+            "batch": 32,
+            "sparse_ms": 1.3309794999999403,
+            "dense_ms": 3.269270499999921,
+            "sparse_p95_ms": 1.5054312499999556,
+            "dense_p95_ms": 3.717829400000005,
+            "paired_batches": 24
+          }
+        ]
+      },
+      "0.35": {
+        "accuracy": 0.8723333333333333,
+        "dense_agreement": 0.9153333333333333,
+        "region_fraction": 0.35240625,
+        "executed_rows": 67662,
+        "validation_budget_feasible": true,
+        "rows_by_round": [
+          22.554
+        ],
+        "no_region": 0.0,
+        "p95_regions": 29.0,
+        "frozen_region_audit": {
+          "executed_rows": 722,
+          "full_rows": 2048,
+          "max_logit_error": 0.0,
+          "fractional_gate_share": 0.21191135734072022
+        },
+        "timing": [
+          {
+            "batch": 1,
+            "sparse_ms": 0.25908350000003466,
+            "dense_ms": 0.21156250000009535,
+            "sparse_p95_ms": 0.2849625500000119,
+            "dense_p95_ms": 0.2547267999998825,
+            "paired_batches": 24
+          },
+          {
+            "batch": 32,
+            "sparse_ms": 1.616541999999943,
+            "dense_ms": 3.0088744999999806,
+            "sparse_p95_ms": 1.8215205999999706,
+            "dense_p95_ms": 3.5288250499999725,
+            "paired_batches": 24
+          }
+        ]
+      }
+    },
+    "local": {
+      "0.1": {
+        "accuracy": 0.666,
+        "dense_agreement": 0.6806666666666666,
+        "region_fraction": 0.1015,
+        "executed_rows": 19488,
+        "validation_budget_feasible": true,
+        "rows_by_round": [
+          6.360333333333333,
+          6.496,
+          6.496
+        ],
+        "no_region": 0.014,
+        "p95_regions": 11.0,
+        "frozen_region_audit": {
+          "executed_rows": 227,
+          "full_rows": 2048,
+          "max_logit_error": 0.0,
+          "fractional_gate_share": 0.05726872246696035
+        },
+        "timing": [
+          {
+            "batch": 1,
+            "sparse_ms": 0.25747949999999076,
+            "dense_ms": 0.18931300000002427,
+            "sparse_p95_ms": 0.507051900000055,
+            "dense_p95_ms": 0.4528544499999398,
+            "paired_batches": 24
+          },
+          {
+            "batch": 32,
+            "sparse_ms": 0.9562915000000949,
+            "dense_ms": 2.850374499999919,
+            "sparse_p95_ms": 1.105973150000017,
+            "dense_p95_ms": 3.0217562500000184,
+            "paired_batches": 24
+          }
+        ]
+      },
+      "0.2": {
+        "accuracy": 0.819,
+        "dense_agreement": 0.8526666666666667,
+        "region_fraction": 0.19938541666666668,
+        "executed_rows": 38282,
+        "validation_budget_feasible": true,
+        "rows_by_round": [
+          12.607,
+          12.760666666666667,
+          12.760666666666667
+        ],
+        "no_region": 0.0003333333333333333,
+        "p95_regions": 18.0,
+        "frozen_region_audit": {
+          "executed_rows": 430,
+          "full_rows": 2048,
+          "max_logit_error": 0.0,
+          "fractional_gate_share": 0.03953488372093023
+        },
+        "timing": [
+          {
+            "batch": 1,
+            "sparse_ms": 0.26468750000008257,
+            "dense_ms": 0.18695800000001483,
+            "sparse_p95_ms": 0.34966615000009404,
+            "dense_p95_ms": 0.21175000000006605,
+            "paired_batches": 24
+          },
+          {
+            "batch": 32,
+            "sparse_ms": 1.365145500000109,
+            "dense_ms": 2.9514164999999704,
+            "sparse_p95_ms": 1.5676205499999485,
+            "dense_p95_ms": 3.1833455499999714,
+            "paired_batches": 24
+          }
+        ]
+      },
+      "0.35": {
+        "accuracy": 0.868,
+        "dense_agreement": 0.9086666666666666,
+        "region_fraction": 0.35175,
+        "executed_rows": 67536,
+        "validation_budget_feasible": true,
+        "rows_by_round": [
+          19.649,
+          22.512,
+          22.512
+        ],
+        "no_region": 0.0,
+        "p95_regions": 28.0,
+        "frozen_region_audit": {
+          "executed_rows": 726,
+          "full_rows": 2048,
+          "max_logit_error": 0.0,
+          "fractional_gate_share": 0.162534435261708
+        },
+        "timing": [
+          {
+            "batch": 1,
+            "sparse_ms": 0.3639164999997835,
+            "dense_ms": 0.19858350000023783,
+            "sparse_p95_ms": 0.5568188000000474,
+            "dense_p95_ms": 0.23301864999978328,
+            "paired_batches": 24
+          },
+          {
+            "batch": 32,
+            "sparse_ms": 1.7921249999997002,
+            "dense_ms": 3.0412914999999874,
+            "sparse_p95_ms": 2.009714349999947,
+            "dense_p95_ms": 3.5667170000002404,
+            "paired_batches": 24
+          }
+        ]
+      }
+    },
+    "adaptive": {
+      "0.1": {
+        "accuracy": 0.351,
+        "dense_agreement": 0.34833333333333333,
+        "region_fraction": 0.10552083333333333,
+        "executed_rows": 20260,
+        "validation_budget_feasible": true,
+        "rows_by_round": [
+          0.7246666666666667,
+          4.439,
+          6.753333333333333
+        ],
+        "no_region": 0.4856666666666667,
+        "p95_regions": 21.0,
+        "frozen_region_audit": {
+          "executed_rows": 225,
+          "full_rows": 2048,
+          "max_logit_error": 0.0,
+          "fractional_gate_share": 0.5022222222222222
+        },
+        "timing": [
+          {
+            "batch": 1,
+            "sparse_ms": 0.23425000000010243,
+            "dense_ms": 0.19745900000001093,
+            "sparse_p95_ms": 0.4832419499998685,
+            "dense_p95_ms": 0.26014729999972447,
+            "paired_batches": 24
+          },
+          {
+            "batch": 32,
+            "sparse_ms": 1.417666500000303,
+            "dense_ms": 2.949478999999977,
+            "sparse_p95_ms": 1.6587410999999495,
+            "dense_p95_ms": 3.4894982500002665,
+            "paired_batches": 24
+          }
+        ]
+      },
+      "0.2": {
+        "accuracy": 0.5606666666666666,
+        "dense_agreement": 0.5723333333333334,
+        "region_fraction": 0.200296875,
+        "executed_rows": 38457,
+        "validation_budget_feasible": true,
+        "rows_by_round": [
+          1.6783333333333332,
+          9.120333333333333,
+          12.819
+        ],
+        "no_region": 0.174,
+        "p95_regions": 26.0,
+        "frozen_region_audit": {
+          "executed_rows": 545,
+          "full_rows": 2048,
+          "max_logit_error": 0.0,
+          "fractional_gate_share": 0.3247706422018349
+        },
+        "timing": [
+          {
+            "batch": 1,
+            "sparse_ms": 0.4853545000000903,
+            "dense_ms": 0.1867920000000467,
+            "sparse_p95_ms": 0.5725874500002615,
+            "dense_p95_ms": 0.21364544999993296,
+            "paired_batches": 24
+          },
+          {
+            "batch": 32,
+            "sparse_ms": 1.645895999999869,
+            "dense_ms": 2.909520500000262,
+            "sparse_p95_ms": 1.8431544499998065,
+            "dense_p95_ms": 3.1375875499998873,
+            "paired_batches": 24
+          }
+        ]
+      },
+      "0.35": {
+        "accuracy": 0.828,
+        "dense_agreement": 0.8646666666666667,
+        "region_fraction": 0.34988541666666667,
+        "executed_rows": 67178,
+        "validation_budget_feasible": true,
+        "rows_by_round": [
+          5.466,
+          19.007,
+          22.392666666666667
+        ],
+        "no_region": 0.0033333333333333335,
+        "p95_regions": 32.0,
+        "frozen_region_audit": {
+          "executed_rows": 753,
+          "full_rows": 2048,
+          "max_logit_error": 0.0,
+          "fractional_gate_share": 0.07171314741035857
+        },
+        "timing": [
+          {
+            "batch": 1,
+            "sparse_ms": 0.5059584999997924,
+            "dense_ms": 0.191229000000126,
+            "sparse_p95_ms": 0.5941026499998836,
+            "dense_p95_ms": 0.21162230000004723,
+            "paired_batches": 24
+          },
+          {
+            "batch": 32,
+            "sparse_ms": 2.152312500000031,
+            "dense_ms": 2.879979499999852,
+            "sparse_p95_ms": 2.455766150000116,
+            "dense_p95_ms": 3.0829902499999173,
+            "paired_batches": 24
+          }
+        ]
+      }
+    }
+  },
+  "paired": {
+    "0.1": {
+      "one": {
+        "adaptive_only_correct": 173,
+        "control_only_correct": 1119,
+        "size": 3000
+      },
+      "local": {
+        "adaptive_only_correct": 163,
+        "control_only_correct": 1108,
+        "size": 3000
+      }
+    },
+    "0.2": {
+      "one": {
+        "adaptive_only_correct": 108,
+        "control_only_correct": 953,
+        "size": 3000
+      },
+      "local": {
+        "adaptive_only_correct": 130,
+        "control_only_correct": 905,
+        "size": 3000
+      }
+    },
+    "0.35": {
+      "one": {
+        "adaptive_only_correct": 118,
+        "control_only_correct": 251,
+        "size": 3000
+      },
+      "local": {
+        "adaptive_only_correct": 128,
+        "control_only_correct": 248,
+        "size": 3000
+      }
+    }
+  }
+}

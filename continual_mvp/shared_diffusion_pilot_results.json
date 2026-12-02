@@ -1,0 +1,263 @@
+{
+  "settings": {
+    "train_groups": 1200,
+    "test_groups": 1000,
+    "epochs": 8,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "width": 32,
+    "side": 3,
+    "steps": 3,
+    "pair_seeds": [
+      42,
+      43
+    ],
+    "torch": "2.5.1",
+    "deterministic_algorithms": true
+  },
+  "architecture_checks": {
+    "max_activity_conservation_error": 1.1920928955078125e-07,
+    "head_append_preserves_logits": true,
+    "local_normalized_soft_edges": true,
+    "finite_gradients": true,
+    "same_parameter_count_for_5x5_and_9x9_with_more_steps": true
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "mode": "adaptive",
+      "parameters": 6534,
+      "parameters_with_gradient": 6534,
+      "loss": [
+        0.34112612746263804,
+        0.3208137499658685,
+        0.2897746806081973,
+        0.26426365775497335,
+        0.25584697174398524,
+        0.2382668939075972,
+        0.22106095011297025,
+        0.21505664602706306
+      ],
+      "test": {
+        "left_parity": 0.8715,
+        "right_parity": 0.87475,
+        "xor": 0.76125,
+        "xor_all_four": 0.38
+      },
+      "test_transport_disabled": {
+        "left_parity": 0.87175,
+        "right_parity": 0.83575,
+        "xor": 0.63775,
+        "xor_all_four": 0.0
+      }
+    },
+    {
+      "seed": 0,
+      "mode": "fixed",
+      "parameters": 6534,
+      "parameters_with_gradient": 4422,
+      "loss": [
+        0.34112878771204697,
+        0.3216056815887752,
+        0.2990231035571349,
+        0.27905670553445816,
+        0.2734952655277754,
+        0.25982176708547694,
+        0.24627521830169777,
+        0.23813454885231822
+      ],
+      "test": {
+        "left_parity": 0.85825,
+        "right_parity": 0.8615,
+        "xor": 0.716,
+        "xor_all_four": 0.286
+      }
+    },
+    {
+      "seed": 0,
+      "mode": "off",
+      "parameters": 6534,
+      "parameters_with_gradient": 4421,
+      "loss": [
+        0.3411134724554263,
+        0.32222136070853785,
+        0.3000006424753289,
+        0.2869844985635657,
+        0.2841440015717557,
+        0.28271425946762685,
+        0.27887295813936935,
+        0.26991135901526403
+      ],
+      "test": {
+        "left_parity": 0.87175,
+        "right_parity": 0.8695,
+        "xor": 0.61025,
+        "xor_all_four": 0.011
+      }
+    },
+    {
+      "seed": 1,
+      "mode": "adaptive",
+      "parameters": 6534,
+      "parameters_with_gradient": 6534,
+      "loss": [
+        0.3434660920971318,
+        0.31913233195480545,
+        0.2935028076171875,
+        0.28595300959913356,
+        0.2813952353439833,
+        0.2675209359118813,
+        0.23162951869399925,
+        0.22107421920487755
+      ],
+      "test": {
+        "left_parity": 0.867,
+        "right_parity": 0.86825,
+        "xor": 0.76075,
+        "xor_all_four": 0.47
+      },
+      "test_transport_disabled": {
+        "left_parity": 0.8005,
+        "right_parity": 0.81075,
+        "xor": 0.61575,
+        "xor_all_four": 0.0
+      }
+    },
+    {
+      "seed": 1,
+      "mode": "fixed",
+      "parameters": 6534,
+      "parameters_with_gradient": 4422,
+      "loss": [
+        0.34346884881195267,
+        0.3199796166859175,
+        0.2953573433976424,
+        0.28688795472446244,
+        0.28115232524118927,
+        0.26962058716698695,
+        0.26366055717593745,
+        0.2610009994946028
+      ],
+      "test": {
+        "left_parity": 0.786,
+        "right_parity": 0.77525,
+        "xor": 0.7145,
+        "xor_all_four": 0.309
+      }
+    },
+    {
+      "seed": 1,
+      "mode": "off",
+      "parameters": 6534,
+      "parameters_with_gradient": 4421,
+      "loss": [
+        0.3434619448686901,
+        0.3189754391971387,
+        0.2935241954891305,
+        0.2863364321620841,
+        0.283999408546247,
+        0.28275757871176066,
+        0.28241924549403946,
+        0.2816677524855262
+      ],
+      "test": {
+        "left_parity": 0.86975,
+        "right_parity": 0.87725,
+        "xor": 0.52425,
+        "xor_all_four": 0.0
+      }
+    },
+    {
+      "seed": 2,
+      "mode": "adaptive",
+      "parameters": 6534,
+      "parameters_with_gradient": 6534,
+      "loss": [
+        0.3443925937539653,
+        0.3245869867111507,
+        0.3006311466819362,
+        0.28645472306954234,
+        0.2821574877751501,
+        0.2693175998957534,
+        0.2347798786665264,
+        0.21587730277525752
+      ],
+      "test": {
+        "left_parity": 0.87075,
+        "right_parity": 0.873,
+        "xor": 0.77525,
+        "xor_all_four": 0.487
+      },
+      "test_transport_disabled": {
+        "left_parity": 0.862,
+        "right_parity": 0.6485,
+        "xor": 0.52125,
+        "xor_all_four": 0.0
+      }
+    },
+    {
+      "seed": 2,
+      "mode": "fixed",
+      "parameters": 6534,
+      "parameters_with_gradient": 4422,
+      "loss": [
+        0.34439538419246674,
+        0.32447878859545054,
+        0.3056466791190599,
+        0.2783272646759686,
+        0.26213022948879944,
+        0.24566884417282908,
+        0.23390315002516696,
+        0.22918323937215304
+      ],
+      "test": {
+        "left_parity": 0.8635,
+        "right_parity": 0.87475,
+        "xor": 0.7585,
+        "xor_all_four": 0.421
+      }
+    },
+    {
+      "seed": 2,
+      "mode": "off",
+      "parameters": 6534,
+      "parameters_with_gradient": 4421,
+      "loss": [
+        0.34439105266018916,
+        0.32460360464296845,
+        0.30060660760653646,
+        0.2865164609331834,
+        0.28394837912760285,
+        0.28214836355886963,
+        0.2812797466391011,
+        0.28128777914925623
+      ],
+      "test": {
+        "left_parity": 0.87225,
+        "right_parity": 0.8805,
+        "xor": 0.584,
+        "xor_all_four": 0.0
+      }
+    }
+  ],
+  "summary": {
+    "adaptive": {
+      "xor": 0.76575,
+      "xor_sd": 0.008231038816577154,
+      "xor_all_four": 0.44566666666666666
+    },
+    "fixed": {
+      "xor": 0.7296666666666667,
+      "xor_sd": 0.024981659939510265,
+      "xor_all_four": 0.33866666666666667
+    },
+    "off": {
+      "xor": 0.5728333333333333,
+      "xor_sd": 0.0440740380874425,
+      "xor_all_four": 0.0036666666666666666
+    }
+  }
+}

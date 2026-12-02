@@ -1,0 +1,148 @@
+{
+  "settings": {
+    "seeds": [
+      0
+    ],
+    "epochs": 80,
+    "steps": 8,
+    "threads": 2,
+    "node_batch_limit": 24000,
+    "width": 24,
+    "query_width": 8,
+    "reaction_hidden": 48,
+    "adamw_lr": 0.002,
+    "weight_decay": 0.0001,
+    "torch": "2.11.0",
+    "pyg": "2.7.0",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "dataset": "457f991958f8c050adc4e1a42cde0477e450b67cea5af8e5c42ac938d0d584a6",
+    "code": {
+      "peptide_data.py": "0e672bc21b401a69f4b0e08584795e77bb5b542741175c087b344f2192c7064d",
+      "peptide_models.py": "54ef712efedfae1c575a7b54bcc8d82e683a79b0c1873e552d1f213dfc8a0d08",
+      "train_peptides.py": "c634274801d0a0e2b7c6fae9a1f941bb2c7eedaf3f57a8bdd83ef8fa33de8ab2",
+      "train_peptides_duration.py": "78fb6a203a02051ef7fea8588c4a8d46eecd9f711beede9f83cd1e40ac125e7c"
+    },
+    "evaluated_splits": [
+      "train",
+      "val"
+    ],
+    "training_metric_epochs": [
+      8,
+      20,
+      40,
+      60,
+      80
+    ]
+  },
+  "task": "func",
+  "mode": "dynamic",
+  "seed": 0,
+  "parameters": 7043,
+  "best": {
+    "epoch": 12,
+    "validation": 0.3904425955533927,
+    "train_loss": 0.28497006625368976,
+    "batches": 69,
+    "metric_key": 0.3904425955533927,
+    "seconds": 44.73075708281249
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "validation": 0.23542100483738776,
+      "train_loss": 0.4245805865612583,
+      "batches": 69,
+      "metric_key": 0.23542100483738776,
+      "seconds": 16.163777499459684
+    },
+    {
+      "epoch": 2,
+      "validation": 0.2392778605619153,
+      "train_loss": 0.3570650841878808,
+      "batches": 69,
+      "metric_key": 0.2392778605619153,
+      "seconds": 16.414957333356142
+    },
+    {
+      "epoch": 3,
+      "validation": 0.23838415662204568,
+      "train_loss": 0.35697645596835925,
+      "batches": 69,
+      "metric_key": 0.23838415662204568,
+      "seconds": 16.589312750846148
+    },
+    {
+      "epoch": 4,
+      "validation": 0.25204431155215873,
+      "train_loss": 0.35631708476854407,
+      "batches": 69,
+      "metric_key": 0.25204431155215873,
+      "seconds": 16.80944245774299
+    },
+    {
+      "epoch": 5,
+      "validation": 0.2382771043927733,
+      "train_loss": 0.35340361232342926,
+      "batches": 69,
+      "metric_key": 0.2382771043927733,
+      "seconds": 16.76719691697508
+    },
+    {
+      "epoch": 6,
+      "validation": 0.29476837090042685,
+      "train_loss": 0.33609212826991425,
+      "batches": 69,
+      "metric_key": 0.29476837090042685,
+      "seconds": 17.07560412492603
+    },
+    {
+      "epoch": 7,
+      "validation": 0.32011558178231775,
+      "train_loss": 0.3164119962332905,
+      "batches": 69,
+      "metric_key": 0.32011558178231775,
+      "seconds": 17.0633846251294
+    },
+    {
+      "epoch": 8,
+      "validation": 0.32263982983111045,
+      "train_loss": 0.31109670754792035,
+      "batches": 69,
+      "metric_key": 0.32263982983111045,
+      "training_metric": 0.32000723492259203,
+      "seconds": 24.83874133322388
+    },
+    {
+      "epoch": 9,
+      "validation": 0.33754889086372575,
+      "train_loss": 0.30511685428412066,
+      "batches": 69,
+      "metric_key": 0.33754889086372575,
+      "seconds": 18.255800291895866
+    },
+    {
+      "epoch": 10,
+      "validation": 0.3696509927348305,
+      "train_loss": 0.2978017775044925,
+      "batches": 69,
+      "metric_key": 0.3696509927348305,
+      "seconds": 30.704478500410914
+    },
+    {
+      "epoch": 11,
+      "validation": 0.38422192785829895,
+      "train_loss": 0.2890566505383754,
+      "batches": 69,
+      "metric_key": 0.38422192785829895,
+      "seconds": 40.30748108308762
+    },
+    {
+      "epoch": 12,
+      "validation": 0.3904425955533927,
+      "train_loss": 0.28497006625368976,
+      "batches": 69,
+      "metric_key": 0.3904425955533927,
+      "seconds": 44.73075708281249
+    }
+  ]
+}

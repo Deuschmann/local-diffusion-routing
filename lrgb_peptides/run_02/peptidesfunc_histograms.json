@@ -1,0 +1,99 @@
+{
+  "task": "peptidesfunc",
+  "archive_sha256": "be12f754516746e77f16d62c4e3aca7f0c96aed90d2a81e7d87cba68951ad21a",
+  "torch": "2.5.1",
+  "sklearn": "1.6.1",
+  "solver": "torch float64 LBFGS or ridge normal equations",
+  "metric": "macro_AP",
+  "runs": [
+    {
+      "features": "atom_type",
+      "dimension": 18,
+      "validation": 0.25237137190622255,
+      "trainable_parameters": 190,
+      "locked_regularization": 10.0,
+      "validation_grid": [
+        {
+          "value": 0.01,
+          "metric": 0.25208277212738334
+        },
+        {
+          "value": 0.1,
+          "metric": 0.2523672863268382
+        },
+        {
+          "value": 1.0,
+          "metric": 0.2523592322182457
+        },
+        {
+          "value": 10.0,
+          "metric": 0.25237137190622255
+        }
+      ],
+      "test": 0.24429830662216506,
+      "test_without_exact_train_or_val_match": 0.24232447012481106
+    },
+    {
+      "features": "all_atoms_bonds",
+      "dimension": 71,
+      "validation": 0.4098010426995546,
+      "trainable_parameters": 720,
+      "locked_regularization": 10.0,
+      "validation_grid": [
+        {
+          "value": 0.01,
+          "metric": 0.3729366723170384
+        },
+        {
+          "value": 0.1,
+          "metric": 0.3911950068685794
+        },
+        {
+          "value": 1.0,
+          "metric": 0.40442186387716206
+        },
+        {
+          "value": 10.0,
+          "metric": 0.4098010426995546
+        }
+      ],
+      "test": 0.402675491907289,
+      "test_without_exact_train_or_val_match": 0.4016475794721838
+    }
+  ],
+  "splits": {
+    "train": {
+      "graphs": 10873,
+      "mean_nodes": 151.53904166283453,
+      "max_nodes": 444,
+      "mean_directed_edges": 308.5431803550078,
+      "nodes_total": 1647684,
+      "directed_edges_total": 3354790,
+      "graphs_with_512_or_more_nodes": 0
+    },
+    "val": {
+      "graphs": 2331,
+      "mean_nodes": 149.48133848133847,
+      "max_nodes": 435,
+      "mean_directed_edges": 304.2651222651223,
+      "nodes_total": 348441,
+      "directed_edges_total": 709242,
+      "graphs_with_512_or_more_nodes": 0
+    },
+    "test": {
+      "graphs": 2331,
+      "mean_nodes": 149.6070356070356,
+      "max_nodes": 439,
+      "mean_directed_edges": 304.5654225654226,
+      "nodes_total": 348734,
+      "directed_edges_total": 709942,
+      "graphs_with_512_or_more_nodes": 0
+    }
+  },
+  "exact_ordered_graph_overlap": {
+    "train_val": 47,
+    "train_test": 36,
+    "val_test": 8
+  },
+  "test_graphs_without_exact_train_or_val_match": 2287
+}

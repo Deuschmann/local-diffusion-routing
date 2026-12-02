@@ -1,0 +1,15 @@
+# Python and local metadata
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.env
+.env.*
+
+# Dataset and training artifacts included in the project ZIP
+/data/
+/lrgb_peptides/data/
+/real_sparse_bench/data/
+*.pt
+*.pth
+*.log

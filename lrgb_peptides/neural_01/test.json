@@ -1,0 +1,217 @@
+{
+  "settings": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "epochs": 8,
+    "steps": 8,
+    "threads": 2,
+    "node_batch_limit": 24000,
+    "width": 24,
+    "query_width": 8,
+    "reaction_hidden": 48,
+    "adamw_lr": 0.002,
+    "weight_decay": 0.0001,
+    "torch": "2.11.0",
+    "pyg": "2.7.0",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "dataset": "457f991958f8c050adc4e1a42cde0477e450b67cea5af8e5c42ac938d0d584a6",
+    "code": {
+      "peptide_data.py": "0e672bc21b401a69f4b0e08584795e77bb5b542741175c087b344f2192c7064d",
+      "peptide_models.py": "54ef712efedfae1c575a7b54bcc8d82e683a79b0c1873e552d1f213dfc8a0d08",
+      "train_peptides.py": "c634274801d0a0e2b7c6fae9a1f941bb2c7eedaf3f57a8bdd83ef8fa33de8ab2"
+    }
+  },
+  "official_test_graphs": 2331,
+  "test_without_exact_seen": 2287,
+  "runs": [
+    {
+      "seed": 0,
+      "task": "func",
+      "mode": "dynamic",
+      "parameters": 7043,
+      "best_epoch": 8,
+      "validation": 0.32263982983111045,
+      "official_test": 0.3171993620867035,
+      "test_without_exact_seen": 0.3167127974995854,
+      "same_weight_freeze_scores": 0.2836013676560545
+    },
+    {
+      "seed": 0,
+      "task": "func",
+      "mode": "fixed",
+      "parameters": 7043,
+      "best_epoch": 8,
+      "validation": 0.33487208263421864,
+      "official_test": 0.32543629433640114,
+      "test_without_exact_seen": 0.32424897558145677
+    },
+    {
+      "seed": 0,
+      "task": "func",
+      "mode": "gine",
+      "parameters": 7043,
+      "best_epoch": 8,
+      "validation": 0.30422683576522125,
+      "official_test": 0.303912094034123,
+      "test_without_exact_seen": 0.30418757550261355
+    },
+    {
+      "seed": 0,
+      "task": "struct",
+      "mode": "dynamic",
+      "parameters": 7068,
+      "best_epoch": 7,
+      "validation": 0.31480440497398376,
+      "official_test": 0.3265354335308075,
+      "test_without_exact_seen": 0.3232842683792114,
+      "same_weight_freeze_scores": 0.6604283452033997
+    },
+    {
+      "seed": 0,
+      "task": "struct",
+      "mode": "fixed",
+      "parameters": 7068,
+      "best_epoch": 8,
+      "validation": 0.3196198046207428,
+      "official_test": 0.33252260088920593,
+      "test_without_exact_seen": 0.3300207853317261
+    },
+    {
+      "seed": 0,
+      "task": "struct",
+      "mode": "gine",
+      "parameters": 7068,
+      "best_epoch": 8,
+      "validation": 0.3679177463054657,
+      "official_test": 0.38209268450737,
+      "test_without_exact_seen": 0.3798178732395172
+    },
+    {
+      "seed": 1,
+      "task": "func",
+      "mode": "dynamic",
+      "parameters": 7043,
+      "best_epoch": 8,
+      "validation": 0.34718692772868587,
+      "official_test": 0.34389992613278225,
+      "test_without_exact_seen": 0.34364167777889193,
+      "same_weight_freeze_scores": 0.2764260606435388
+    },
+    {
+      "seed": 1,
+      "task": "func",
+      "mode": "fixed",
+      "parameters": 7043,
+      "best_epoch": 8,
+      "validation": 0.35275051091389437,
+      "official_test": 0.3393952184655816,
+      "test_without_exact_seen": 0.3396098491614121
+    },
+    {
+      "seed": 1,
+      "task": "func",
+      "mode": "gine",
+      "parameters": 7043,
+      "best_epoch": 8,
+      "validation": 0.353465143723956,
+      "official_test": 0.35076489618443796,
+      "test_without_exact_seen": 0.34654527095803905
+    },
+    {
+      "seed": 1,
+      "task": "struct",
+      "mode": "dynamic",
+      "parameters": 7068,
+      "best_epoch": 7,
+      "validation": 0.3310508131980896,
+      "official_test": 0.34487518668174744,
+      "test_without_exact_seen": 0.3417573869228363,
+      "same_weight_freeze_scores": 0.5900618433952332
+    },
+    {
+      "seed": 1,
+      "task": "struct",
+      "mode": "fixed",
+      "parameters": 7068,
+      "best_epoch": 8,
+      "validation": 0.31107068061828613,
+      "official_test": 0.3249167501926422,
+      "test_without_exact_seen": 0.3215044140815735
+    },
+    {
+      "seed": 1,
+      "task": "struct",
+      "mode": "gine",
+      "parameters": 7068,
+      "best_epoch": 8,
+      "validation": 0.3213340938091278,
+      "official_test": 0.333647757768631,
+      "test_without_exact_seen": 0.3305234909057617
+    },
+    {
+      "seed": 2,
+      "task": "func",
+      "mode": "dynamic",
+      "parameters": 7043,
+      "best_epoch": 8,
+      "validation": 0.3591414406613733,
+      "official_test": 0.35099276054357054,
+      "test_without_exact_seen": 0.35241473798259015,
+      "same_weight_freeze_scores": 0.29286575467195136
+    },
+    {
+      "seed": 2,
+      "task": "func",
+      "mode": "fixed",
+      "parameters": 7043,
+      "best_epoch": 8,
+      "validation": 0.3498980829631199,
+      "official_test": 0.33851269484821017,
+      "test_without_exact_seen": 0.3395845327893419
+    },
+    {
+      "seed": 2,
+      "task": "func",
+      "mode": "gine",
+      "parameters": 7043,
+      "best_epoch": 8,
+      "validation": 0.3044720016626036,
+      "official_test": 0.3052043102964627,
+      "test_without_exact_seen": 0.305548186874156
+    },
+    {
+      "seed": 2,
+      "task": "struct",
+      "mode": "dynamic",
+      "parameters": 7068,
+      "best_epoch": 8,
+      "validation": 0.3090357184410095,
+      "official_test": 0.3211938738822937,
+      "test_without_exact_seen": 0.3182716965675354,
+      "same_weight_freeze_scores": 0.6357836723327637
+    },
+    {
+      "seed": 2,
+      "task": "struct",
+      "mode": "fixed",
+      "parameters": 7068,
+      "best_epoch": 8,
+      "validation": 0.3058197498321533,
+      "official_test": 0.3169337511062622,
+      "test_without_exact_seen": 0.31396710872650146
+    },
+    {
+      "seed": 2,
+      "task": "struct",
+      "mode": "gine",
+      "parameters": 7068,
+      "best_epoch": 8,
+      "validation": 0.35104960203170776,
+      "official_test": 0.3677140474319458,
+      "test_without_exact_seen": 0.36513662338256836
+    }
+  ]
+}

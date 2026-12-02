@@ -1,0 +1,16 @@
+{
+  "dataset": "457f991958f8c050adc4e1a42cde0477e450b67cea5af8e5c42ac938d0d584a6",
+  "validation_diameter_cutoffs": [
+    38,
+    52,
+    75
+  ],
+  "depths": [
+    2,
+    4,
+    8,
+    12
+  ],
+  "validation_disconnected_graphs": 28,
+  "code": "d26caf5227956d6d8e7ccb243cc3f31ada89462147cceb79a3de7656f38e241d"
+}

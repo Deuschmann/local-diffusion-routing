@@ -1,0 +1,24 @@
+{
+  "dense_epochs": 6,
+  "router_epochs": 10,
+  "hidden": 512,
+  "sizes": [
+    6000,
+    3000,
+    1000,
+    3000
+  ],
+  "side": 8,
+  "data_split_seed": 4201,
+  "test_order_seed": 4250,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "threads": 2,
+  "torch": "2.5.1",
+  "system": "macOS-26.5.1-arm64-arm-64bit",
+  "bounded_router": true,
+  "anchored_router": true
+}

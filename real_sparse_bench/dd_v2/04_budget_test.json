@@ -1,0 +1,4491 @@
+{
+  "caps": [
+    3000000,
+    5000000,
+    9000000
+  ],
+  "profiles": [
+    {
+      "mode": "diffusion",
+      "seed": 0,
+      "test": {
+        "full": {
+          "3000000": null,
+          "5000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.7670454545454546,
+            "balanced_accuracy": 0.7491022742385955,
+            "auc": 0.8273706609921532,
+            "threshold": -0.16142098605632782,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.7416666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6428571428571429,
+                "balanced_accuracy": 0.6428571428571428,
+                "auc": 0.6670918367346939
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7483766233766234
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7435897435897436
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 97904,
+              "positive_node_rows": 97904,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 290780
+            },
+            "mac_per_graph": 3450316.3636363638,
+            "max_logit_delta": 0.0
+          },
+          "9000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.7670454545454546,
+            "balanced_accuracy": 0.7491022742385955,
+            "auc": 0.8273706609921532,
+            "threshold": -0.16142098605632782,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.7416666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6428571428571429,
+                "balanced_accuracy": 0.6428571428571428,
+                "auc": 0.6670918367346939
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7483766233766234
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7435897435897436
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 97904,
+              "positive_node_rows": 97904,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 290780
+            },
+            "mac_per_graph": 3450316.3636363638,
+            "max_logit_delta": 0.0
+          }
+        },
+        "partial": {
+          "3000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7670454545454546,
+            "balanced_accuracy": 0.7550871126479585,
+            "auc": 0.8273706609921532,
+            "threshold": -0.15438619256019592,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5791666666666667,
+                "auc": 0.8
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.625,
+                "balanced_accuracy": 0.625,
+                "auc": 0.6428571428571429
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7516233766233766
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6410256410256411
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 72840,
+              "positive_node_rows": 72840,
+              "attention_edges": 200492,
+              "projected_nodes": 32476,
+              "message_edges": 200492
+            },
+            "mac_per_graph": 2641121.4545454546,
+            "max_logit_delta": 2.9802322387695312e-08
+          },
+          "5000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.7613636363636364,
+            "balanced_accuracy": 0.7482377975794654,
+            "auc": 0.830961564037771,
+            "threshold": -0.14727404713630676,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5791666666666667,
+                "auc": 0.8
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6071428571428571,
+                "balanced_accuracy": 0.6071428571428572,
+                "auc": 0.6492346938775511
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7451298701298701
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6410256410256411
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 119092,
+              "positive_node_rows": 119092,
+              "attention_edges": 446667,
+              "projected_nodes": 72840,
+              "message_edges": 446667
+            },
+            "mac_per_graph": 4221264.818181818,
+            "max_logit_delta": 2.9802322387695312e-08
+          },
+          "9000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.7613636363636364,
+            "balanced_accuracy": 0.7482377975794654,
+            "auc": 0.830961564037771,
+            "threshold": -0.14727404713630676,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5791666666666667,
+                "auc": 0.8
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6071428571428571,
+                "balanced_accuracy": 0.6071428571428572,
+                "auc": 0.6492346938775511
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7451298701298701
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6410256410256411
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 119092,
+              "positive_node_rows": 119092,
+              "attention_edges": 446667,
+              "projected_nodes": 72840,
+              "message_edges": 446667
+            },
+            "mac_per_graph": 4221264.818181818,
+            "max_logit_delta": 2.9802322387695312e-08
+          }
+        }
+      }
+    },
+    {
+      "mode": "fixed",
+      "seed": 0,
+      "test": {
+        "full": {
+          "3000000": null,
+          "5000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.7670454545454546,
+            "balanced_accuracy": 0.7491022742385955,
+            "auc": 0.8272376645830563,
+            "threshold": -0.16141684353351593,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.7416666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6428571428571429,
+                "balanced_accuracy": 0.6428571428571428,
+                "auc": 0.6670918367346939
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7467532467532467
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7435897435897436
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 97904,
+              "positive_node_rows": 97904,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 290780
+            },
+            "mac_per_graph": 3450316.3636363638,
+            "max_logit_delta": 0.0
+          },
+          "9000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.7670454545454546,
+            "balanced_accuracy": 0.7491022742385955,
+            "auc": 0.8272376645830563,
+            "threshold": -0.16141684353351593,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.7416666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6428571428571429,
+                "balanced_accuracy": 0.6428571428571428,
+                "auc": 0.6670918367346939
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7467532467532467
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7435897435897436
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 97904,
+              "positive_node_rows": 97904,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 290780
+            },
+            "mac_per_graph": 3450316.3636363638,
+            "max_logit_delta": 0.0
+          }
+        },
+        "partial": {
+          "3000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7670454545454546,
+            "balanced_accuracy": 0.7550871126479585,
+            "auc": 0.8273706609921532,
+            "threshold": -0.15437452495098114,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5791666666666667,
+                "auc": 0.8
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.625,
+                "balanced_accuracy": 0.625,
+                "auc": 0.6428571428571429
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7516233766233766
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6410256410256411
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 72840,
+              "positive_node_rows": 72840,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 200492
+            },
+            "mac_per_graph": 2761276.3636363638,
+            "max_logit_delta": 2.9802322387695312e-08
+          },
+          "5000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.7613636363636364,
+            "balanced_accuracy": 0.7482377975794654,
+            "auc": 0.830695571219577,
+            "threshold": -0.14725470542907715,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5791666666666667,
+                "auc": 0.8
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6071428571428571,
+                "balanced_accuracy": 0.6071428571428572,
+                "auc": 0.6466836734693877
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7451298701298701
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6410256410256411
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 119092,
+              "positive_node_rows": 119092,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 446667
+            },
+            "mac_per_graph": 4043649.6818181816,
+            "max_logit_delta": 2.9802322387695312e-08
+          },
+          "9000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.7613636363636364,
+            "balanced_accuracy": 0.7482377975794654,
+            "auc": 0.830695571219577,
+            "threshold": -0.14725470542907715,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5791666666666667,
+                "auc": 0.8
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6071428571428571,
+                "balanced_accuracy": 0.6071428571428572,
+                "auc": 0.6466836734693877
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7451298701298701
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6410256410256411
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 119092,
+              "positive_node_rows": 119092,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 446667
+            },
+            "mac_per_graph": 4043649.6818181816,
+            "max_logit_delta": 2.9802322387695312e-08
+          }
+        }
+      }
+    },
+    {
+      "mode": "gatv2",
+      "seed": 0,
+      "test": {
+        "full": {
+          "3000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.7215909090909091,
+            "balanced_accuracy": 0.7222369996010107,
+            "auc": 0.828035643037638,
+            "threshold": -0.07269439101219177,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8333333333333334
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5357142857142857,
+                "balanced_accuracy": 0.5357142857142857,
+                "auc": 0.6275510204081632
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.7910447761194029,
+                "balanced_accuracy": 0.5097402597402597,
+                "auc": 0.7077922077922078
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7948717948717948
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 48952,
+              "message_edges": 290780,
+              "projected_nodes": 48952,
+              "attention_edges": 290780
+            },
+            "mac_per_graph": 2101911.272727273,
+            "max_logit_delta": null
+          },
+          "5000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.7215909090909091,
+            "balanced_accuracy": 0.7222369996010107,
+            "auc": 0.828035643037638,
+            "threshold": -0.07269439101219177,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8333333333333334
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5357142857142857,
+                "balanced_accuracy": 0.5357142857142857,
+                "auc": 0.6275510204081632
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.7910447761194029,
+                "balanced_accuracy": 0.5097402597402597,
+                "auc": 0.7077922077922078
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7948717948717948
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 48952,
+              "message_edges": 290780,
+              "projected_nodes": 48952,
+              "attention_edges": 290780
+            },
+            "mac_per_graph": 2101911.272727273,
+            "max_logit_delta": null
+          },
+          "9000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.7443181818181818,
+            "balanced_accuracy": 0.7436494214656204,
+            "auc": 0.8325575209469345,
+            "threshold": -0.1482498198747635,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.775
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5714285714285714,
+                "balanced_accuracy": 0.5714285714285714,
+                "auc": 0.6466836734693877
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.8208955223880597,
+                "balanced_accuracy": 0.49107142857142855,
+                "auc": 0.737012987012987
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7435897435897436
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 146856,
+              "message_edges": 872340,
+              "projected_nodes": 146856,
+              "attention_edges": 872340
+            },
+            "mac_per_graph": 5491350.545454546,
+            "max_logit_delta": null
+          }
+        },
+        "partial": {
+          "3000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.7443181818181818,
+            "balanced_accuracy": 0.7396595291927117,
+            "auc": 0.8267056789466685,
+            "threshold": -0.042548857629299164,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.5714285714285714
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.8166666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5892857142857143,
+                "balanced_accuracy": 0.5892857142857143,
+                "auc": 0.6568877551020408
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.8208955223880597,
+                "balanced_accuracy": 0.49107142857142855,
+                "auc": 0.6672077922077922
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.717948717948718
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 48952,
+              "message_edges": 290780,
+              "projected_nodes": 48952,
+              "attention_edges": 290780
+            },
+            "mac_per_graph": 2101911.272727273,
+            "max_logit_delta": null
+          },
+          "5000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.75,
+            "balanced_accuracy": 0.740524005851842,
+            "auc": 0.8293656071286075,
+            "threshold": -0.11021573096513748,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.875
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5892857142857143,
+                "balanced_accuracy": 0.5892857142857143,
+                "auc": 0.6709183673469388
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7353896103896104
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7692307692307693
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 97904,
+              "message_edges": 581560,
+              "projected_nodes": 97904,
+              "attention_edges": 581560
+            },
+            "mac_per_graph": 3796630.909090909,
+            "max_logit_delta": null
+          },
+          "9000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.75,
+            "balanced_accuracy": 0.740524005851842,
+            "auc": 0.8293656071286075,
+            "threshold": -0.11021573096513748,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.875
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5892857142857143,
+                "balanced_accuracy": 0.5892857142857143,
+                "auc": 0.6709183673469388
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7353896103896104
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7692307692307693
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 97904,
+              "message_edges": 581560,
+              "projected_nodes": 97904,
+              "attention_edges": 581560
+            },
+            "mac_per_graph": 3796630.909090909,
+            "max_logit_delta": null
+          }
+        }
+      }
+    },
+    {
+      "mode": "ggnn",
+      "seed": 0,
+      "test": {
+        "full": {
+          "3000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.5909090909090909,
+            "balanced_accuracy": 0.6046016757547545,
+            "auc": 0.6774837079398857,
+            "threshold": 0.2777939736843109,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.6551724137931034,
+                "balanced_accuracy": 0.3958333333333333,
+                "auc": 0.5166666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5178571428571429,
+                "balanced_accuracy": 0.5178571428571429,
+                "auc": 0.49489795918367346
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.5373134328358209,
+                "balanced_accuracy": 0.5040584415584416,
+                "auc": 0.5568181818181818
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6410256410256411
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 97904,
+              "message_edges": 483656
+            },
+            "mac_per_graph": 2716036.3636363638,
+            "max_logit_delta": null
+          },
+          "5000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.7215909090909091,
+            "balanced_accuracy": 0.7162521611916478,
+            "auc": 0.7735071153078867,
+            "threshold": 0.16957299411296844,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.5714285714285714
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.7166666666666667,
+                "auc": 0.6333333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6071428571428571,
+                "balanced_accuracy": 0.6071428571428572,
+                "auc": 0.6454081632653061
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.7313432835820896,
+                "balanced_accuracy": 0.6566558441558441,
+                "auc": 0.6931818181818182
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.6666666666666666,
+                "auc": 0.8974358974358975
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 146856,
+              "message_edges": 725484
+            },
+            "mac_per_graph": 3870458.727272727,
+            "max_logit_delta": null
+          },
+          "9000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.7215909090909091,
+            "balanced_accuracy": 0.7162521611916478,
+            "auc": 0.7735071153078867,
+            "threshold": 0.16957299411296844,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.5714285714285714
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.7166666666666667,
+                "auc": 0.6333333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6071428571428571,
+                "balanced_accuracy": 0.6071428571428572,
+                "auc": 0.6454081632653061
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.7313432835820896,
+                "balanced_accuracy": 0.6566558441558441,
+                "auc": 0.6931818181818182
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.6666666666666666,
+                "auc": 0.8974358974358975
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 146856,
+              "message_edges": 725484
+            },
+            "mac_per_graph": 3870458.727272727,
+            "max_logit_delta": null
+          }
+        },
+        "partial": {
+          "3000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7670454545454546,
+            "balanced_accuracy": 0.7530921665115042,
+            "auc": 0.80742119962761,
+            "threshold": 0.2956562936306,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.5714285714285714
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.8666666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6428571428571429,
+                "balanced_accuracy": 0.6428571428571428,
+                "auc": 0.6198979591836735
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7012987012987013
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7692307692307693
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 97904,
+              "message_edges": 483656
+            },
+            "mac_per_graph": 2716036.3636363638,
+            "max_logit_delta": null
+          },
+          "5000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7670454545454546,
+            "balanced_accuracy": 0.7530921665115042,
+            "auc": 0.80742119962761,
+            "threshold": 0.2956562936306,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.5714285714285714
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.8666666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6428571428571429,
+                "balanced_accuracy": 0.6428571428571428,
+                "auc": 0.6198979591836735
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7012987012987013
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7692307692307693
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 97904,
+              "message_edges": 483656
+            },
+            "mac_per_graph": 2716036.3636363638,
+            "max_logit_delta": null
+          },
+          "9000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7670454545454546,
+            "balanced_accuracy": 0.7530921665115042,
+            "auc": 0.80742119962761,
+            "threshold": 0.2956562936306,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.5714285714285714
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.8666666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6428571428571429,
+                "balanced_accuracy": 0.6428571428571428,
+                "auc": 0.6198979591836735
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7012987012987013
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7692307692307693
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 97904,
+              "message_edges": 483656
+            },
+            "mac_per_graph": 2716036.3636363638,
+            "max_logit_delta": null
+          }
+        }
+      }
+    },
+    {
+      "mode": "gin",
+      "seed": 0,
+      "test": {
+        "full": {
+          "3000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.7386363636363636,
+            "balanced_accuracy": 0.7288203218513101,
+            "auc": 0.824843729219311,
+            "threshold": -0.22993512451648712,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.42857142857142855
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7333333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5357142857142857,
+                "balanced_accuracy": 0.5357142857142857,
+                "auc": 0.6696428571428571
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6964285714285714
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6666666666666666
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 48952,
+              "message_edges": 241828
+            },
+            "mac_per_graph": 2082285.2727272727,
+            "max_logit_delta": null
+          },
+          "5000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.75,
+            "balanced_accuracy": 0.7365341135789334,
+            "auc": 0.8259077004920867,
+            "threshold": -0.22339777648448944,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7666666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5714285714285714,
+                "balanced_accuracy": 0.5714285714285714,
+                "auc": 0.6658163265306123
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7142857142857143
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6923076923076923
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 97904,
+              "message_edges": 483656
+            },
+            "mac_per_graph": 3757378.909090909,
+            "max_logit_delta": null
+          },
+          "9000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.75,
+            "balanced_accuracy": 0.7365341135789334,
+            "auc": 0.8259077004920867,
+            "threshold": -0.22339777648448944,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7666666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5714285714285714,
+                "balanced_accuracy": 0.5714285714285714,
+                "auc": 0.6658163265306123
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7142857142857143
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6923076923076923
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 97904,
+              "message_edges": 483656
+            },
+            "mac_per_graph": 3757378.909090909,
+            "max_logit_delta": null
+          }
+        },
+        "partial": {
+          "3000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.6590909090909091,
+            "balanced_accuracy": 0.6568692645298577,
+            "auc": 0.7356031387152547,
+            "threshold": -0.014295941218733788,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.6551724137931034,
+                "balanced_accuracy": 0.3958333333333333,
+                "auc": 0.5583333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5535714285714286,
+                "balanced_accuracy": 0.5535714285714286,
+                "auc": 0.5153061224489796
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.6865671641791045,
+                "balanced_accuracy": 0.5202922077922079,
+                "auc": 0.6071428571428571
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7435897435897436
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 48952,
+              "message_edges": 241828
+            },
+            "mac_per_graph": 2082285.2727272727,
+            "max_logit_delta": null
+          },
+          "5000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.75,
+            "balanced_accuracy": 0.7365341135789334,
+            "auc": 0.819257880037239,
+            "threshold": -0.16500304639339447,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7586206896551724,
+                "balanced_accuracy": 0.4583333333333333,
+                "auc": 0.7833333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6071428571428571,
+                "balanced_accuracy": 0.6071428571428571,
+                "auc": 0.6568877551020408
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.573051948051948,
+                "auc": 0.685064935064935
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7948717948717948
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 97904,
+              "message_edges": 483656
+            },
+            "mac_per_graph": 3757378.909090909,
+            "max_logit_delta": null
+          },
+          "9000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.75,
+            "balanced_accuracy": 0.7524936826705679,
+            "auc": 0.8267056789466685,
+            "threshold": -0.14680102467536926,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.14285714285714285
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5892857142857143,
+                "balanced_accuracy": 0.5892857142857143,
+                "auc": 0.6581632653061225
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.8208955223880597,
+                "balanced_accuracy": 0.5275974025974026,
+                "auc": 0.702922077922078
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8205128205128205
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 146856,
+              "message_edges": 725484
+            },
+            "mac_per_graph": 5432472.545454546,
+            "max_logit_delta": null
+          }
+        }
+      }
+    },
+    {
+      "mode": "diffusion",
+      "seed": 1,
+      "test": {
+        "full": {
+          "3000000": null,
+          "5000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.7784090909090909,
+            "balanced_accuracy": 0.7548211198297646,
+            "auc": 0.8417342731746242,
+            "threshold": -0.16468143463134766,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7666666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6607142857142857,
+                "balanced_accuracy": 0.6607142857142857,
+                "auc": 0.6798469387755102
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8262987012987013
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8717948717948718
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 97904,
+              "positive_node_rows": 97904,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 290780
+            },
+            "mac_per_graph": 3450316.3636363638,
+            "max_logit_delta": 0.0
+          },
+          "9000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.7727272727272727,
+            "balanced_accuracy": 0.7539566431706344,
+            "auc": 0.833754488628807,
+            "threshold": -0.2327808141708374,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.775
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6428571428571429,
+                "balanced_accuracy": 0.6428571428571428,
+                "auc": 0.6568877551020408
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7824675324675324
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8205128205128205
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 195808,
+              "positive_node_rows": 195808,
+              "attention_edges": 872340,
+              "projected_nodes": 146856,
+              "message_edges": 872340
+            },
+            "mac_per_graph": 6893157.818181818,
+            "max_logit_delta": 0.0
+          }
+        },
+        "partial": {
+          "3000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7840909090909091,
+            "balanced_accuracy": 0.7676552733076207,
+            "auc": 0.8469211331294055,
+            "threshold": -0.2091611921787262,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5791666666666667,
+                "auc": 0.8916666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6607142857142857,
+                "balanced_accuracy": 0.6607142857142858,
+                "auc": 0.6760204081632653
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.8507462686567164,
+                "balanced_accuracy": 0.5454545454545454,
+                "auc": 0.8506493506493507
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6410256410256411
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 72840,
+              "positive_node_rows": 72840,
+              "attention_edges": 200492,
+              "projected_nodes": 32476,
+              "message_edges": 200492
+            },
+            "mac_per_graph": 2641121.4545454546,
+            "max_logit_delta": 4.470348358154297e-08
+          },
+          "5000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.7670454545454546,
+            "balanced_accuracy": 0.7491022742385955,
+            "auc": 0.8487830828567628,
+            "threshold": -0.23237985372543335,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.9083333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6428571428571429,
+                "balanced_accuracy": 0.6428571428571428,
+                "auc": 0.6811224489795918
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8376623376623377
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6666666666666666
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 119092,
+              "positive_node_rows": 119092,
+              "attention_edges": 446667,
+              "projected_nodes": 72840,
+              "message_edges": 446667
+            },
+            "mac_per_graph": 4221264.818181818,
+            "max_logit_delta": 3.725290298461914e-08
+          },
+          "9000000": {
+            "depth": 4,
+            "graphs": 176,
+            "accuracy": 0.7727272727272727,
+            "balanced_accuracy": 0.7579465354435431,
+            "auc": 0.848384093629472,
+            "threshold": -0.24753592908382416,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.9166666666666666
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6428571428571429,
+                "balanced_accuracy": 0.6428571428571429,
+                "auc": 0.6747448979591837
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8246753246753247
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6666666666666666
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 167256,
+              "positive_node_rows": 167256,
+              "attention_edges": 724383,
+              "projected_nodes": 119092,
+              "message_edges": 724383
+            },
+            "mac_per_graph": 5900173.909090909,
+            "max_logit_delta": 5.21540641784668e-08
+          }
+        }
+      }
+    },
+    {
+      "mode": "fixed",
+      "seed": 1,
+      "test": {
+        "full": {
+          "3000000": null,
+          "5000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7784090909090909,
+            "balanced_accuracy": 0.7568160659662189,
+            "auc": 0.8402713126745578,
+            "threshold": -0.2087659388780594,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.775
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6607142857142857,
+                "balanced_accuracy": 0.6607142857142857,
+                "auc": 0.6670918367346939
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8214285714285714
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8717948717948718
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 146856,
+              "positive_node_rows": 146856,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 581560
+            },
+            "mac_per_graph": 4811672.181818182,
+            "max_logit_delta": 0.0
+          },
+          "9000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.7727272727272727,
+            "balanced_accuracy": 0.7539566431706344,
+            "auc": 0.8344194706742918,
+            "threshold": -0.2328941524028778,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.775
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6428571428571429,
+                "balanced_accuracy": 0.6428571428571428,
+                "auc": 0.6568877551020408
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.788961038961039
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8205128205128205
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 195808,
+              "positive_node_rows": 195808,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 872340
+            },
+            "mac_per_graph": 6173028.0,
+            "max_logit_delta": 0.0
+          }
+        },
+        "partial": {
+          "3000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7840909090909091,
+            "balanced_accuracy": 0.7656603271711664,
+            "auc": 0.8470541295385025,
+            "threshold": -0.20624135434627533,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5791666666666667,
+                "auc": 0.8916666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6785714285714286,
+                "balanced_accuracy": 0.6785714285714286,
+                "auc": 0.6772959183673469
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8474025974025974
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6410256410256411
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 72840,
+              "positive_node_rows": 72840,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 200492
+            },
+            "mac_per_graph": 2761276.3636363638,
+            "max_logit_delta": 3.725290298461914e-08
+          },
+          "5000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.7727272727272727,
+            "balanced_accuracy": 0.7539566431706344,
+            "auc": 0.8489160792658598,
+            "threshold": -0.23218947649002075,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5791666666666667,
+                "auc": 0.9083333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6428571428571429,
+                "balanced_accuracy": 0.6428571428571428,
+                "auc": 0.6785714285714286
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8392857142857143
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6666666666666666
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 119092,
+              "positive_node_rows": 119092,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 446667
+            },
+            "mac_per_graph": 4043649.6818181816,
+            "max_logit_delta": 2.9802322387695312e-08
+          },
+          "9000000": {
+            "depth": 4,
+            "graphs": 176,
+            "accuracy": 0.7727272727272727,
+            "balanced_accuracy": 0.7579465354435431,
+            "auc": 0.8486500864476659,
+            "threshold": -0.2475629597902298,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.9166666666666666
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6428571428571429,
+                "balanced_accuracy": 0.6428571428571429,
+                "auc": 0.6747448979591837
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8262987012987013
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6666666666666666
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 167256,
+              "positive_node_rows": 167256,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 724383
+            },
+            "mac_per_graph": 5381948.045454546,
+            "max_logit_delta": 3.725290298461914e-08
+          }
+        }
+      }
+    },
+    {
+      "mode": "gatv2",
+      "seed": 1,
+      "test": {
+        "full": {
+          "3000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.6875,
+            "balanced_accuracy": 0.6831360553265062,
+            "auc": 0.7880037238994547,
+            "threshold": -0.06053005903959274,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.6896551724137931,
+                "balanced_accuracy": 0.49583333333333335,
+                "auc": 0.675
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5892857142857143,
+                "balanced_accuracy": 0.5892857142857143,
+                "auc": 0.7002551020408163
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.7164179104477612,
+                "balanced_accuracy": 0.5746753246753247,
+                "auc": 0.6217532467532467
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.9743589743589743
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 48952,
+              "message_edges": 290780,
+              "projected_nodes": 48952,
+              "attention_edges": 290780
+            },
+            "mac_per_graph": 2101911.272727273,
+            "max_logit_delta": null
+          },
+          "5000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.75,
+            "balanced_accuracy": 0.734539167442479,
+            "auc": 0.8092831493549674,
+            "threshold": 0.00038277171552181244,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.825
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6071428571428571,
+                "balanced_accuracy": 0.6071428571428571,
+                "auc": 0.625
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.8208955223880597,
+                "balanced_accuracy": 0.49107142857142855,
+                "auc": 0.7142857142857143
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.9743589743589743
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 97904,
+              "message_edges": 581560,
+              "projected_nodes": 97904,
+              "attention_edges": 581560
+            },
+            "mac_per_graph": 3796630.909090909,
+            "max_logit_delta": null
+          },
+          "9000000": {
+            "depth": 4,
+            "graphs": 176,
+            "accuracy": 0.7386363636363636,
+            "balanced_accuracy": 0.7308152679877643,
+            "auc": 0.8139380236733608,
+            "threshold": -0.01645546592772007,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.775
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5535714285714286,
+                "balanced_accuracy": 0.5535714285714286,
+                "auc": 0.5905612244897959
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7288961038961039
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.9487179487179487
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 195808,
+              "message_edges": 1163120,
+              "projected_nodes": 195808,
+              "attention_edges": 1163120
+            },
+            "mac_per_graph": 7186070.181818182,
+            "max_logit_delta": null
+          }
+        },
+        "partial": {
+          "3000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.75,
+            "balanced_accuracy": 0.7325442213060247,
+            "auc": 0.7919936161723633,
+            "threshold": -0.049395766109228134,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.7375,
+                "auc": 0.8666666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.625,
+                "balanced_accuracy": 0.625,
+                "auc": 0.639030612244898
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.7910447761194029,
+                "balanced_accuracy": 0.5097402597402597,
+                "auc": 0.5795454545454546
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6666666666666666
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 48952,
+              "message_edges": 290780,
+              "projected_nodes": 48952,
+              "attention_edges": 290780
+            },
+            "mac_per_graph": 2101911.272727273,
+            "max_logit_delta": null
+          },
+          "5000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.75,
+            "balanced_accuracy": 0.7325442213060247,
+            "auc": 0.7919936161723633,
+            "threshold": -0.049395766109228134,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.7375,
+                "auc": 0.8666666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.625,
+                "balanced_accuracy": 0.625,
+                "auc": 0.639030612244898
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.7910447761194029,
+                "balanced_accuracy": 0.5097402597402597,
+                "auc": 0.5795454545454546
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6666666666666666
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 48952,
+              "message_edges": 290780,
+              "projected_nodes": 48952,
+              "attention_edges": 290780
+            },
+            "mac_per_graph": 2101911.272727273,
+            "max_logit_delta": null
+          },
+          "9000000": {
+            "depth": 4,
+            "graphs": 176,
+            "accuracy": 0.7329545454545454,
+            "balanced_accuracy": 0.7259608990557255,
+            "auc": 0.8181939087644634,
+            "threshold": -0.05589579418301582,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7142857142857143
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7916666666666666
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6058673469387755
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.8507462686567164,
+                "balanced_accuracy": 0.5454545454545454,
+                "auc": 0.6801948051948052
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.5641025641025641
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 195808,
+              "message_edges": 1163120,
+              "projected_nodes": 195808,
+              "attention_edges": 1163120
+            },
+            "mac_per_graph": 7186070.181818182,
+            "max_logit_delta": null
+          }
+        }
+      }
+    },
+    {
+      "mode": "ggnn",
+      "seed": 1,
+      "test": {
+        "full": {
+          "3000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.6590909090909091,
+            "balanced_accuracy": 0.6448995877111319,
+            "auc": 0.7156536773507115,
+            "threshold": -0.13094615936279297,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.75,
+                "balanced_accuracy": 0.8571428571428572,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.6896551724137931,
+                "balanced_accuracy": 0.6541666666666667,
+                "auc": 0.7083333333333334
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5714285714285714,
+                "balanced_accuracy": 0.5714285714285714,
+                "auc": 0.5854591836734694
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.6716417910447762,
+                "balanced_accuracy": 0.5844155844155844,
+                "auc": 0.6217532467532467
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7435897435897436
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 97904,
+              "message_edges": 483656
+            },
+            "mac_per_graph": 2716036.3636363638,
+            "max_logit_delta": null
+          },
+          "5000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.6988636363636364,
+            "balanced_accuracy": 0.6529458704614975,
+            "auc": 0.723101476260141,
+            "threshold": -0.20061206817626953,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.75,
+                "balanced_accuracy": 0.8571428571428572,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.5517241379310345,
+                "balanced_accuracy": 0.5708333333333333,
+                "auc": 0.6916666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5892857142857143,
+                "balanced_accuracy": 0.5892857142857143,
+                "auc": 0.6058673469387755
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.8059701492537313,
+                "balanced_accuracy": 0.5186688311688311,
+                "auc": 0.676948051948052
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.6666666666666666,
+                "auc": 0.8205128205128205
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 146856,
+              "message_edges": 725484
+            },
+            "mac_per_graph": 3870458.727272727,
+            "max_logit_delta": null
+          },
+          "9000000": {
+            "depth": 4,
+            "graphs": 176,
+            "accuracy": 0.6988636363636364,
+            "balanced_accuracy": 0.6589307088708605,
+            "auc": 0.7240324511238196,
+            "threshold": 0.22410356998443604,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.75,
+                "balanced_accuracy": 0.8571428571428572,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.5172413793103449,
+                "balanced_accuracy": 0.55,
+                "auc": 0.675
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.625,
+                "balanced_accuracy": 0.625,
+                "auc": 0.6198979591836735
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.7910447761194029,
+                "balanced_accuracy": 0.5462662337662337,
+                "auc": 0.6785714285714286
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.6666666666666666,
+                "auc": 0.8205128205128205
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 195808,
+              "message_edges": 967312
+            },
+            "mac_per_graph": 5024881.090909091,
+            "max_logit_delta": null
+          }
+        },
+        "partial": {
+          "3000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.6079545454545454,
+            "balanced_accuracy": 0.6071951057321452,
+            "auc": 0.6592631998936028,
+            "threshold": 0.2369077056646347,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.75,
+                "balanced_accuracy": 0.42857142857142855,
+                "auc": 0.14285714285714285
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7241379310344828,
+                "balanced_accuracy": 0.675,
+                "auc": 0.7416666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5714285714285714,
+                "balanced_accuracy": 0.5714285714285714,
+                "auc": 0.6084183673469388
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.5522388059701493,
+                "balanced_accuracy": 0.512987012987013,
+                "auc": 0.5340909090909091
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.6875,
+                "balanced_accuracy": 0.4230769230769231,
+                "auc": 0.5897435897435898
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 97904,
+              "message_edges": 483656
+            },
+            "mac_per_graph": 2716036.3636363638,
+            "max_logit_delta": null
+          },
+          "5000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.5795454545454546,
+            "balanced_accuracy": 0.620827237664583,
+            "auc": 0.7052799574411491,
+            "threshold": -0.3827354907989502,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.42857142857142855
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.6583333333333333,
+                "auc": 0.8416666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.625,
+                "balanced_accuracy": 0.625,
+                "auc": 0.6326530612244898
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.3880597014925373,
+                "balanced_accuracy": 0.5608766233766234,
+                "auc": 0.6087662337662337
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.625,
+                "balanced_accuracy": 0.641025641025641,
+                "auc": 0.717948717948718
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 146856,
+              "message_edges": 725484
+            },
+            "mac_per_graph": 3870458.727272727,
+            "max_logit_delta": null
+          },
+          "9000000": {
+            "depth": 4,
+            "graphs": 176,
+            "accuracy": 0.5625,
+            "balanced_accuracy": 0.6062641308684665,
+            "auc": 0.7277563505785344,
+            "threshold": -0.41049423813819885,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.5714285714285714
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.6583333333333333,
+                "auc": 0.85
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6071428571428571,
+                "balanced_accuracy": 0.6071428571428571,
+                "auc": 0.6619897959183674
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.3582089552238806,
+                "balanced_accuracy": 0.5430194805194806,
+                "auc": 0.6428571428571429
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.625,
+                "balanced_accuracy": 0.641025641025641,
+                "auc": 0.7692307692307693
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 195808,
+              "message_edges": 967312
+            },
+            "mac_per_graph": 5024881.090909091,
+            "max_logit_delta": null
+          }
+        }
+      }
+    },
+    {
+      "mode": "gin",
+      "seed": 1,
+      "test": {
+        "full": {
+          "3000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.7386363636363636,
+            "balanced_accuracy": 0.722835483441947,
+            "auc": 0.8140710200824578,
+            "threshold": -0.1649094969034195,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7142857142857143
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.7833333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5535714285714286,
+                "balanced_accuracy": 0.5535714285714286,
+                "auc": 0.6377551020408163
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6964285714285714
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8205128205128205
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 48952,
+              "message_edges": 241828
+            },
+            "mac_per_graph": 2082285.2727272727,
+            "max_logit_delta": null
+          },
+          "5000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7556818181818182,
+            "balanced_accuracy": 0.7373985902380635,
+            "auc": 0.8209868333554994,
+            "threshold": -0.11099845170974731,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7142857142857143
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5892857142857143,
+                "balanced_accuracy": 0.5892857142857143,
+                "auc": 0.6275510204081632
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7012987012987013
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.717948717948718
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 97904,
+              "message_edges": 483656
+            },
+            "mac_per_graph": 3757378.909090909,
+            "max_logit_delta": null
+          },
+          "9000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7556818181818182,
+            "balanced_accuracy": 0.7373985902380635,
+            "auc": 0.8209868333554994,
+            "threshold": -0.11099845170974731,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7142857142857143
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5892857142857143,
+                "balanced_accuracy": 0.5892857142857143,
+                "auc": 0.6275510204081632
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7012987012987013
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.717948717948718
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 97904,
+              "message_edges": 483656
+            },
+            "mac_per_graph": 3757378.909090909,
+            "max_logit_delta": null
+          }
+        },
+        "partial": {
+          "3000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.7329545454545454,
+            "balanced_accuracy": 0.7179811145099082,
+            "auc": 0.8225827902646629,
+            "threshold": -0.12777087092399597,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7833333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5178571428571429,
+                "balanced_accuracy": 0.5178571428571428,
+                "auc": 0.5803571428571429
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7678571428571429
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.717948717948718
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 48952,
+              "message_edges": 241828
+            },
+            "mac_per_graph": 2082285.2727272727,
+            "max_logit_delta": null
+          },
+          "5000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.7329545454545454,
+            "balanced_accuracy": 0.7179811145099082,
+            "auc": 0.8225827902646629,
+            "threshold": -0.12777087092399597,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7833333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5178571428571429,
+                "balanced_accuracy": 0.5178571428571428,
+                "auc": 0.5803571428571429
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7678571428571429
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.717948717948718
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 48952,
+              "message_edges": 241828
+            },
+            "mac_per_graph": 2082285.2727272727,
+            "max_logit_delta": null
+          },
+          "9000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.7386363636363636,
+            "balanced_accuracy": 0.7288203218513101,
+            "auc": 0.8176619231280755,
+            "threshold": -0.0913749635219574,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.14285714285714285
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.85
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5357142857142857,
+                "balanced_accuracy": 0.5357142857142857,
+                "auc": 0.6084183673469388
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.685064935064935
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7692307692307693
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 146856,
+              "message_edges": 725484
+            },
+            "mac_per_graph": 5432472.545454546,
+            "max_logit_delta": null
+          }
+        }
+      }
+    },
+    {
+      "mode": "diffusion",
+      "seed": 2,
+      "test": {
+        "full": {
+          "3000000": null,
+          "5000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.7443181818181818,
+            "balanced_accuracy": 0.7217050139646229,
+            "auc": 0.8154009841734273,
+            "threshold": -0.421408474445343,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.8083333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5714285714285714,
+                "balanced_accuracy": 0.5714285714285714,
+                "auc": 0.6045918367346939
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7564935064935064
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8717948717948718
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 97904,
+              "positive_node_rows": 97904,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 290780
+            },
+            "mac_per_graph": 3450316.3636363638,
+            "max_logit_delta": 0.0
+          },
+          "9000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7386363636363636,
+            "balanced_accuracy": 0.7308152679877643,
+            "auc": 0.8171299374916877,
+            "threshold": -0.4306224584579468,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.8
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5535714285714286,
+                "balanced_accuracy": 0.5535714285714286,
+                "auc": 0.6096938775510204
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7402597402597403
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8205128205128205
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 146856,
+              "positive_node_rows": 146856,
+              "attention_edges": 581560,
+              "projected_nodes": 97904,
+              "message_edges": 581560
+            },
+            "mac_per_graph": 5171737.090909091,
+            "max_logit_delta": 0.0
+          }
+        },
+        "partial": {
+          "3000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7272727272727273,
+            "balanced_accuracy": 0.7270913685330496,
+            "auc": 0.8185928979917543,
+            "threshold": -0.43270665407180786,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.8166666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5357142857142857,
+                "balanced_accuracy": 0.5357142857142857,
+                "auc": 0.6275510204081632
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.8208955223880597,
+                "balanced_accuracy": 0.49107142857142855,
+                "auc": 0.7548701298701299
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6666666666666666
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 72840,
+              "positive_node_rows": 72840,
+              "attention_edges": 200492,
+              "projected_nodes": 32476,
+              "message_edges": 200492
+            },
+            "mac_per_graph": 2641121.4545454546,
+            "max_logit_delta": 2.9802322387695312e-08
+          },
+          "5000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.7215909090909091,
+            "balanced_accuracy": 0.7242319457374651,
+            "auc": 0.8215188189918872,
+            "threshold": -0.4338069558143616,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8083333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6301020408163265
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.8208955223880597,
+                "balanced_accuracy": 0.49107142857142855,
+                "auc": 0.7597402597402597
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6923076923076923
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 119092,
+              "positive_node_rows": 119092,
+              "attention_edges": 446667,
+              "projected_nodes": 72840,
+              "message_edges": 446667
+            },
+            "mac_per_graph": 4221264.818181818,
+            "max_logit_delta": 5.960464477539063e-08
+          },
+          "9000000": {
+            "depth": 4,
+            "graphs": 176,
+            "accuracy": 0.7556818181818182,
+            "balanced_accuracy": 0.7453783747838808,
+            "auc": 0.8233807687192446,
+            "threshold": -0.42926204204559326,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.825
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6071428571428571,
+                "balanced_accuracy": 0.6071428571428572,
+                "auc": 0.6275510204081632
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.762987012987013
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6923076923076923
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 167256,
+              "positive_node_rows": 167256,
+              "attention_edges": 724383,
+              "projected_nodes": 119092,
+              "message_edges": 724383
+            },
+            "mac_per_graph": 5900173.909090909,
+            "max_logit_delta": 5.960464477539063e-08
+          }
+        }
+      }
+    },
+    {
+      "mode": "fixed",
+      "seed": 2,
+      "test": {
+        "full": {
+          "3000000": null,
+          "5000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7386363636363636,
+            "balanced_accuracy": 0.7308152679877643,
+            "auc": 0.8171299374916877,
+            "threshold": -0.431324303150177,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.8
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5535714285714286,
+                "balanced_accuracy": 0.5535714285714286,
+                "auc": 0.6096938775510204
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7386363636363636
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8205128205128205
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 146856,
+              "positive_node_rows": 146856,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 581560
+            },
+            "mac_per_graph": 4811672.181818182,
+            "max_logit_delta": 0.0
+          },
+          "9000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7386363636363636,
+            "balanced_accuracy": 0.7308152679877643,
+            "auc": 0.8171299374916877,
+            "threshold": -0.431324303150177,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.8
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5535714285714286,
+                "balanced_accuracy": 0.5535714285714286,
+                "auc": 0.6096938775510204
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7386363636363636
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8205128205128205
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 146856,
+              "positive_node_rows": 146856,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 581560
+            },
+            "mac_per_graph": 4811672.181818182,
+            "max_logit_delta": 0.0
+          }
+        },
+        "partial": {
+          "3000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7272727272727273,
+            "balanced_accuracy": 0.7270913685330496,
+            "auc": 0.8187258944008512,
+            "threshold": -0.43337246775627136,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.8166666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5357142857142857,
+                "balanced_accuracy": 0.5357142857142857,
+                "auc": 0.6262755102040817
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.8208955223880597,
+                "balanced_accuracy": 0.49107142857142855,
+                "auc": 0.7532467532467533
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6666666666666666
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 72840,
+              "positive_node_rows": 72840,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 200492
+            },
+            "mac_per_graph": 2761276.3636363638,
+            "max_logit_delta": 2.9802322387695312e-08
+          },
+          "5000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.7215909090909091,
+            "balanced_accuracy": 0.7242319457374651,
+            "auc": 0.8216518154009842,
+            "threshold": -0.4342801570892334,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8166666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6288265306122449
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.8208955223880597,
+                "balanced_accuracy": 0.49107142857142855,
+                "auc": 0.7581168831168831
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6923076923076923
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 119092,
+              "positive_node_rows": 119092,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 446667
+            },
+            "mac_per_graph": 4043649.6818181816,
+            "max_logit_delta": 5.960464477539063e-08
+          },
+          "9000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.7215909090909091,
+            "balanced_accuracy": 0.7242319457374651,
+            "auc": 0.8216518154009842,
+            "threshold": -0.4342801570892334,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8166666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6288265306122449
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.8208955223880597,
+                "balanced_accuracy": 0.49107142857142855,
+                "auc": 0.7581168831168831
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6923076923076923
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 119092,
+              "positive_node_rows": 119092,
+              "attention_edges": 290780,
+              "projected_nodes": 48952,
+              "message_edges": 446667
+            },
+            "mac_per_graph": 4043649.6818181816,
+            "max_logit_delta": 5.960464477539063e-08
+          }
+        }
+      }
+    },
+    {
+      "mode": "gatv2",
+      "seed": 2,
+      "test": {
+        "full": {
+          "3000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.6590909090909091,
+            "balanced_accuracy": 0.6688389413485836,
+            "auc": 0.7379970740789998,
+            "threshold": -0.271909236907959,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.75,
+                "balanced_accuracy": 0.42857142857142855,
+                "auc": 0.42857142857142855
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.6896551724137931,
+                "balanced_accuracy": 0.4166666666666667,
+                "auc": 0.5333333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5714285714285714,
+                "balanced_accuracy": 0.5714285714285714,
+                "auc": 0.5854591836734694
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.7014925373134329,
+                "balanced_accuracy": 0.6387987012987013,
+                "auc": 0.7224025974025974
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.6875,
+                "balanced_accuracy": 0.4230769230769231,
+                "auc": 0.6410256410256411
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 48952,
+              "message_edges": 290780,
+              "projected_nodes": 48952,
+              "attention_edges": 290780
+            },
+            "mac_per_graph": 2101911.272727273,
+            "max_logit_delta": null
+          },
+          "5000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7215909090909091,
+            "balanced_accuracy": 0.7102673227822849,
+            "auc": 0.7500997473068227,
+            "threshold": -0.24281597137451172,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.75,
+                "balanced_accuracy": 0.42857142857142855,
+                "auc": 0.42857142857142855
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.5583333333333333,
+                "auc": 0.6
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5535714285714286,
+                "balanced_accuracy": 0.5535714285714286,
+                "auc": 0.5382653061224489
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.8059701492537313,
+                "balanced_accuracy": 0.5186688311688311,
+                "auc": 0.7012987012987013
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.717948717948718
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 97904,
+              "message_edges": 581560,
+              "projected_nodes": 97904,
+              "attention_edges": 581560
+            },
+            "mac_per_graph": 3796630.909090909,
+            "max_logit_delta": null
+          },
+          "9000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.6988636363636364,
+            "balanced_accuracy": 0.6868599547812209,
+            "auc": 0.749035776034047,
+            "threshold": -0.25974762439727783,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.75,
+                "balanced_accuracy": 0.42857142857142855,
+                "auc": 0.5714285714285714
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.5583333333333333,
+                "auc": 0.625
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5357142857142857,
+                "balanced_accuracy": 0.5357142857142857,
+                "auc": 0.5382653061224489
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.7611940298507462,
+                "balanced_accuracy": 0.4918831168831169,
+                "auc": 0.7045454545454546
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6666666666666666
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 146856,
+              "message_edges": 872340,
+              "projected_nodes": 146856,
+              "attention_edges": 872340
+            },
+            "mac_per_graph": 5491350.545454546,
+            "max_logit_delta": null
+          }
+        },
+        "partial": {
+          "3000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.7045454545454546,
+            "balanced_accuracy": 0.7016890543955313,
+            "auc": 0.737598084851709,
+            "threshold": -0.15484243631362915,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.6551724137931034,
+                "balanced_accuracy": 0.475,
+                "auc": 0.6333333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6607142857142857,
+                "balanced_accuracy": 0.6607142857142857,
+                "auc": 0.7002551020408163
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.7164179104477612,
+                "balanced_accuracy": 0.6112012987012987,
+                "auc": 0.5974025974025974
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.3076923076923077
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 48952,
+              "message_edges": 290780,
+              "projected_nodes": 48952,
+              "attention_edges": 290780
+            },
+            "mac_per_graph": 2101911.272727273,
+            "max_logit_delta": null
+          },
+          "5000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.7045454545454546,
+            "balanced_accuracy": 0.7016890543955313,
+            "auc": 0.737598084851709,
+            "threshold": -0.15484243631362915,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.6551724137931034,
+                "balanced_accuracy": 0.475,
+                "auc": 0.6333333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6607142857142857,
+                "balanced_accuracy": 0.6607142857142857,
+                "auc": 0.7002551020408163
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.7164179104477612,
+                "balanced_accuracy": 0.6112012987012987,
+                "auc": 0.5974025974025974
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.3076923076923077
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 48952,
+              "message_edges": 290780,
+              "projected_nodes": 48952,
+              "attention_edges": 290780
+            },
+            "mac_per_graph": 2101911.272727273,
+            "max_logit_delta": null
+          },
+          "9000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.7045454545454546,
+            "balanced_accuracy": 0.7016890543955313,
+            "auc": 0.737598084851709,
+            "threshold": -0.15484243631362915,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.6551724137931034,
+                "balanced_accuracy": 0.475,
+                "auc": 0.6333333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6607142857142857,
+                "balanced_accuracy": 0.6607142857142857,
+                "auc": 0.7002551020408163
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.7164179104477612,
+                "balanced_accuracy": 0.6112012987012987,
+                "auc": 0.5974025974025974
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.3076923076923077
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 48952,
+              "message_edges": 290780,
+              "projected_nodes": 48952,
+              "attention_edges": 290780
+            },
+            "mac_per_graph": 2101911.272727273,
+            "max_logit_delta": null
+          }
+        }
+      }
+    },
+    {
+      "mode": "ggnn",
+      "seed": 2,
+      "test": {
+        "full": {
+          "3000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7102272727272727,
+            "balanced_accuracy": 0.6965686926452985,
+            "auc": 0.7274903577603404,
+            "threshold": 0.3800170421600342,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.625,
+                "balanced_accuracy": 0.35714285714285715,
+                "auc": 0.42857142857142855
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.6583333333333333,
+                "auc": 0.7166666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6071428571428571,
+                "balanced_accuracy": 0.6071428571428572,
+                "auc": 0.5663265306122449
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.7313432835820896,
+                "balanced_accuracy": 0.547077922077922,
+                "auc": 0.577922077922078
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.5641025641025641
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 97904,
+              "message_edges": 483656
+            },
+            "mac_per_graph": 2716036.3636363638,
+            "max_logit_delta": null
+          },
+          "5000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.7045454545454546,
+            "balanced_accuracy": 0.6817395930309882,
+            "auc": 0.7499667508977258,
+            "threshold": 0.1924736201763153,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.9285714285714286,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.6551724137931034,
+                "balanced_accuracy": 0.6333333333333333,
+                "auc": 0.7166666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6428571428571429,
+                "balanced_accuracy": 0.6428571428571428,
+                "auc": 0.6645408163265306
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.7164179104477612,
+                "balanced_accuracy": 0.5016233766233766,
+                "auc": 0.6444805194805194
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.6666666666666666,
+                "auc": 0.8205128205128205
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 146856,
+              "message_edges": 725484
+            },
+            "mac_per_graph": 3870458.727272727,
+            "max_logit_delta": null
+          },
+          "9000000": {
+            "depth": 4,
+            "graphs": 176,
+            "accuracy": 0.7159090909090909,
+            "balanced_accuracy": 0.6854634924857028,
+            "auc": 0.7427849448064903,
+            "threshold": 0.23867732286453247,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.9285714285714286,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.6206896551724138,
+                "balanced_accuracy": 0.6125,
+                "auc": 0.7333333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6964285714285714,
+                "balanced_accuracy": 0.6964285714285714,
+                "auc": 0.639030612244898
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.7313432835820896,
+                "balanced_accuracy": 0.474025974025974,
+                "auc": 0.6412337662337663
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8717948717948718
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 195808,
+              "message_edges": 967312
+            },
+            "mac_per_graph": 5024881.090909091,
+            "max_logit_delta": null
+          }
+        },
+        "partial": {
+          "3000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7102272727272727,
+            "balanced_accuracy": 0.7025535310546616,
+            "auc": 0.7555526000797979,
+            "threshold": 0.41572535037994385,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.2857142857142857
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.7166666666666667,
+                "auc": 0.8333333333333334
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6428571428571429,
+                "balanced_accuracy": 0.6428571428571428,
+                "auc": 0.6339285714285714
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.6865671641791045,
+                "balanced_accuracy": 0.5568181818181819,
+                "auc": 0.6444805194805194
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.717948717948718
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 97904,
+              "message_edges": 483656
+            },
+            "mac_per_graph": 2716036.3636363638,
+            "max_logit_delta": null
+          },
+          "5000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7102272727272727,
+            "balanced_accuracy": 0.7025535310546616,
+            "auc": 0.7555526000797979,
+            "threshold": 0.41572535037994385,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.2857142857142857
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.7166666666666667,
+                "auc": 0.8333333333333334
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6428571428571429,
+                "balanced_accuracy": 0.6428571428571428,
+                "auc": 0.6339285714285714
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.6865671641791045,
+                "balanced_accuracy": 0.5568181818181819,
+                "auc": 0.6444805194805194
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.717948717948718
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 97904,
+              "message_edges": 483656
+            },
+            "mac_per_graph": 2716036.3636363638,
+            "max_logit_delta": null
+          },
+          "9000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7102272727272727,
+            "balanced_accuracy": 0.7025535310546616,
+            "auc": 0.7555526000797979,
+            "threshold": 0.41572535037994385,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.2857142857142857
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.7166666666666667,
+                "auc": 0.8333333333333334
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6428571428571429,
+                "balanced_accuracy": 0.6428571428571428,
+                "auc": 0.6339285714285714
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.6865671641791045,
+                "balanced_accuracy": 0.5568181818181819,
+                "auc": 0.6444805194805194
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.717948717948718
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 97904,
+              "message_edges": 483656
+            },
+            "mac_per_graph": 2716036.3636363638,
+            "max_logit_delta": null
+          }
+        }
+      }
+    },
+    {
+      "mode": "gin",
+      "seed": 2,
+      "test": {
+        "full": {
+          "3000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.7272727272727273,
+            "balanced_accuracy": 0.7051469610320521,
+            "auc": 0.7889346987631334,
+            "threshold": -0.23102709650993347,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7142857142857143
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.6583333333333333,
+                "auc": 0.7083333333333334
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.48214285714285715,
+                "balanced_accuracy": 0.4821428571428571,
+                "auc": 0.548469387755102
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.8507462686567164,
+                "balanced_accuracy": 0.5454545454545454,
+                "auc": 0.7142857142857143
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8461538461538461
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 48952,
+              "message_edges": 241828
+            },
+            "mac_per_graph": 2082285.2727272727,
+            "max_logit_delta": null
+          },
+          "5000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7727272727272727,
+            "balanced_accuracy": 0.7539566431706344,
+            "auc": 0.8244447399920202,
+            "threshold": -0.180301234126091,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.8571428571428571
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.6583333333333333,
+                "auc": 0.7416666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.625,
+                "balanced_accuracy": 0.625,
+                "auc": 0.6415816326530612
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.8507462686567164,
+                "balanced_accuracy": 0.5454545454545454,
+                "auc": 0.7532467532467533
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7948717948717948
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 97904,
+              "message_edges": 483656
+            },
+            "mac_per_graph": 3757378.909090909,
+            "max_logit_delta": null
+          },
+          "9000000": {
+            "depth": 4,
+            "graphs": 176,
+            "accuracy": 0.7556818181818182,
+            "balanced_accuracy": 0.7413884825109722,
+            "auc": 0.8401383162654609,
+            "threshold": -0.20455457270145416,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 1.0
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.75
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5892857142857143,
+                "balanced_accuracy": 0.5892857142857142,
+                "auc": 0.6670918367346939
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7938311688311688
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7435897435897436
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 48952,
+              "updated_nodes": 195808,
+              "message_edges": 967312
+            },
+            "mac_per_graph": 7107566.181818182,
+            "max_logit_delta": null
+          }
+        },
+        "partial": {
+          "3000000": {
+            "depth": 1,
+            "graphs": 176,
+            "accuracy": 0.7102272727272727,
+            "balanced_accuracy": 0.7264928846921133,
+            "auc": 0.8095491421731613,
+            "threshold": -0.21869730949401855,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.2857142857142857
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.7931034482758621,
+                "balanced_accuracy": 0.4791666666666667,
+                "auc": 0.8833333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.5714285714285714,
+                "balanced_accuracy": 0.5714285714285714,
+                "auc": 0.6096938775510204
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.746268656716418,
+                "balanced_accuracy": 0.6655844155844155,
+                "auc": 0.6931818181818182
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.6923076923076923
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 48952,
+              "message_edges": 241828
+            },
+            "mac_per_graph": 2082285.2727272727,
+            "max_logit_delta": null
+          },
+          "5000000": {
+            "depth": 2,
+            "graphs": 176,
+            "accuracy": 0.7613636363636364,
+            "balanced_accuracy": 0.752227689852374,
+            "auc": 0.8165979518552999,
+            "threshold": -0.1747133433818817,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.42857142857142855
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5791666666666667,
+                "auc": 0.8916666666666667
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.625,
+                "balanced_accuracy": 0.625,
+                "auc": 0.639030612244898
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.8208955223880597,
+                "balanced_accuracy": 0.5641233766233766,
+                "auc": 0.6996753246753247
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7435897435897436
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 97904,
+              "message_edges": 483656
+            },
+            "mac_per_graph": 3757378.909090909,
+            "max_logit_delta": null
+          },
+          "9000000": {
+            "depth": 3,
+            "graphs": 176,
+            "accuracy": 0.7613636363636364,
+            "balanced_accuracy": 0.7442479053065567,
+            "auc": 0.8326905173560314,
+            "threshold": -0.19039097428321838,
+            "by_size": {
+              "<64": {
+                "graphs": 8,
+                "accuracy": 0.875,
+                "balanced_accuracy": 0.5,
+                "auc": 0.42857142857142855
+              },
+              "64–127": {
+                "graphs": 29,
+                "accuracy": 0.8275862068965517,
+                "balanced_accuracy": 0.5,
+                "auc": 0.9083333333333333
+              },
+              "128–255": {
+                "graphs": 56,
+                "accuracy": 0.6071428571428571,
+                "balanced_accuracy": 0.6071428571428572,
+                "auc": 0.6517857142857143
+              },
+              "256–511": {
+                "graphs": 67,
+                "accuracy": 0.835820895522388,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7305194805194806
+              },
+              "512+": {
+                "graphs": 16,
+                "accuracy": 0.8125,
+                "balanced_accuracy": 0.5,
+                "auc": 0.7692307692307693
+              }
+            },
+            "work": {
+              "encoder_nodes": 48952,
+              "nodes": 48952,
+              "original_directed_edges": 241828,
+              "initial_observed": 6116,
+              "updated_nodes": 146856,
+              "message_edges": 725484
+            },
+            "mac_per_graph": 5432472.545454546,
+            "max_logit_delta": null
+          }
+        }
+      }
+    }
+  ]
+}

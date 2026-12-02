@@ -1,0 +1,1585 @@
+{
+  "hashes": {
+    "diffusion": "606e20255a1d8ce05568f993f1a6d8c0b0e301807cc556823e0dee967c76657c",
+    "experiment": "bb3cb8236a38da13dd93a924727e6f88038c6fd1c80f3381a4757b119d6264ee",
+    "executor": "9e2ddd32a6c50cbc6d890007e89f2d7198eacc532d4500373e0e7ba77122f894",
+    "runner": "1bb0b924783b5cc977a683973ad3ae069a6ad1468d7e249f348f3bd7f05fcc2b"
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "route": "once",
+      "carriers": 8,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 1.6689300537109375e-06
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 72.0,
+          "geometry_checks": 64.0,
+          "attention_scores": 64.0,
+          "query_rows": 8.0,
+          "key_rows": 8.0,
+          "message_edges": 512.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 64.0,
+          "attention_scores": 64.0,
+          "query_rows": 8.0,
+          "key_rows": 8.0,
+          "message_edges": 512.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 64.0,
+          "query_rows": 8.0,
+          "key_rows": 8.0,
+          "attention_scores": 22.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 1.2823750000000578,
+        "positions": 1.3647079999999923,
+        "edges": 1.6079170000000698
+      }
+    },
+    {
+      "seed": 0,
+      "route": "once",
+      "carriers": 32,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 1.6689300537109375e-06
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 288.0,
+          "geometry_checks": 1024.0,
+          "attention_scores": 1024.0,
+          "query_rows": 32.0,
+          "key_rows": 32.0,
+          "message_edges": 8192.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 1024.0,
+          "attention_scores": 1024.0,
+          "query_rows": 32.0,
+          "key_rows": 32.0,
+          "message_edges": 8192.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 1024.0,
+          "query_rows": 32.0,
+          "key_rows": 32.0,
+          "attention_scores": 92.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 3.5517080000000423,
+        "positions": 2.5644999999999696,
+        "edges": 2.7439579999999353
+      }
+    },
+    {
+      "seed": 0,
+      "route": "once",
+      "carriers": 64,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 1.6689300537109375e-06
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 576.0,
+          "geometry_checks": 4096.0,
+          "attention_scores": 4096.0,
+          "query_rows": 64.0,
+          "key_rows": 64.0,
+          "message_edges": 32768.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 4096.0,
+          "attention_scores": 4096.0,
+          "query_rows": 64.0,
+          "key_rows": 64.0,
+          "message_edges": 32768.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 4096.0,
+          "query_rows": 64.0,
+          "key_rows": 64.0,
+          "attention_scores": 188.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 8.196333,
+        "positions": 5.194166999999972,
+        "edges": 4.592791999999957
+      }
+    },
+    {
+      "seed": 0,
+      "route": "distance",
+      "carriers": 8,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 9.5367431640625e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 72.0,
+          "geometry_checks": 64.0,
+          "message_edges": 512.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 64.0,
+          "message_edges": 512.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 64.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 1.600542000000038,
+        "positions": 1.7042500000000738,
+        "edges": 2.1101249999999627
+      }
+    },
+    {
+      "seed": 0,
+      "route": "distance",
+      "carriers": 32,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 9.5367431640625e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 288.0,
+          "geometry_checks": 1024.0,
+          "message_edges": 8192.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 1024.0,
+          "message_edges": 8192.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 1024.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 3.8074580000000413,
+        "positions": 1.9657500000000994,
+        "edges": 2.6350420000000874
+      }
+    },
+    {
+      "seed": 0,
+      "route": "distance",
+      "carriers": 64,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 9.5367431640625e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 576.0,
+          "geometry_checks": 4096.0,
+          "message_edges": 32768.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 4096.0,
+          "message_edges": 32768.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 4096.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 8.509249999999913,
+        "positions": 3.2307910000000106,
+        "edges": 4.054500000000072
+      }
+    },
+    {
+      "seed": 0,
+      "route": "adaptive",
+      "carriers": 8,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 1.430511474609375e-06
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 72.0,
+          "geometry_checks": 512.0,
+          "attention_scores": 512.0,
+          "query_rows": 64.0,
+          "key_rows": 64.0,
+          "message_edges": 512.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 512.0,
+          "attention_scores": 512.0,
+          "query_rows": 64.0,
+          "key_rows": 64.0,
+          "message_edges": 512.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 64.0,
+          "query_rows": 52.0,
+          "key_rows": 58.0,
+          "attention_scores": 140.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 2.921042000000096,
+        "positions": 3.0999999999998806,
+        "edges": 3.093374999999954
+      }
+    },
+    {
+      "seed": 0,
+      "route": "adaptive",
+      "carriers": 32,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 9.5367431640625e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 288.0,
+          "geometry_checks": 8192.0,
+          "attention_scores": 8192.0,
+          "query_rows": 256.0,
+          "key_rows": 256.0,
+          "message_edges": 8192.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 8192.0,
+          "attention_scores": 8192.0,
+          "query_rows": 256.0,
+          "key_rows": 256.0,
+          "message_edges": 8192.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 1024.0,
+          "query_rows": 52.0,
+          "key_rows": 58.0,
+          "attention_scores": 140.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 10.43666700000001,
+        "positions": 8.64104099999996,
+        "edges": 3.8253329999999863
+      }
+    },
+    {
+      "seed": 0,
+      "route": "adaptive",
+      "carriers": 64,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 9.5367431640625e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 576.0,
+          "geometry_checks": 32768.0,
+          "attention_scores": 32768.0,
+          "query_rows": 512.0,
+          "key_rows": 512.0,
+          "message_edges": 32768.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 32768.0,
+          "attention_scores": 32768.0,
+          "query_rows": 512.0,
+          "key_rows": 512.0,
+          "message_edges": 32768.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 4096.0,
+          "query_rows": 52.0,
+          "key_rows": 58.0,
+          "attention_scores": 140.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 29.112374999999968,
+        "positions": 26.334999999999997,
+        "edges": 5.067541999999925
+      }
+    },
+    {
+      "seed": 0,
+      "route": "direct",
+      "carriers": 8,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 4.76837158203125e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "attention_scores": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "attention_scores": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "attention_scores": 4.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 0.5672919999999415,
+        "positions": 0.6585830000003234,
+        "edges": 0.7187499999998792
+      }
+    },
+    {
+      "seed": 0,
+      "route": "direct",
+      "carriers": 32,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 4.76837158203125e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "attention_scores": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "attention_scores": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "attention_scores": 4.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 0.5578340000003124,
+        "positions": 0.6369170000000146,
+        "edges": 0.7103340000003122
+      }
+    },
+    {
+      "seed": 0,
+      "route": "direct",
+      "carriers": 64,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 4.76837158203125e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "attention_scores": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "attention_scores": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "attention_scores": 4.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 0.545542000000232,
+        "positions": 0.6404589999999821,
+        "edges": 0.7063340000001972
+      }
+    },
+    {
+      "seed": 1,
+      "route": "once",
+      "carriers": 8,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 1.1920928955078125e-06
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 72.0,
+          "geometry_checks": 64.0,
+          "attention_scores": 64.0,
+          "query_rows": 8.0,
+          "key_rows": 8.0,
+          "message_edges": 512.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 64.0,
+          "attention_scores": 64.0,
+          "query_rows": 8.0,
+          "key_rows": 8.0,
+          "message_edges": 512.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 64.0,
+          "query_rows": 8.0,
+          "key_rows": 8.0,
+          "attention_scores": 22.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 1.7010000000001746,
+        "positions": 1.8029589999999374,
+        "edges": 2.3609160000002127
+      }
+    },
+    {
+      "seed": 1,
+      "route": "once",
+      "carriers": 32,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 1.430511474609375e-06
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 288.0,
+          "geometry_checks": 1024.0,
+          "attention_scores": 1024.0,
+          "query_rows": 32.0,
+          "key_rows": 32.0,
+          "message_edges": 8192.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 1024.0,
+          "attention_scores": 1024.0,
+          "query_rows": 32.0,
+          "key_rows": 32.0,
+          "message_edges": 8192.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 1024.0,
+          "query_rows": 32.0,
+          "key_rows": 32.0,
+          "attention_scores": 92.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 3.867041999999987,
+        "positions": 2.7819579999999178,
+        "edges": 3.0821659999999973
+      }
+    },
+    {
+      "seed": 1,
+      "route": "once",
+      "carriers": 64,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 1.430511474609375e-06
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 576.0,
+          "geometry_checks": 4096.0,
+          "attention_scores": 4096.0,
+          "query_rows": 64.0,
+          "key_rows": 64.0,
+          "message_edges": 32768.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 4096.0,
+          "attention_scores": 4096.0,
+          "query_rows": 64.0,
+          "key_rows": 64.0,
+          "message_edges": 32768.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 4096.0,
+          "query_rows": 64.0,
+          "key_rows": 64.0,
+          "attention_scores": 188.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 8.766459000000282,
+        "positions": 5.2619580000001775,
+        "edges": 5.001707999999994
+      }
+    },
+    {
+      "seed": 1,
+      "route": "distance",
+      "carriers": 8,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 1.430511474609375e-06
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 72.0,
+          "geometry_checks": 64.0,
+          "message_edges": 512.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 64.0,
+          "message_edges": 512.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 64.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 1.6700420000002048,
+        "positions": 1.8336249999997278,
+        "edges": 2.2155409999999875
+      }
+    },
+    {
+      "seed": 1,
+      "route": "distance",
+      "carriers": 32,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 9.5367431640625e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 288.0,
+          "geometry_checks": 1024.0,
+          "message_edges": 8192.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 1024.0,
+          "message_edges": 8192.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 1024.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 4.073334000000095,
+        "positions": 2.0041669999999456,
+        "edges": 2.7857500000001423
+      }
+    },
+    {
+      "seed": 1,
+      "route": "distance",
+      "carriers": 64,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 9.5367431640625e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 576.0,
+          "geometry_checks": 4096.0,
+          "message_edges": 32768.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 4096.0,
+          "message_edges": 32768.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 4096.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 9.42237499999976,
+        "positions": 3.818166999999928,
+        "edges": 4.325082999999896
+      }
+    },
+    {
+      "seed": 1,
+      "route": "adaptive",
+      "carriers": 8,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 1.430511474609375e-06
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 72.0,
+          "geometry_checks": 512.0,
+          "attention_scores": 512.0,
+          "query_rows": 64.0,
+          "key_rows": 64.0,
+          "message_edges": 512.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 512.0,
+          "attention_scores": 512.0,
+          "query_rows": 64.0,
+          "key_rows": 64.0,
+          "message_edges": 512.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 64.0,
+          "query_rows": 52.0,
+          "key_rows": 58.0,
+          "attention_scores": 140.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 3.0534159999997534,
+        "positions": 3.3375420000001377,
+        "edges": 3.3550419999999193
+      }
+    },
+    {
+      "seed": 1,
+      "route": "adaptive",
+      "carriers": 32,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 9.5367431640625e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 288.0,
+          "geometry_checks": 8192.0,
+          "attention_scores": 8192.0,
+          "query_rows": 256.0,
+          "key_rows": 256.0,
+          "message_edges": 8192.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 8192.0,
+          "attention_scores": 8192.0,
+          "query_rows": 256.0,
+          "key_rows": 256.0,
+          "message_edges": 8192.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 1024.0,
+          "query_rows": 52.0,
+          "key_rows": 58.0,
+          "attention_scores": 140.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 9.713833000000172,
+        "positions": 8.78220900000004,
+        "edges": 3.5913750000000633
+      }
+    },
+    {
+      "seed": 1,
+      "route": "adaptive",
+      "carriers": 64,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 9.5367431640625e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 576.0,
+          "geometry_checks": 32768.0,
+          "attention_scores": 32768.0,
+          "query_rows": 512.0,
+          "key_rows": 512.0,
+          "message_edges": 32768.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 32768.0,
+          "attention_scores": 32768.0,
+          "query_rows": 512.0,
+          "key_rows": 512.0,
+          "message_edges": 32768.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 4096.0,
+          "query_rows": 52.0,
+          "key_rows": 58.0,
+          "attention_scores": 140.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 34.17420800000048,
+        "positions": 31.022917000000483,
+        "edges": 5.362542000000303
+      }
+    },
+    {
+      "seed": 1,
+      "route": "direct",
+      "carriers": 8,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 4.76837158203125e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "attention_scores": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "attention_scores": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "attention_scores": 4.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 0.5640829999995489,
+        "positions": 0.643750000000054,
+        "edges": 0.7134999999998115
+      }
+    },
+    {
+      "seed": 1,
+      "route": "direct",
+      "carriers": 32,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 4.76837158203125e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "attention_scores": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "attention_scores": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "attention_scores": 4.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 0.47254200000068636,
+        "positions": 0.5663340000001682,
+        "edges": 0.7232500000000641
+      }
+    },
+    {
+      "seed": 1,
+      "route": "direct",
+      "carriers": 64,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 4.76837158203125e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "attention_scores": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "attention_scores": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "attention_scores": 4.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 0.4566249999999883,
+        "positions": 0.557875000000152,
+        "edges": 0.6332499999999186
+      }
+    },
+    {
+      "seed": 2,
+      "route": "once",
+      "carriers": 8,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 1.3113021850585938e-06
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 72.0,
+          "geometry_checks": 64.0,
+          "attention_scores": 64.0,
+          "query_rows": 8.0,
+          "key_rows": 8.0,
+          "message_edges": 512.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 64.0,
+          "attention_scores": 64.0,
+          "query_rows": 8.0,
+          "key_rows": 8.0,
+          "message_edges": 512.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 64.0,
+          "query_rows": 8.0,
+          "key_rows": 8.0,
+          "attention_scores": 22.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 1.6302919999997556,
+        "positions": 1.7098749999995277,
+        "edges": 2.2796669999998187
+      }
+    },
+    {
+      "seed": 2,
+      "route": "once",
+      "carriers": 32,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 2.1457672119140625e-06
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 288.0,
+          "geometry_checks": 1024.0,
+          "attention_scores": 1024.0,
+          "query_rows": 32.0,
+          "key_rows": 32.0,
+          "message_edges": 8192.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 1024.0,
+          "attention_scores": 1024.0,
+          "query_rows": 32.0,
+          "key_rows": 32.0,
+          "message_edges": 8192.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 1024.0,
+          "query_rows": 32.0,
+          "key_rows": 32.0,
+          "attention_scores": 92.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 3.7932500000001923,
+        "positions": 2.821625000000161,
+        "edges": 2.9350419999998323
+      }
+    },
+    {
+      "seed": 2,
+      "route": "once",
+      "carriers": 64,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 2.1457672119140625e-06
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 576.0,
+          "geometry_checks": 4096.0,
+          "attention_scores": 4096.0,
+          "query_rows": 64.0,
+          "key_rows": 64.0,
+          "message_edges": 32768.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 4096.0,
+          "attention_scores": 4096.0,
+          "query_rows": 64.0,
+          "key_rows": 64.0,
+          "message_edges": 32768.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 4096.0,
+          "query_rows": 64.0,
+          "key_rows": 64.0,
+          "attention_scores": 188.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 8.193166999999946,
+        "positions": 5.336833000000318,
+        "edges": 4.969958000000219
+      }
+    },
+    {
+      "seed": 2,
+      "route": "distance",
+      "carriers": 8,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 9.5367431640625e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 72.0,
+          "geometry_checks": 64.0,
+          "message_edges": 512.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 64.0,
+          "message_edges": 512.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 64.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 1.6236249999996843,
+        "positions": 1.64912500000014,
+        "edges": 2.1154579999995704
+      }
+    },
+    {
+      "seed": 2,
+      "route": "distance",
+      "carriers": 32,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 9.5367431640625e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 288.0,
+          "geometry_checks": 1024.0,
+          "message_edges": 8192.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 1024.0,
+          "message_edges": 8192.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 1024.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 3.9716670000000676,
+        "positions": 1.9643330000000958,
+        "edges": 2.5878750000005724
+      }
+    },
+    {
+      "seed": 2,
+      "route": "distance",
+      "carriers": 64,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 9.5367431640625e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 576.0,
+          "geometry_checks": 4096.0,
+          "message_edges": 32768.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 4096.0,
+          "message_edges": 32768.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 4096.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 8.69887499999944,
+        "positions": 3.470250000000341,
+        "edges": 4.205374999999734
+      }
+    },
+    {
+      "seed": 2,
+      "route": "adaptive",
+      "carriers": 8,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 9.5367431640625e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 72.0,
+          "geometry_checks": 512.0,
+          "attention_scores": 512.0,
+          "query_rows": 64.0,
+          "key_rows": 64.0,
+          "message_edges": 512.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 512.0,
+          "attention_scores": 512.0,
+          "query_rows": 64.0,
+          "key_rows": 64.0,
+          "message_edges": 512.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 64.0,
+          "query_rows": 52.0,
+          "key_rows": 58.0,
+          "attention_scores": 140.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 3.008458000000047,
+        "positions": 3.25662499999968,
+        "edges": 3.1911249999998503
+      }
+    },
+    {
+      "seed": 2,
+      "route": "adaptive",
+      "carriers": 32,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 9.5367431640625e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 288.0,
+          "geometry_checks": 8192.0,
+          "attention_scores": 8192.0,
+          "query_rows": 256.0,
+          "key_rows": 256.0,
+          "message_edges": 8192.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 8192.0,
+          "attention_scores": 8192.0,
+          "query_rows": 256.0,
+          "key_rows": 256.0,
+          "message_edges": 8192.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 1024.0,
+          "query_rows": 52.0,
+          "key_rows": 58.0,
+          "attention_scores": 140.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 9.624167000000128,
+        "positions": 8.657750000000242,
+        "edges": 3.5152080000004915
+      }
+    },
+    {
+      "seed": 2,
+      "route": "adaptive",
+      "carriers": 64,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 9.5367431640625e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 576.0,
+          "geometry_checks": 32768.0,
+          "attention_scores": 32768.0,
+          "query_rows": 512.0,
+          "key_rows": 512.0,
+          "message_edges": 32768.0,
+          "transport_steps": 0.125
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 32768.0,
+          "attention_scores": 32768.0,
+          "query_rows": 512.0,
+          "key_rows": 512.0,
+          "message_edges": 32768.0,
+          "transport_steps": 0.125
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 60.0,
+          "geometry_checks": 4096.0,
+          "query_rows": 52.0,
+          "key_rows": 58.0,
+          "attention_scores": 140.0,
+          "message_edges": 140.0,
+          "transport_steps": 0.125
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 29.45025000000001,
+        "positions": 26.46129200000047,
+        "edges": 5.012624999999993
+      }
+    },
+    {
+      "seed": 2,
+      "route": "direct",
+      "carriers": 8,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 7.152557373046875e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "attention_scores": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "attention_scores": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "attention_scores": 4.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 0.4616250000006872,
+        "positions": 0.5636249999998455,
+        "edges": 0.6489580000001993
+      }
+    },
+    {
+      "seed": 2,
+      "route": "direct",
+      "carriers": 32,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 7.152557373046875e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "attention_scores": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "attention_scores": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "attention_scores": 4.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 0.4546659999995484,
+        "positions": 0.5569999999996966,
+        "edges": 0.6283749999997923
+      }
+    },
+    {
+      "seed": 2,
+      "route": "direct",
+      "carriers": 64,
+      "max_error": {
+        "positions": 0.0,
+        "edges": 7.152557373046875e-07
+      },
+      "counts_per_pair": {
+        "dense": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "attention_scores": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        },
+        "positions": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "attention_scores": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        },
+        "edges": {
+          "encoder_rows": 2.0,
+          "reaction_rows": 18.0,
+          "geometry_checks": 4.0,
+          "query_rows": 2.0,
+          "key_rows": 2.0,
+          "attention_scores": 4.0,
+          "message_edges": 4.0,
+          "transport_steps": 0.015625
+        }
+      },
+      "latency_ms_batch64": {
+        "dense": 0.44383300000028214,
+        "positions": 0.550458000000198,
+        "edges": 0.6252499999996886
+      }
+    }
+  ]
+}

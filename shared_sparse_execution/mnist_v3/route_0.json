@@ -1,0 +1,167 @@
+{
+  "one": {
+    "parameters": 1089,
+    "curve": [
+      2.0996272234206503,
+      2.117482418709613,
+      2.0150763988494873,
+      1.9517355447119855,
+      1.9244996385371431,
+      1.910707986101191,
+      1.908550130560043,
+      1.9039142410805885,
+      1.9060743920346523,
+      1.9133574024159858
+    ],
+    "calibration": {
+      "0.1": {
+        "threshold": -0.024889251217246056,
+        "fraction": 0.471296875,
+        "accuracy": 0.526,
+        "on_budget": false
+      },
+      "0.2": {
+        "threshold": -0.024889251217246056,
+        "fraction": 0.471296875,
+        "accuracy": 0.526,
+        "on_budget": false
+      },
+      "0.35": {
+        "threshold": -0.024889251217246056,
+        "fraction": 0.471296875,
+        "accuracy": 0.526,
+        "on_budget": false
+      }
+    },
+    "val_audits": [
+      {
+        "executed_rows": 954,
+        "full_rows": 2048,
+        "max_logit_error": 0.0,
+        "fractional_gate_share": 1.0
+      },
+      {
+        "executed_rows": 954,
+        "full_rows": 2048,
+        "max_logit_error": 0.0,
+        "fractional_gate_share": 1.0
+      },
+      {
+        "executed_rows": 954,
+        "full_rows": 2048,
+        "max_logit_error": 0.0,
+        "fractional_gate_share": 1.0
+      }
+    ]
+  },
+  "local": {
+    "parameters": 1089,
+    "curve": [
+      1.5617856117005045,
+      1.1340779896746291,
+      1.3478009396411004,
+      1.5577583249579086,
+      1.760226252231192,
+      1.9218975483103002,
+      1.9802960969032126,
+      1.9926106498596516,
+      1.9855079118241654,
+      1.9805623140740902
+    ],
+    "calibration": {
+      "0.1": {
+        "threshold": -0.02441909722983837,
+        "fraction": 0.27953125,
+        "accuracy": 0.444,
+        "on_budget": false
+      },
+      "0.2": {
+        "threshold": -0.02441909722983837,
+        "fraction": 0.27953125,
+        "accuracy": 0.444,
+        "on_budget": false
+      },
+      "0.35": {
+        "threshold": -0.03007701289789111,
+        "fraction": 0.349984375,
+        "accuracy": 0.445,
+        "on_budget": true
+      }
+    },
+    "val_audits": [
+      {
+        "executed_rows": 564,
+        "full_rows": 2048,
+        "max_logit_error": 0.0,
+        "fractional_gate_share": 1.0
+      },
+      {
+        "executed_rows": 564,
+        "full_rows": 2048,
+        "max_logit_error": 0.0,
+        "fractional_gate_share": 1.0
+      },
+      {
+        "executed_rows": 723,
+        "full_rows": 2048,
+        "max_logit_error": 0.0,
+        "fractional_gate_share": 1.0
+      }
+    ]
+  },
+  "adaptive": {
+    "parameters": 1089,
+    "curve": [
+      1.2924263046142903,
+      0.9437166636294507,
+      0.7673899188954779,
+      0.6091032044050542,
+      0.6015894225937255,
+      0.5978658158094325,
+      0.7168423939258495,
+      0.743713693098819,
+      0.7949732224991981,
+      0.85186767578125
+    ],
+    "calibration": {
+      "0.1": {
+        "threshold": 0.192626953125,
+        "fraction": 0.09990625,
+        "accuracy": 0.206,
+        "on_budget": true
+      },
+      "0.2": {
+        "threshold": -0.07438717127661221,
+        "fraction": 0.2,
+        "accuracy": 0.374,
+        "on_budget": true
+      },
+      "0.35": {
+        "threshold": -0.3292856684420258,
+        "fraction": 0.349984375,
+        "accuracy": 0.857,
+        "on_budget": true
+      }
+    },
+    "val_audits": [
+      {
+        "executed_rows": 203,
+        "full_rows": 2048,
+        "max_logit_error": 0.0,
+        "fractional_gate_share": 1.0
+      },
+      {
+        "executed_rows": 405,
+        "full_rows": 2048,
+        "max_logit_error": 0.0,
+        "fractional_gate_share": 1.0
+      },
+      {
+        "executed_rows": 766,
+        "full_rows": 2048,
+        "max_logit_error": 0.0,
+        "fractional_gate_share": 1.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "seed": 1,
+  "parameters": 306954,
+  "curve": [
+    {
+      "epoch": 1,
+      "loss": 1.6592543362937076,
+      "val_accuracy": 0.559
+    },
+    {
+      "epoch": 2,
+      "loss": 0.905315490162119,
+      "val_accuracy": 0.748
+    },
+    {
+      "epoch": 3,
+      "loss": 0.6433750586782364,
+      "val_accuracy": 0.849
+    },
+    {
+      "epoch": 4,
+      "loss": 0.4639235022775036,
+      "val_accuracy": 0.875
+    },
+    {
+      "epoch": 5,
+      "loss": 0.37164808869203353,
+      "val_accuracy": 0.874
+    },
+    {
+      "epoch": 6,
+      "loss": 0.3130297352104111,
+      "val_accuracy": 0.89
+    }
+  ]
+}
