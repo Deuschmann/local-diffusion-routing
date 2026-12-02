@@ -1,0 +1,177 @@
+{
+  "settings": {
+    "seeds": [
+      0
+    ],
+    "epochs": 20,
+    "steps": 8,
+    "threads": 2,
+    "node_batch_limit": 24000,
+    "width": 24,
+    "query_width": 8,
+    "reaction_hidden": 48,
+    "adamw_lr": 0.002,
+    "weight_decay": 0.0001,
+    "torch": "2.11.0",
+    "pyg": "2.7.0",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "dataset": "457f991958f8c050adc4e1a42cde0477e450b67cea5af8e5c42ac938d0d584a6",
+    "code": {
+      "peptide_data.py": "0e672bc21b401a69f4b0e08584795e77bb5b542741175c087b344f2192c7064d",
+      "peptide_models.py": "54ef712efedfae1c575a7b54bcc8d82e683a79b0c1873e552d1f213dfc8a0d08",
+      "train_peptides.py": "c634274801d0a0e2b7c6fae9a1f941bb2c7eedaf3f57a8bdd83ef8fa33de8ab2",
+      "peptide_transport_ablation.py": "c39625cc292520559c77b87893af4dde4124a9e4dd4f54a163a0206a3a17f0f5",
+      "train_peptides_duration.py": "78fb6a203a02051ef7fea8588c4a8d46eecd9f711beede9f83cd1e40ac125e7c"
+    },
+    "evaluated_splits": [
+      "train",
+      "val"
+    ],
+    "input_skip": 0.1
+  },
+  "variant": "uniform_pool",
+  "parameters": 7043,
+  "checkpoint": "048896d66d5c0617705aa94f059406bc52dc5150e387d585ccb13dcced09a8d6",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.4246065698672032,
+      "validation": 0.23638486317871849,
+      "seconds": 28.85402866732329,
+      "batches": 69
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.35706402210221777,
+      "validation": 0.24140855493503136,
+      "seconds": 33.39447350054979,
+      "batches": 69
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.35696001113324927,
+      "validation": 0.2429207469442693,
+      "seconds": 33.182098500430584,
+      "batches": 69
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3561469865018043,
+      "validation": 0.25815723557449505,
+      "seconds": 31.034064582549036,
+      "batches": 69
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.34473449596460315,
+      "validation": 0.2691492491722019,
+      "seconds": 31.41090154182166,
+      "batches": 69
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.32558368254398956,
+      "validation": 0.3061737335583005,
+      "seconds": 30.66368441749364,
+      "batches": 69
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.3158086192780647,
+      "validation": 0.31296058422347284,
+      "seconds": 33.28845608327538,
+      "batches": 69
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.310733373614325,
+      "validation": 0.3236178670363963,
+      "seconds": 38.21381025016308,
+      "batches": 69
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.30559791905292566,
+      "validation": 0.33534641829231404,
+      "seconds": 35.88031604047865,
+      "batches": 69
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.30025287296461023,
+      "validation": 0.3504918228440364,
+      "seconds": 49.49612125009298,
+      "batches": 69
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.2962403249913368,
+      "validation": 0.3586737627262499,
+      "seconds": 47.69206391554326,
+      "batches": 69
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.2945228776206141,
+      "validation": 0.37215416984274546,
+      "seconds": 37.68465704191476,
+      "batches": 69
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.29174783480340155,
+      "validation": 0.38121021620087747,
+      "seconds": 33.48875366616994,
+      "batches": 69
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.2897914544395778,
+      "validation": 0.37265577315436293,
+      "seconds": 32.98732087481767,
+      "batches": 69
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.2891182074512261,
+      "validation": 0.37403169180156254,
+      "seconds": 40.53035000059754,
+      "batches": 69
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.2861704701098843,
+      "validation": 0.38838067837772805,
+      "seconds": 40.87440258357674,
+      "batches": 69
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.28317895661229675,
+      "validation": 0.3955087452869993,
+      "seconds": 48.43600554205477,
+      "batches": 69
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.2797351494647454,
+      "validation": 0.39542211345977907,
+      "seconds": 36.792735332623124,
+      "batches": 69
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.2772351239902386,
+      "validation": 0.40863560013960437,
+      "seconds": 33.76447445806116,
+      "batches": 69
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.2753262450729591,
+      "validation": 0.4088806253492544,
+      "seconds": 45.08626312483102,
+      "batches": 69
+    }
+  ]
+}

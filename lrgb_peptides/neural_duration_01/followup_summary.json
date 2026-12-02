@@ -1,0 +1,877 @@
+{
+  "split": "val",
+  "dataset": "457f991958f8c050adc4e1a42cde0477e450b67cea5af8e5c42ac938d0d584a6",
+  "graphs": 2331,
+  "diameter_bins": [
+    38,
+    52,
+    75
+  ],
+  "diameter_bin_counts": [
+    613,
+    557,
+    594,
+    567
+  ],
+  "disconnected_graphs": 28,
+  "duration": {
+    "func_dynamic": {
+      "milestones": [
+        {
+          "epoch": 8,
+          "validation": 0.32263982983111045,
+          "train_loss": 0.31109670754792035,
+          "batches": 69,
+          "metric_key": 0.32263982983111045,
+          "training_metric": 0.32000723492259203,
+          "seconds": 24.83874133322388
+        },
+        {
+          "epoch": 20,
+          "validation": 0.434037685699655,
+          "train_loss": 0.2622688794913499,
+          "batches": 69,
+          "metric_key": 0.434037685699655,
+          "training_metric": 0.44011722986981966,
+          "seconds": 46.371079792268574
+        },
+        {
+          "epoch": 40,
+          "validation": 0.49590472627625565,
+          "train_loss": 0.2386924933264221,
+          "batches": 69,
+          "metric_key": 0.49590472627625565,
+          "training_metric": 0.5044494131621505,
+          "seconds": 56.2963028755039
+        },
+        {
+          "epoch": 60,
+          "validation": 0.5215480808088707,
+          "train_loss": 0.22261358603187228,
+          "batches": 69,
+          "metric_key": 0.5215480808088707,
+          "training_metric": 0.5498882186499274,
+          "seconds": 47.79422637447715
+        },
+        {
+          "epoch": 80,
+          "validation": 0.5448850322196811,
+          "train_loss": 0.21066087721914484,
+          "batches": 69,
+          "metric_key": 0.5448850322196811,
+          "training_metric": 0.5915703811156049,
+          "seconds": 29.473673917353153
+        }
+      ],
+      "validation_best": {
+        "epoch": 80,
+        "validation": 0.5448850322196811,
+        "train_loss": 0.21066087721914484,
+        "batches": 69,
+        "metric_key": 0.5448850322196811,
+        "training_metric": 0.5915703811156049,
+        "seconds": 29.473673917353153
+      },
+      "last_10_validation_mean": 0.5338772745723163,
+      "validation_diameter_bins": [
+        {
+          "graphs": 613,
+          "score": 0.5091303590983379,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "graphs": 557,
+          "score": 0.5531327630811068,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "graphs": 594,
+          "score": 0.506568932038109,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "graphs": 567,
+          "score": 0.4569907901013933,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "checkpoint_sha256": "bbe7fbac2074f0b3142abcf3e8c61a96ef55be41544f383c5a7832c96e9f3d0f",
+      "epoch_seconds": 2908.652272119187,
+      "same_checkpoint_frozen_validation": 0.31849603272969423
+    },
+    "func_fixed": {
+      "milestones": [
+        {
+          "epoch": 8,
+          "validation": 0.33487208263421864,
+          "train_loss": 0.3095861107542895,
+          "batches": 69,
+          "metric_key": 0.33487208263421864,
+          "training_metric": 0.32708751145307047,
+          "seconds": 18.76374708302319
+        },
+        {
+          "epoch": 20,
+          "validation": 0.4256963081585229,
+          "train_loss": 0.26392989076566004,
+          "batches": 69,
+          "metric_key": 0.4256963081585229,
+          "training_metric": 0.4346192499116508,
+          "seconds": 39.63060316629708
+        },
+        {
+          "epoch": 40,
+          "validation": 0.5021642951563758,
+          "train_loss": 0.24077772878218387,
+          "batches": 69,
+          "metric_key": 0.5021642951563758,
+          "training_metric": 0.5086390135486082,
+          "seconds": 19.086381416767836
+        },
+        {
+          "epoch": 60,
+          "validation": 0.5190580996306025,
+          "train_loss": 0.22467703080695609,
+          "batches": 69,
+          "metric_key": 0.5190580996306025,
+          "training_metric": 0.544740348688371,
+          "seconds": 18.03252329211682
+        },
+        {
+          "epoch": 80,
+          "validation": 0.5329073384936012,
+          "train_loss": 0.21241904903149258,
+          "batches": 69,
+          "metric_key": 0.5329073384936012,
+          "training_metric": 0.5783158674539204,
+          "seconds": 19.89933820720762
+        }
+      ],
+      "validation_best": {
+        "epoch": 79,
+        "validation": 0.5388105217191697,
+        "train_loss": 0.21451592078243475,
+        "batches": 69,
+        "metric_key": 0.5388105217191697,
+        "seconds": 12.506486584432423
+      },
+      "last_10_validation_mean": 0.5312906110987553,
+      "validation_diameter_bins": [
+        {
+          "graphs": 613,
+          "score": 0.48504566881255473,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "graphs": 557,
+          "score": 0.5285261716490729,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "graphs": 594,
+          "score": 0.4842743416300013,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "graphs": 567,
+          "score": 0.5074152705410353,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "checkpoint_sha256": "a4a85617bf18dd83878e70a69d6e52811b3b3c0eec9cd7be60fae463cb2e31aa",
+      "epoch_seconds": 1241.557708580047
+    },
+    "func_gine": {
+      "milestones": [
+        {
+          "epoch": 8,
+          "validation": 0.30422683576522125,
+          "train_loss": 0.31692964313686756,
+          "batches": 69,
+          "metric_key": 0.30422683576522125,
+          "training_metric": 0.30186216597048726,
+          "seconds": 16.325183332897723
+        },
+        {
+          "epoch": 20,
+          "validation": 0.4056395747474659,
+          "train_loss": 0.2733406405086103,
+          "batches": 69,
+          "metric_key": 0.4056395747474659,
+          "training_metric": 0.4041722297709008,
+          "seconds": 45.00456549972296
+        },
+        {
+          "epoch": 40,
+          "validation": 0.4610703179351744,
+          "train_loss": 0.2544354405524074,
+          "batches": 69,
+          "metric_key": 0.4610703179351744,
+          "training_metric": 0.45445505313958895,
+          "seconds": 15.884018916636705
+        },
+        {
+          "epoch": 60,
+          "validation": 0.48824946516452183,
+          "train_loss": 0.24576887985070547,
+          "batches": 69,
+          "metric_key": 0.48824946516452183,
+          "training_metric": 0.4884990710445073,
+          "seconds": 16.24629983305931
+        },
+        {
+          "epoch": 80,
+          "validation": 0.5099084926958943,
+          "train_loss": 0.23788670137308646,
+          "batches": 69,
+          "metric_key": 0.5099084926958943,
+          "training_metric": 0.5103901210237526,
+          "seconds": 16.60608758404851
+        }
+      ],
+      "validation_best": {
+        "epoch": 77,
+        "validation": 0.5166054918830484,
+        "train_loss": 0.2368413384841836,
+        "batches": 69,
+        "metric_key": 0.5166054918830484,
+        "seconds": 10.588037666864693
+      },
+      "last_10_validation_mean": 0.5040993411952234,
+      "validation_diameter_bins": [
+        {
+          "graphs": 613,
+          "score": 0.46096654302921525,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "graphs": 557,
+          "score": 0.4961695439457631,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "graphs": 594,
+          "score": 0.41669783422336804,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "graphs": 567,
+          "score": 0.4412823910011694,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "checkpoint_sha256": "5e8e8aa685c610afdf2f00c0ceda4a156388e9ff1ce1d748311666c3e96c4cd6",
+      "epoch_seconds": 1056.9595392849296
+    },
+    "struct_dynamic": {
+      "milestones": [
+        {
+          "epoch": 8,
+          "validation": 0.33330586552619934,
+          "train_loss": 0.33402066990949103,
+          "batches": 69,
+          "metric_key": -0.33330586552619934,
+          "training_metric": 0.3454884886741638,
+          "seconds": 25.139729750342667
+        },
+        {
+          "epoch": 20,
+          "validation": 0.2775905728340149,
+          "train_loss": 0.2943859067947968,
+          "batches": 69,
+          "metric_key": -0.2775905728340149,
+          "training_metric": 0.28906217217445374,
+          "seconds": 22.47301495820284
+        },
+        {
+          "epoch": 40,
+          "validation": 0.27758529782295227,
+          "train_loss": 0.2875597090392873,
+          "batches": 69,
+          "metric_key": -0.27758529782295227,
+          "training_metric": 0.2864057421684265,
+          "seconds": 25.921855499967933
+        },
+        {
+          "epoch": 60,
+          "validation": 0.26543086767196655,
+          "train_loss": 0.2740483316390411,
+          "batches": 69,
+          "metric_key": -0.26543086767196655,
+          "training_metric": 0.273068368434906,
+          "seconds": 23.144985666498542
+        },
+        {
+          "epoch": 80,
+          "validation": 0.26306599378585815,
+          "train_loss": 0.2713381496892459,
+          "batches": 69,
+          "metric_key": -0.26306599378585815,
+          "training_metric": 0.27069517970085144,
+          "seconds": 24.40881666727364
+        }
+      ],
+      "validation_best": {
+        "epoch": 71,
+        "validation": 0.26204636693000793,
+        "train_loss": 0.2737563597983208,
+        "batches": 69,
+        "metric_key": -0.26204636693000793,
+        "seconds": 15.18886070791632
+      },
+      "last_10_validation_mean": 0.2642786681652069,
+      "validation_diameter_bins": [
+        {
+          "graphs": 613,
+          "score": 0.16066992282867432,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "graphs": 557,
+          "score": 0.19176943600177765,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "graphs": 594,
+          "score": 0.24952685832977295,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "graphs": 567,
+          "score": 0.45380038022994995,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "checkpoint_sha256": "21054e0b771684771f7080982d2631547d06ce74639cce509076aaea13859ab8",
+      "epoch_seconds": 1306.5875455830246,
+      "same_checkpoint_frozen_validation": 0.5731608271598816
+    },
+    "struct_fixed": {
+      "milestones": [
+        {
+          "epoch": 8,
+          "validation": 0.3196198046207428,
+          "train_loss": 0.3413322507471278,
+          "batches": 69,
+          "metric_key": -0.3196198046207428,
+          "training_metric": 0.33089491724967957,
+          "seconds": 17.70699395891279
+        },
+        {
+          "epoch": 20,
+          "validation": 0.2879325747489929,
+          "train_loss": 0.30460749804109766,
+          "batches": 69,
+          "metric_key": -0.2879325747489929,
+          "training_metric": 0.3001951277256012,
+          "seconds": 19.082006875425577
+        },
+        {
+          "epoch": 40,
+          "validation": 0.28376269340515137,
+          "train_loss": 0.28473226920418115,
+          "batches": 69,
+          "metric_key": -0.28376269340515137,
+          "training_metric": 0.29021155834198,
+          "seconds": 19.616923708468676
+        },
+        {
+          "epoch": 60,
+          "validation": 0.27127352356910706,
+          "train_loss": 0.2828523356845413,
+          "batches": 69,
+          "metric_key": -0.27127352356910706,
+          "training_metric": 0.2796943187713623,
+          "seconds": 18.85614512488246
+        },
+        {
+          "epoch": 80,
+          "validation": 0.2702491879463196,
+          "train_loss": 0.2771946047095285,
+          "batches": 69,
+          "metric_key": -0.2702491879463196,
+          "training_metric": 0.2795511484146118,
+          "seconds": 19.196951707825065
+        }
+      ],
+      "validation_best": {
+        "epoch": 74,
+        "validation": 0.26644566655158997,
+        "train_loss": 0.28195475840914075,
+        "batches": 69,
+        "metric_key": -0.26644566655158997,
+        "seconds": 13.099080000072718
+      },
+      "last_10_validation_mean": 0.26942919194698334,
+      "validation_diameter_bins": [
+        {
+          "graphs": 613,
+          "score": 0.16040223836898804,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "graphs": 557,
+          "score": 0.18959519267082214,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "graphs": 594,
+          "score": 0.24806682765483856,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "graphs": 567,
+          "score": 0.47584131360054016,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "checkpoint_sha256": "1f4b62c86ee2976bd96b95f7b1a4c7c8d4a7e88a0a0d980b3c5e9248192a0e23",
+      "epoch_seconds": 1037.3709338000044
+    },
+    "struct_gine": {
+      "milestones": [
+        {
+          "epoch": 8,
+          "validation": 0.3679177463054657,
+          "train_loss": 0.38614674495614093,
+          "batches": 69,
+          "metric_key": -0.3679177463054657,
+          "training_metric": 0.37780335545539856,
+          "seconds": 16.244190957397223
+        },
+        {
+          "epoch": 20,
+          "validation": 0.30513349175453186,
+          "train_loss": 0.3203289137370344,
+          "batches": 69,
+          "metric_key": -0.30513349175453186,
+          "training_metric": 0.3163829743862152,
+          "seconds": 15.951820209622383
+        },
+        {
+          "epoch": 40,
+          "validation": 0.28061169385910034,
+          "train_loss": 0.2907852053210355,
+          "batches": 69,
+          "metric_key": -0.28061169385910034,
+          "training_metric": 0.2887328863143921,
+          "seconds": 13.701009291224182
+        },
+        {
+          "epoch": 60,
+          "validation": 0.27094900608062744,
+          "train_loss": 0.283426939793255,
+          "batches": 69,
+          "metric_key": -0.27094900608062744,
+          "training_metric": 0.2807539701461792,
+          "seconds": 13.905004125088453
+        },
+        {
+          "epoch": 80,
+          "validation": 0.26866230368614197,
+          "train_loss": 0.2776433879482573,
+          "batches": 69,
+          "metric_key": -0.26866230368614197,
+          "training_metric": 0.2787243127822876,
+          "seconds": 14.03517762478441
+        }
+      ],
+      "validation_best": {
+        "epoch": 78,
+        "validation": 0.265168696641922,
+        "train_loss": 0.2766995386800904,
+        "batches": 69,
+        "metric_key": -0.265168696641922,
+        "seconds": 9.15515366755426
+      },
+      "last_10_validation_mean": 0.26933557987213136,
+      "validation_diameter_bins": [
+        {
+          "graphs": 613,
+          "score": 0.1604004204273224,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "graphs": 557,
+          "score": 0.19171330332756042,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "graphs": 594,
+          "score": 0.24900120496749878,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "graphs": 567,
+          "score": 0.4675338864326477,
+          "labels": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "checkpoint_sha256": "370e09fee7ea514e6eef9cf79f99bb4289911ea3f98ad5d758c3276b53997cf8",
+      "epoch_seconds": 781.1917388336733
+    }
+  },
+  "ablations": {
+    "固定边权原配置": {
+      "validation_round_8": 0.33487208263421864,
+      "validation_round_20": 0.4256963081585229,
+      "validation_best": {
+        "epoch": 19,
+        "validation": 0.4320891149094411,
+        "train_loss": 0.2648053205963494,
+        "batches": 69,
+        "metric_key": 0.4320891149094411,
+        "seconds": 39.14833754114807
+      },
+      "delta_to_matched_round_20": 0.0,
+      "train_loss_round_20": 0.26392989076566004,
+      "parameters": 7043
+    },
+    "均匀池化": {
+      "validation_round_8": 0.3236178670363963,
+      "validation_round_20": 0.4088806253492544,
+      "validation_best": {
+        "epoch": 20,
+        "train_loss": 0.2753262450729591,
+        "validation": 0.4088806253492544,
+        "seconds": 45.08626312483102,
+        "batches": 69
+      },
+      "delta_to_matched_round_20": -0.016815682809268484,
+      "train_loss_round_20": 0.2753262450729591,
+      "parameters": 7043
+    },
+    "初始状态跳连": {
+      "validation_round_8": 0.3142945692789094,
+      "validation_round_20": 0.429186070067304,
+      "validation_best": {
+        "epoch": 20,
+        "train_loss": 0.264124706171561,
+        "validation": 0.429186070067304,
+        "seconds": 36.28203716687858,
+        "batches": 69
+      },
+      "delta_to_matched_round_20": 0.0034897619087811416,
+      "train_loss_round_20": 0.264124706171561,
+      "parameters": 7043
+    },
+    "读出不做 LayerNorm": {
+      "validation_round_8": 0.34260195502561835,
+      "validation_round_20": 0.42801920174840663,
+      "validation_best": {
+        "epoch": 20,
+        "train_loss": 0.27279652287994605,
+        "validation": 0.42801920174840663,
+        "seconds": 17.428367250598967,
+        "batches": 69
+      },
+      "delta_to_matched_round_20": 0.0023228935898837455,
+      "train_loss_round_20": 0.27279652287994605,
+      "parameters": 7043
+    },
+    "图级保留率": {
+      "validation_round_8": 0.3285120992991764,
+      "validation_round_20": 0.4420644552701787,
+      "validation_best": {
+        "epoch": 20,
+        "train_loss": 0.2627299533805985,
+        "validation": 0.4420644552701787,
+        "seconds": 15.868384750559926,
+        "batches": 69
+      },
+      "delta_to_matched_round_20": 0.0,
+      "train_loss_round_20": 0.2627299533805985,
+      "parameters": 7067
+    },
+    "节点级保留率": {
+      "validation_round_8": 0.32894045300257074,
+      "validation_round_20": 0.4437614175883553,
+      "validation_best": {
+        "epoch": 20,
+        "train_loss": 0.262239051685817,
+        "validation": 0.4437614175883553,
+        "seconds": 13.086978583596647,
+        "batches": 69
+      },
+      "delta_to_matched_round_20": 0.0016969623181766202,
+      "train_loss_round_20": 0.262239051685817,
+      "parameters": 7067
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "state_sha256": "0cd266ba770189a223ef473db23133bdbe86a76fb7e1b781c43e56535e55d67f",
+  "settings": {
+    "seeds": [
+      0
+    ],
+    "epochs": 12,
+    "steps": 8,
+    "threads": 1,
+    "node_batch_limit": 24000,
+    "width": 24,
+    "query_width": 8,
+    "reaction_hidden": 48,
+    "adamw_lr": 0.002,
+    "weight_decay": 0.0001,
+    "torch": "2.11.0",
+    "pyg": "2.7.0",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "dataset": "457f991958f8c050adc4e1a42cde0477e450b67cea5af8e5c42ac938d0d584a6",
+    "code": {
+      "peptide_data.py": "0e672bc21b401a69f4b0e08584795e77bb5b542741175c087b344f2192c7064d",
+      "peptide_models.py": "54ef712efedfae1c575a7b54bcc8d82e683a79b0c1873e552d1f213dfc8a0d08",
+      "train_peptides.py": "c634274801d0a0e2b7c6fae9a1f941bb2c7eedaf3f57a8bdd83ef8fa33de8ab2",
+      "train_convergence.py": "257dd4575f5806d8d5faaddffb9aa669dc5a11db2625148529a848b7c5880dcc",
+      "ablation_models.py": "09ade603d62981e4f4df5f8e7b61b57925f3301e99d5e557c5b174e0dc4ac978"
+    },
+    "seed": 0,
+    "task": "func",
+    "mode": "fixed",
+    "variant": "uniform",
+    "scheduler": {
+      "name": "cosine",
+      "end_lr": 2e-05
+    },
+    "validation_graphs": 2278,
+    "validation_filter": "reject train tensor matches"
+  },
+  "parameters": 7043,
+  "best": {
+    "key": 0.30791521563332913,
+    "validation": 0.30791521563332913,
+    "epoch": 11
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "validation": 0.23615333134408611,
+      "train_loss": 0.4246065698672032,
+      "mean_grad_norm": 0.1661386075767054,
+      "lr": 0.002,
+      "batches": 69,
+      "seconds": 38.208335999399424
+    },
+    {
+      "epoch": 2,
+      "validation": 0.24023492258772852,
+      "train_loss": 0.3570625246434972,
+      "mean_grad_norm": 0.07237072067632191,
+      "lr": 0.0019662665680261772,
+      "batches": 69,
+      "seconds": 44.47743166703731
+    },
+    {
+      "epoch": 3,
+      "validation": 0.2407475017586516,
+      "train_loss": 0.35695198351058405,
+      "mean_grad_norm": 0.0723201319899248,
+      "lr": 0.0018673651497465942,
+      "batches": 69,
+      "seconds": 29.10237474925816
+    },
+    {
+      "epoch": 4,
+      "validation": 0.25199400282637213,
+      "train_loss": 0.356385904809703,
+      "mean_grad_norm": 0.07820634457512178,
+      "lr": 0.0017100357133746817,
+      "batches": 69,
+      "seconds": 37.26838583406061
+    },
+    {
+      "epoch": 5,
+      "validation": 0.23651991145094278,
+      "train_loss": 0.35197167292885156,
+      "mean_grad_norm": 0.10756073541183403,
+      "lr": 0.0015049999999999998,
+      "batches": 69,
+      "seconds": 31.37940587475896
+    },
+    {
+      "epoch": 6,
+      "validation": 0.2763022503522604,
+      "train_loss": 0.3364025414853856,
+      "mean_grad_norm": 0.25187268702016363,
+      "lr": 0.0012662308546514955,
+      "batches": 69,
+      "seconds": 35.44008200056851
+    },
+    {
+      "epoch": 7,
+      "validation": 0.29588738806026227,
+      "train_loss": 0.3224972076174142,
+      "mean_grad_norm": 0.3642165222461673,
+      "lr": 0.00101,
+      "batches": 69,
+      "seconds": 36.36311599984765
+    },
+    {
+      "epoch": 8,
+      "validation": 0.3024881120537469,
+      "train_loss": 0.31582748069279437,
+      "mean_grad_norm": 0.3884733148675034,
+      "lr": 0.0007537691453485047,
+      "batches": 69,
+      "seconds": 37.21893412433565
+    },
+    {
+      "epoch": 9,
+      "validation": 0.30672529876685495,
+      "train_loss": 0.3123652930708899,
+      "mean_grad_norm": 0.30449483284483786,
+      "lr": 0.0005150000000000003,
+      "batches": 69,
+      "seconds": 42.41194395907223
+    },
+    {
+      "epoch": 10,
+      "validation": 0.30718574737274,
+      "train_loss": 0.31085014991138293,
+      "mean_grad_norm": 0.3281247460323831,
+      "lr": 0.000309964286625318,
+      "batches": 69,
+      "seconds": 56.38504100032151
+    },
+    {
+      "epoch": 11,
+      "validation": 0.30791521563332913,
+      "train_loss": 0.3098755012387815,
+      "mean_grad_norm": 0.303837465527265,
+      "lr": 0.00015263485025340568,
+      "batches": 69,
+      "seconds": 60.71414508484304
+    },
+    {
+      "epoch": 12,
+      "validation": 0.3068033731219597,
+      "train_loss": 0.30924878258636035,
+      "mean_grad_norm": 0.25592414484075876,
+      "lr": 5.3733431973822484e-05,
+      "batches": 69,
+      "seconds": 54.89223287533969
+    }
+  ]
+}

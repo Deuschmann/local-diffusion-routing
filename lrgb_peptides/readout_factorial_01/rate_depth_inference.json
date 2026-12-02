@@ -1,0 +1,82 @@
+{
+  "val_count": 2278,
+  "scope": "Agent-2 seed-0 best checkpoints, inference only, no refitting",
+  "runs": [
+    {
+      "task": "func",
+      "mode": "dynamic",
+      "checkpoint": {
+        "sha256": "bbe7fbac2074f0b3142abcf3e8c61a96ef55be41544f383c5a7832c96e9f3d0f",
+        "epoch": 80,
+        "learned_scalar_rate": 0.8554952144622803
+      },
+      "scores": {
+        "learned": {
+          "8": 0.5411708791246141,
+          "16": 0.2687374119733095
+        },
+        "0.95": {
+          "8": 0.48131859983960634,
+          "16": 0.2599034155229309
+        }
+      }
+    },
+    {
+      "task": "func",
+      "mode": "fixed",
+      "checkpoint": {
+        "sha256": "a4a85617bf18dd83878e70a69d6e52811b3b3c0eec9cd7be60fae463cb2e31aa",
+        "epoch": 79,
+        "learned_scalar_rate": 0.8799245953559875
+      },
+      "scores": {
+        "learned": {
+          "8": 0.5409232418854877,
+          "16": 0.2770788230528003
+        },
+        "0.95": {
+          "8": 0.5269326329052708,
+          "16": 0.2708419258504941
+        }
+      }
+    },
+    {
+      "task": "struct",
+      "mode": "dynamic",
+      "checkpoint": {
+        "sha256": "21054e0b771684771f7080982d2631547d06ce74639cce509076aaea13859ab8",
+        "epoch": 71,
+        "learned_scalar_rate": 0.8110477328300476
+      },
+      "scores": {
+        "learned": {
+          "8": 0.2603332996368408,
+          "16": 0.33551761507987976
+        },
+        "0.95": {
+          "8": 0.30470743775367737,
+          "16": 0.42697253823280334
+        }
+      }
+    },
+    {
+      "task": "struct",
+      "mode": "fixed",
+      "checkpoint": {
+        "sha256": "1f4b62c86ee2976bd96b95f7b1a4c7c8d4a7e88a0a0d980b3c5e9248192a0e23",
+        "epoch": 74,
+        "learned_scalar_rate": 0.7812525033950806
+      },
+      "scores": {
+        "learned": {
+          "8": 0.26510611176490784,
+          "16": 0.30069923400878906
+        },
+        "0.95": {
+          "8": 0.2767673134803772,
+          "16": 0.3162475824356079
+        }
+      }
+    }
+  ]
+}

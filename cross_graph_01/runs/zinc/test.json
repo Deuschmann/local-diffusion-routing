@@ -1,0 +1,276 @@
+{
+  "protocol": {
+    "dataset": "zinc",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "modes": [
+      "sender",
+      "receiver",
+      "gine"
+    ],
+    "epochs": 80,
+    "steps": 8,
+    "dims": {
+      "WIDTH": 48,
+      "QUERY_WIDTH": 16,
+      "REACTION_WIDTH": 96
+    },
+    "learning_rate": 0.002,
+    "final_learning_rate": 2e-05,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0001,
+    "max_nodes": 6000,
+    "max_graphs": 256,
+    "threads": 2,
+    "torch": "2.11.0",
+    "pyg": "2.7.0",
+    "graphs": {
+      "train": 10000,
+      "val": 999
+    },
+    "readout": "mass-weighted mean (uniform for GINE), log1p(N)/6, shared head layout",
+    "checkpoint_metric": "mae",
+    "data_sha256": {
+      "train.pt": "10b355f89c071b0eafdba2aee7428fc29e8e1955f45ebcc28759f9efc06e60e6",
+      "val.pt": "b8fdbbbcd2654a79da5f3ade9467c82e8b63a0a6568e8a2f81e3d5ab6f5a0c88"
+    },
+    "code_sha256": {
+      "experiment.py": "b276aa0def2ff53590d9c202ec5b458923f15b060e99ef0f61ccea01d2c1dff0",
+      "peptide_models.py": "54ef712efedfae1c575a7b54bcc8d82e683a79b0c1873e552d1f213dfc8a0d08",
+      "ablation_models.py": "09ade603d62981e4f4df5f8e7b61b57925f3301e99d5e557c5b174e0dc4ac978",
+      "train_peptides.py": "c634274801d0a0e2b7c6fae9a1f941bb2c7eedaf3f57a8bdd83ef8fa33de8ab2",
+      "data_dd.py": "82d406889f5ace65d6cf48df923a79e1e1b3a825797acba2bcfe93251985fb84",
+      "zinc_experiment.py": "67f7e840c71d74346f6255bbaacc15ee02c6b232ea4c16617eb549b62e1031bc"
+    },
+    "official_val_graphs": 1000,
+    "exact_train_duplicates_removed_from_val": 1
+  },
+  "graphs": 1000,
+  "exact_disjoint_graphs": 999,
+  "test_node_range": [
+    11,
+    37
+  ],
+  "test_median_nodes": 23.0,
+  "rows": [
+    {
+      "mode": "sender",
+      "seed": 0,
+      "parameters": 21842,
+      "best": {
+        "epoch": 78,
+        "value": 0.4279012401010613
+      },
+      "test": {
+        "mae": 0.47034358864929526
+      },
+      "exact_disjoint_test": {
+        "mae": 0.4706423187747717
+      },
+      "epoch_seconds": 3.7357227985048667,
+      "updates": 3200,
+      "final_validation": {
+        "mae": 0.4281080367548314
+      }
+    },
+    {
+      "mode": "receiver",
+      "seed": 0,
+      "parameters": 21842,
+      "best": {
+        "epoch": 79,
+        "value": 0.4871987086432115
+      },
+      "test": {
+        "mae": 0.5316460371529683
+      },
+      "exact_disjoint_test": {
+        "mae": 0.5320565808439502
+      },
+      "epoch_seconds": 3.99491375926882,
+      "updates": 3200,
+      "final_validation": {
+        "mae": 0.4872331796101531
+      }
+    },
+    {
+      "mode": "gine",
+      "seed": 0,
+      "parameters": 21842,
+      "best": {
+        "epoch": 77,
+        "value": 0.33975767717983163
+      },
+      "test": {
+        "mae": 0.3748590999720618
+      },
+      "exact_disjoint_test": {
+        "mae": 0.3751163006423636
+      },
+      "epoch_seconds": 3.48288761980366,
+      "updates": 3200,
+      "final_validation": {
+        "mae": 0.3410535326481702
+      }
+    },
+    {
+      "mode": "sender",
+      "seed": 1,
+      "parameters": 21842,
+      "best": {
+        "epoch": 70,
+        "value": 0.4252241373441911
+      },
+      "test": {
+        "mae": 0.46330149653740227
+      },
+      "exact_disjoint_test": {
+        "mae": 0.46372721291466934
+      },
+      "epoch_seconds": 3.957936108263675,
+      "updates": 3200,
+      "final_validation": {
+        "mae": 0.4258671707526251
+      }
+    },
+    {
+      "mode": "receiver",
+      "seed": 1,
+      "parameters": 21842,
+      "best": {
+        "epoch": 80,
+        "value": 0.4926004685652983
+      },
+      "test": {
+        "mae": 0.5245168625572696
+      },
+      "exact_disjoint_test": {
+        "mae": 0.5249041302644231
+      },
+      "epoch_seconds": 3.7354125837795435,
+      "updates": 3200,
+      "final_validation": {
+        "mae": 0.4926004685652983
+      }
+    },
+    {
+      "mode": "gine",
+      "seed": 1,
+      "parameters": 21842,
+      "best": {
+        "epoch": 79,
+        "value": 0.3419697113686243
+      },
+      "test": {
+        "mae": 0.3684700152771547
+      },
+      "exact_disjoint_test": {
+        "mae": 0.3687543315231218
+      },
+      "epoch_seconds": 3.519434369262308,
+      "updates": 3200,
+      "final_validation": {
+        "mae": 0.34298644954606927
+      }
+    },
+    {
+      "mode": "sender",
+      "seed": 2,
+      "parameters": 21842,
+      "best": {
+        "epoch": 80,
+        "value": 0.4266794094912222
+      },
+      "test": {
+        "mae": 0.4674427091991529
+      },
+      "exact_disjoint_test": {
+        "mae": 0.4677491047157644
+      },
+      "epoch_seconds": 3.9309351900126783,
+      "updates": 3200,
+      "final_validation": {
+        "mae": 0.4266794094912222
+      }
+    },
+    {
+      "mode": "receiver",
+      "seed": 2,
+      "parameters": 21842,
+      "best": {
+        "epoch": 80,
+        "value": 0.49201971833104474
+      },
+      "test": {
+        "mae": 0.5336867317920551
+      },
+      "exact_disjoint_test": {
+        "mae": 0.5341234984942848
+      },
+      "epoch_seconds": 3.943836860964075,
+      "updates": 3200,
+      "final_validation": {
+        "mae": 0.49201971833104474
+      }
+    },
+    {
+      "mode": "gine",
+      "seed": 2,
+      "parameters": 21842,
+      "best": {
+        "epoch": 80,
+        "value": 0.3412229485680569
+      },
+      "test": {
+        "mae": 0.3565195334656164
+      },
+      "exact_disjoint_test": {
+        "mae": 0.3566597148326708
+      },
+      "epoch_seconds": 3.340199128573295,
+      "updates": 3200,
+      "final_validation": {
+        "mae": 0.3412229485680569
+      }
+    }
+  ],
+  "summary": {
+    "sender": {
+      "mean": 0.46702926479528345,
+      "sd": 0.0035392043646015384
+    },
+    "receiver": {
+      "mean": 0.529949877167431,
+      "sd": 0.004814493168358404
+    },
+    "gine": {
+      "mean": 0.3666162162382776,
+      "sd": 0.00930926168224365
+    }
+  },
+  "sender_advantage": {
+    "receiver": {
+      "mean": 0.06292061237214752,
+      "sd": 0.0028784870090568177,
+      "seeds": [
+        0.06130244850367306,
+        0.06121536601986732,
+        0.06624402259290219
+      ],
+      "wins": 3
+    },
+    "gine": {
+      "mean": -0.10041304855700584,
+      "sd": 0.009107891337834236,
+      "seeds": [
+        -0.09548448867723347,
+        -0.09483148126024754,
+        -0.1109231757335365
+      ],
+      "wins": 0
+    }
+  }
+}

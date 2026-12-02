@@ -1,0 +1,498 @@
+{
+  "protocol": {
+    "dataset": "dd",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "modes": [
+      "sender",
+      "receiver",
+      "gine"
+    ],
+    "epochs": 80,
+    "steps": 8,
+    "dims": {
+      "WIDTH": 48,
+      "QUERY_WIDTH": 16,
+      "REACTION_WIDTH": 96
+    },
+    "learning_rate": 0.002,
+    "final_learning_rate": 2e-05,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0001,
+    "max_nodes": 6000,
+    "max_graphs": 256,
+    "threads": 2,
+    "torch": "2.11.0",
+    "pyg": "2.7.0",
+    "graphs": {
+      "train": 826,
+      "val": 176
+    },
+    "readout": "mass-weighted mean (uniform for GINE), log1p(N)/6, shared head layout",
+    "checkpoint_metric": "accuracy",
+    "data_sha256": {
+      "DD.zip": "1b618a541f417494a7aadf26d2eb3256fd31d777867206601659a25033da5211",
+      "01_split.json": "cc0e0a140c1fc4dca12c1ed5fbc0917bea5b53c17d0c094f96c5fadd435a31b8"
+    },
+    "code_sha256": {
+      "experiment.py": "b276aa0def2ff53590d9c202ec5b458923f15b060e99ef0f61ccea01d2c1dff0",
+      "peptide_models.py": "54ef712efedfae1c575a7b54bcc8d82e683a79b0c1873e552d1f213dfc8a0d08",
+      "ablation_models.py": "09ade603d62981e4f4df5f8e7b61b57925f3301e99d5e557c5b174e0dc4ac978",
+      "train_peptides.py": "c634274801d0a0e2b7c6fae9a1f941bb2c7eedaf3f57a8bdd83ef8fa33de8ab2",
+      "data_dd.py": "82d406889f5ace65d6cf48df923a79e1e1b3a825797acba2bcfe93251985fb84"
+    }
+  },
+  "graphs": 176,
+  "exact_disjoint_graphs": 176,
+  "test_node_range": [
+    46,
+    1284
+  ],
+  "test_median_nodes": 241.0,
+  "rows": [
+    {
+      "mode": "sender",
+      "seed": 0,
+      "parameters": 23234,
+      "best": {
+        "epoch": 36,
+        "value": 0.7954545454545454
+      },
+      "test": {
+        "accuracy": 0.7727272727272727,
+        "balanced_accuracy": 0.7599414815799973
+      },
+      "exact_disjoint_test": {
+        "accuracy": 0.7727272727272727,
+        "balanced_accuracy": 0.7599414815799973
+      },
+      "epoch_seconds": 5.421386847447138,
+      "updates": 3358,
+      "final_validation": {
+        "accuracy": 0.7556818181818182,
+        "balanced_accuracy": 0.7334086979651548
+      },
+      "size_bins": [
+        {
+          "graphs": 8,
+          "accuracy": 0.875
+        },
+        {
+          "graphs": 29,
+          "accuracy": 0.8620689655172413
+        },
+        {
+          "graphs": 56,
+          "accuracy": 0.6071428571428571
+        },
+        {
+          "graphs": 67,
+          "accuracy": 0.835820895522388
+        },
+        {
+          "graphs": 16,
+          "accuracy": 0.875
+        }
+      ]
+    },
+    {
+      "mode": "receiver",
+      "seed": 0,
+      "parameters": 23234,
+      "best": {
+        "epoch": 31,
+        "value": 0.7840909090909091
+      },
+      "test": {
+        "accuracy": 0.7613636363636364,
+        "balanced_accuracy": 0.7502327437159196
+      },
+      "exact_disjoint_test": {
+        "accuracy": 0.7613636363636364,
+        "balanced_accuracy": 0.7502327437159196
+      },
+      "epoch_seconds": 5.81916708011413,
+      "updates": 3358,
+      "final_validation": {
+        "accuracy": 0.7329545454545454,
+        "balanced_accuracy": 0.7159861683734539
+      },
+      "size_bins": [
+        {
+          "graphs": 8,
+          "accuracy": 0.875
+        },
+        {
+          "graphs": 29,
+          "accuracy": 0.8275862068965517
+        },
+        {
+          "graphs": 56,
+          "accuracy": 0.6428571428571429
+        },
+        {
+          "graphs": 67,
+          "accuracy": 0.7910447761194029
+        },
+        {
+          "graphs": 16,
+          "accuracy": 0.875
+        }
+      ]
+    },
+    {
+      "mode": "gine",
+      "seed": 0,
+      "parameters": 23234,
+      "best": {
+        "epoch": 38,
+        "value": 0.8011363636363636
+      },
+      "test": {
+        "accuracy": 0.75,
+        "balanced_accuracy": 0.734539167442479
+      },
+      "exact_disjoint_test": {
+        "accuracy": 0.75,
+        "balanced_accuracy": 0.734539167442479
+      },
+      "epoch_seconds": 4.421793985483236,
+      "updates": 3358,
+      "final_validation": {
+        "accuracy": 0.8011363636363636,
+        "balanced_accuracy": 0.7862082723766458
+      },
+      "size_bins": [
+        {
+          "graphs": 8,
+          "accuracy": 0.875
+        },
+        {
+          "graphs": 29,
+          "accuracy": 0.8275862068965517
+        },
+        {
+          "graphs": 56,
+          "accuracy": 0.625
+        },
+        {
+          "graphs": 67,
+          "accuracy": 0.7910447761194029
+        },
+        {
+          "graphs": 16,
+          "accuracy": 0.8125
+        }
+      ]
+    },
+    {
+      "mode": "sender",
+      "seed": 1,
+      "parameters": 23234,
+      "best": {
+        "epoch": 38,
+        "value": 0.8181818181818182
+      },
+      "test": {
+        "accuracy": 0.7272727272727273,
+        "balanced_accuracy": 0.6971671764862348
+      },
+      "exact_disjoint_test": {
+        "accuracy": 0.7272727272727273,
+        "balanced_accuracy": 0.6971671764862348
+      },
+      "epoch_seconds": 5.272233770857565,
+      "updates": 3362,
+      "final_validation": {
+        "accuracy": 0.7272727272727273,
+        "balanced_accuracy": 0.7171166378507781
+      },
+      "size_bins": [
+        {
+          "graphs": 8,
+          "accuracy": 0.875
+        },
+        {
+          "graphs": 29,
+          "accuracy": 0.7586206896551724
+        },
+        {
+          "graphs": 56,
+          "accuracy": 0.5535714285714286
+        },
+        {
+          "graphs": 67,
+          "accuracy": 0.8208955223880597
+        },
+        {
+          "graphs": 16,
+          "accuracy": 0.8125
+        }
+      ]
+    },
+    {
+      "mode": "receiver",
+      "seed": 1,
+      "parameters": 23234,
+      "best": {
+        "epoch": 45,
+        "value": 0.7954545454545454
+      },
+      "test": {
+        "accuracy": 0.7386363636363636,
+        "balanced_accuracy": 0.7188455911690383
+      },
+      "exact_disjoint_test": {
+        "accuracy": 0.7386363636363636,
+        "balanced_accuracy": 0.7188455911690383
+      },
+      "epoch_seconds": 5.5707313702208925,
+      "updates": 3362,
+      "final_validation": {
+        "accuracy": 0.75,
+        "balanced_accuracy": 0.734539167442479
+      },
+      "size_bins": [
+        {
+          "graphs": 8,
+          "accuracy": 0.875
+        },
+        {
+          "graphs": 29,
+          "accuracy": 0.7931034482758621
+        },
+        {
+          "graphs": 56,
+          "accuracy": 0.5535714285714286
+        },
+        {
+          "graphs": 67,
+          "accuracy": 0.835820895522388
+        },
+        {
+          "graphs": 16,
+          "accuracy": 0.8125
+        }
+      ]
+    },
+    {
+      "mode": "gine",
+      "seed": 1,
+      "parameters": 23234,
+      "best": {
+        "epoch": 17,
+        "value": 0.8068181818181818
+      },
+      "test": {
+        "accuracy": 0.7727272727272727,
+        "balanced_accuracy": 0.7599414815799973
+      },
+      "exact_disjoint_test": {
+        "accuracy": 0.7727272727272727,
+        "balanced_accuracy": 0.7599414815799973
+      },
+      "epoch_seconds": 5.058553421823308,
+      "updates": 3362,
+      "final_validation": {
+        "accuracy": 0.7727272727272727,
+        "balanced_accuracy": 0.7559515893070887
+      },
+      "size_bins": [
+        {
+          "graphs": 8,
+          "accuracy": 0.875
+        },
+        {
+          "graphs": 29,
+          "accuracy": 0.8275862068965517
+        },
+        {
+          "graphs": 56,
+          "accuracy": 0.6428571428571429
+        },
+        {
+          "graphs": 67,
+          "accuracy": 0.835820895522388
+        },
+        {
+          "graphs": 16,
+          "accuracy": 0.8125
+        }
+      ]
+    },
+    {
+      "mode": "sender",
+      "seed": 2,
+      "parameters": 23234,
+      "best": {
+        "epoch": 65,
+        "value": 0.8238636363636364
+      },
+      "test": {
+        "accuracy": 0.7386363636363636,
+        "balanced_accuracy": 0.7268253757148557
+      },
+      "exact_disjoint_test": {
+        "accuracy": 0.7386363636363636,
+        "balanced_accuracy": 0.7268253757148557
+      },
+      "epoch_seconds": 5.818368041620124,
+      "updates": 3359,
+      "final_validation": {
+        "accuracy": 0.8011363636363636,
+        "balanced_accuracy": 0.7901981646495544
+      },
+      "size_bins": [
+        {
+          "graphs": 8,
+          "accuracy": 0.875
+        },
+        {
+          "graphs": 29,
+          "accuracy": 0.6551724137931034
+        },
+        {
+          "graphs": 56,
+          "accuracy": 0.625
+        },
+        {
+          "graphs": 67,
+          "accuracy": 0.8208955223880597
+        },
+        {
+          "graphs": 16,
+          "accuracy": 0.875
+        }
+      ]
+    },
+    {
+      "mode": "receiver",
+      "seed": 2,
+      "parameters": 23234,
+      "best": {
+        "epoch": 54,
+        "value": 0.7897727272727273
+      },
+      "test": {
+        "accuracy": 0.7897727272727273,
+        "balanced_accuracy": 0.7764995345125681
+      },
+      "exact_disjoint_test": {
+        "accuracy": 0.7897727272727273,
+        "balanced_accuracy": 0.7764995345125681
+      },
+      "epoch_seconds": 5.264788004290312,
+      "updates": 3359,
+      "final_validation": {
+        "accuracy": 0.7670454545454546,
+        "balanced_accuracy": 0.7530921665115042
+      },
+      "size_bins": [
+        {
+          "graphs": 8,
+          "accuracy": 0.875
+        },
+        {
+          "graphs": 29,
+          "accuracy": 0.7931034482758621
+        },
+        {
+          "graphs": 56,
+          "accuracy": 0.6428571428571429
+        },
+        {
+          "graphs": 67,
+          "accuracy": 0.8805970149253731
+        },
+        {
+          "graphs": 16,
+          "accuracy": 0.875
+        }
+      ]
+    },
+    {
+      "mode": "gine",
+      "seed": 2,
+      "parameters": 23234,
+      "best": {
+        "epoch": 24,
+        "value": 0.8068181818181818
+      },
+      "test": {
+        "accuracy": 0.7727272727272727,
+        "balanced_accuracy": 0.7539566431706344
+      },
+      "exact_disjoint_test": {
+        "accuracy": 0.7727272727272727,
+        "balanced_accuracy": 0.7539566431706344
+      },
+      "epoch_seconds": 4.737560719239991,
+      "updates": 3359,
+      "final_validation": {
+        "accuracy": 0.75,
+        "balanced_accuracy": 0.7325442213060247
+      },
+      "size_bins": [
+        {
+          "graphs": 8,
+          "accuracy": 0.875
+        },
+        {
+          "graphs": 29,
+          "accuracy": 0.8620689655172413
+        },
+        {
+          "graphs": 56,
+          "accuracy": 0.625
+        },
+        {
+          "graphs": 67,
+          "accuracy": 0.835820895522388
+        },
+        {
+          "graphs": 16,
+          "accuracy": 0.8125
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "sender": {
+      "mean": 0.7462121212121212,
+      "sd": 0.02365529544847876
+    },
+    "receiver": {
+      "mean": 0.7632575757575758,
+      "sd": 0.02562073723194827
+    },
+    "gine": {
+      "mean": 0.7651515151515151,
+      "sd": 0.013121597027036937
+    }
+  },
+  "sender_advantage": {
+    "receiver": {
+      "mean": -0.017045454545454548,
+      "sd": 0.03163502478880695,
+      "seeds": [
+        0.011363636363636354,
+        -0.011363636363636354,
+        -0.051136363636363646
+      ],
+      "wins": 1
+    },
+    "gine": {
+      "mean": -0.018939393939393923,
+      "sd": 0.036528980155276315,
+      "seeds": [
+        0.022727272727272707,
+        -0.045454545454545414,
+        -0.03409090909090906
+      ],
+      "wins": 1
+    }
+  }
+}

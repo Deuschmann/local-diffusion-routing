@@ -12,6 +12,7 @@ from torch import nn
 from peptide_data import Dataset, sha256
 from peptide_models import WIDTH, PeptideModel, sum_at
 from train_peptides import atomic_save, evaluate, measure_step, state_settings
+from train_peptides_duration import save_state
 
 
 VARIANTS = ("uniform_pool", "input_skip", "raw_pool", "graph_rate", "node_rate")
@@ -84,9 +85,11 @@ def check_controls(train):
 
 def run_variant(args, train, evaluation, variant, settings):
     dest = args.run/f"{variant}.json"
+    checkpoint = args.run/f"{variant}.pt"
     if dest.exists():
         report = json.loads(dest.read_text())
-        if report["settings"] == settings and len(report["history"]) == args.epochs:
+        if (report["settings"] == settings and len(report["history"]) == args.epochs
+                and report["checkpoint"] == sha256(checkpoint)):
             return
         raise RuntimeError(f"Incomplete or mismatched record at {dest}")
     torch.manual_seed(args.seed)
@@ -96,7 +99,15 @@ def run_variant(args, train, evaluation, variant, settings):
     opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=0.0001)
     rng = torch.Generator().manual_seed(args.seed+87231)
     history = []
-    for epoch in range(1, args.epochs+1):
+    if checkpoint.exists():
+        state = torch.load(checkpoint, weights_only=True)
+        if state["settings"] != settings:
+            raise RuntimeError(f"Mismatched checkpoint at {checkpoint}")
+        model.load_state_dict(state["model"])
+        opt.load_state_dict(state["optimizer"])
+        rng.set_state(state["rng"])
+        history = state["history"]
+    for epoch in range(len(history)+1, args.epochs+1):
         start = perf_counter()
         model.train()
         order = torch.randperm(len(train), generator=rng).tolist()
@@ -105,10 +116,10 @@ def run_variant(args, train, evaluation, variant, settings):
         metric, _, _ = evaluate(model, evaluation, "func")
         history.append({"epoch": epoch, "train_loss": mean(losses), "validation": metric,
                         "seconds": perf_counter()-start, "batches": len(losses)})
+        save_state(checkpoint, {"model": model.state_dict(), "optimizer": opt.state_dict(),
+                                "rng": rng.get_state(), "history": history, "settings": settings})
         print(f"{variant} e{epoch:02d}/{args.epochs} val={metric:.5f} time={history[-1]['seconds']:.1f}s",
               flush=True)
-    checkpoint = args.run/f"{variant}.pt"
-    torch.save(model.state_dict(), checkpoint)
     atomic_save(dest, {"settings": settings, "variant": variant, "parameters": params,
                       "checkpoint": sha256(checkpoint), "history": history})
 
@@ -131,6 +142,7 @@ def main():
         return
     settings = state_settings(args, cache)
     settings["code"][Path(__file__).name] = sha256(Path(__file__))
+    settings["code"]["train_peptides_duration.py"] = sha256(Path("train_peptides_duration.py"))
     settings["evaluated_splits"] = ["train", "val"]
     settings["input_skip"] = SKIP_FRAC
     args.run.mkdir(parents=True, exist_ok=True)

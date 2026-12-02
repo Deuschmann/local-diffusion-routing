@@ -1,0 +1,64 @@
+{
+  "task": "struct",
+  "seed": 0,
+  "epochs": 80,
+  "scale_reference": 150,
+  "results": [
+    {
+      "mode": "dynamic",
+      "parameters": 7068,
+      "original": {
+        "official_test": 0.2710517644882202,
+        "test_without_exact_seen": 0.2696424722671509,
+        "official_graphs": 2331,
+        "exact_disjoint_graphs": 2287,
+        "selection": {
+          "key": -0.26197513937950134,
+          "validation": 0.26197513937950134,
+          "epoch": 78
+        }
+      },
+      "mass_scaled": {
+        "official_test": 0.26950427889823914,
+        "test_without_exact_seen": 0.26821282505989075,
+        "official_graphs": 2331,
+        "exact_disjoint_graphs": 2287,
+        "selection": {
+          "key": -0.2620149552822113,
+          "validation": 0.2620149552822113,
+          "epoch": 78
+        }
+      },
+      "original_checkpoint_sha256": "8539d5376224f8977645ae88f309eaf2e907172b32865cdb1e35aa55257d11d6",
+      "mass_scaled_checkpoint_sha256": "17977b4b365010119a4f17857df6a0845aeaec89f38d019e5885b8b3ac3a62a4"
+    },
+    {
+      "mode": "fixed",
+      "parameters": 7068,
+      "original": {
+        "official_test": 0.27778035402297974,
+        "test_without_exact_seen": 0.27571558952331543,
+        "official_graphs": 2331,
+        "exact_disjoint_graphs": 2287,
+        "selection": {
+          "key": -0.2657691240310669,
+          "validation": 0.2657691240310669,
+          "epoch": 80
+        }
+      },
+      "mass_scaled": {
+        "official_test": 0.26442423462867737,
+        "test_without_exact_seen": 0.2639268636703491,
+        "official_graphs": 2331,
+        "exact_disjoint_graphs": 2287,
+        "selection": {
+          "key": -0.25664862990379333,
+          "validation": 0.25664862990379333,
+          "epoch": 78
+        }
+      },
+      "original_checkpoint_sha256": "d45d29c50882dcd9ea74f2d790cf1c3c79292efc5c4c0f210fa359fa6f9e9bb6",
+      "mass_scaled_checkpoint_sha256": "e689fba7627226062531a42ec111c4f9ac69544d38fee4e8771f904a1d73e4cb"
+    }
+  ]
+}

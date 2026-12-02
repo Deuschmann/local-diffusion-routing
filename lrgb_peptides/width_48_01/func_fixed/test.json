@@ -1,0 +1,11 @@
+{
+  "official_test": 0.546554484164423,
+  "test_without_exact_seen": 0.5439692072332736,
+  "official_graphs": 2331,
+  "exact_disjoint_graphs": 2287,
+  "selection": {
+    "key": 0.5734667978575805,
+    "validation": 0.5734667978575805,
+    "epoch": 72
+  }
+}

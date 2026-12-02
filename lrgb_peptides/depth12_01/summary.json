@@ -1,0 +1,101 @@
+{
+  "seed": 0,
+  "epochs": 80,
+  "width": 48,
+  "steps": 12,
+  "dropout": 0.1,
+  "results": [
+    {
+      "task": "struct",
+      "normalization": "sender",
+      "parameters": 24108,
+      "result": {
+        "official_test": 0.26500192284584045,
+        "test_without_exact_seen": 0.26420873403549194,
+        "official_graphs": 2331,
+        "exact_disjoint_graphs": 2287,
+        "selection": {
+          "key": -0.2569185197353363,
+          "validation": 0.2569185197353363,
+          "epoch": 77
+        }
+      },
+      "checkpoint_sha256": "50c0646f54e306e344296bddd9e3ecd559fa04b4cf7eb90eae850a608327ea05"
+    },
+    {
+      "task": "struct",
+      "normalization": "receiver",
+      "parameters": 24108,
+      "result": {
+        "official_test": 0.26501473784446716,
+        "test_without_exact_seen": 0.2645319402217865,
+        "official_graphs": 2331,
+        "exact_disjoint_graphs": 2287,
+        "selection": {
+          "key": -0.25701937079429626,
+          "validation": 0.25701937079429626,
+          "epoch": 76
+        }
+      },
+      "checkpoint_sha256": "073452d1f8dd20486d8b42eed80ca7d530bc076c11be0cf3e3004d862bf6fe93"
+    },
+    {
+      "task": "func",
+      "normalization": "sender",
+      "parameters": 24059,
+      "result": {
+        "official_test": 0.5303875440416084,
+        "test_without_exact_seen": 0.5374567129542078,
+        "official_graphs": 2331,
+        "exact_disjoint_graphs": 2287,
+        "selection": {
+          "key": 0.5610335403634781,
+          "validation": 0.5610335403634781,
+          "epoch": 78
+        }
+      },
+      "checkpoint_sha256": "b1d4e5106ae154317778bd758dd64f716252cb8b67f37e0b9120f868cc77fe3c"
+    },
+    {
+      "task": "func",
+      "normalization": "receiver",
+      "parameters": 24059,
+      "result": {
+        "official_test": 0.5224938135962731,
+        "test_without_exact_seen": 0.5220043898912549,
+        "official_graphs": 2331,
+        "exact_disjoint_graphs": 2287,
+        "selection": {
+          "key": 0.5565050761374749,
+          "validation": 0.5565050761374749,
+          "epoch": 70
+        }
+      },
+      "checkpoint_sha256": "07447bfa27d0889d7a694dd43b696bc687a12f40f655866f19f115c214c223bd"
+    }
+  ],
+  "baseline_8_step": {
+    "struct": {
+      "official_test": 0.25520697236061096,
+      "test_without_exact_seen": 0.25447213649749756,
+      "official_graphs": 2331,
+      "exact_disjoint_graphs": 2287,
+      "selection": {
+        "key": -0.24805960059165955,
+        "validation": 0.24805960059165955,
+        "epoch": 71
+      }
+    },
+    "func": {
+      "official_test": 0.546554484164423,
+      "test_without_exact_seen": 0.5439692072332736,
+      "official_graphs": 2331,
+      "exact_disjoint_graphs": 2287,
+      "selection": {
+        "key": 0.5734667978575805,
+        "validation": 0.5734667978575805,
+        "epoch": 72
+      }
+    }
+  }
+}

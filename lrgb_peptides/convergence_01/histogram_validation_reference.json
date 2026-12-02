@@ -1,0 +1,18 @@
+{
+  "peptidesfunc": {
+    "exact_disjoint_val": 0.4110208115901036,
+    "full_val": 0.4097981640117029,
+    "exact_disjoint_val_graphs": 2278,
+    "original_regularization": 10.0,
+    "official_test_from_original": 0.402675491907289,
+    "exact_disjoint_test_from_original": 0.4016475794721838
+  },
+  "peptidesstruct": {
+    "exact_disjoint_val": 0.3745276017906519,
+    "full_val": 0.3768274818538355,
+    "exact_disjoint_val_graphs": 2278,
+    "original_regularization": 0.1,
+    "official_test_from_original": 0.3886626948234213,
+    "exact_disjoint_test_from_original": 0.38650727731572476
+  }
+}
