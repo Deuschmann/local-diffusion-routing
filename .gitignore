@@ -13,3 +13,11 @@ __pycache__/
 *.pt
 *.pth
 *.log
+
+# Local server inputs and newly generated runs
+/cross_graph_01/data/
+/cross_graph_01/logs/
+/runs_local/
+*.zip
+*.ckpt
+*.safetensors

@@ -10,6 +10,10 @@ class ZincFeatureSchema(experiment.ZINC):
     num_atom_types = 28
     num_bond_types = 4
 
+    def download(self):
+        if self.force_reload or not all(Path(path).is_file() for path in self.processed_paths):
+            super().download()
+
 
 def setup(dataset):
     if dataset != "zinc":

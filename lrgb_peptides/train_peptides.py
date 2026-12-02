@@ -3,6 +3,7 @@
 import argparse
 import json
 import math
+import os
 import platform
 from pathlib import Path
 from statistics import mean, median
@@ -59,13 +60,34 @@ def make_model(mode, data, task, steps):
     return PeptideModel(mode, data.node_width, data.bond_width, TASKS[task][1], steps)
 
 
+def execution_device(value):
+    try:
+        device = torch.device(value)
+    except (RuntimeError, ValueError) as exc:
+        raise argparse.ArgumentTypeError(str(exc)) from exc
+    if device.type not in ("cpu", "cuda"):
+        raise argparse.ArgumentTypeError("use cpu, cuda, or cuda:N")
+    if device.type == "cuda":
+        os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
+        if not torch.cuda.is_available():
+            raise argparse.ArgumentTypeError("CUDA is unavailable in this PyTorch environment")
+        if device.index is not None and device.index >= torch.cuda.device_count():
+            raise argparse.ArgumentTypeError(f"CUDA device {device.index} is unavailable")
+    return device
+
+
+def batch_to(batch, device):
+    return tuple(value.to(device) for value in batch)
+
+
 @torch.inference_mode()
 def evaluate(model, batches, task, **kwargs):
     model.eval()
     outputs, targets = [], []
+    device = next(model.parameters()).device
     for batch in batches:
-        outputs.append(model(batch, **kwargs))
-        targets.append(batch[-1])
+        outputs.append(model(batch_to(batch, device), **kwargs).cpu())
+        targets.append(batch[-1].cpu())
     y = torch.cat(targets)
     scores = torch.cat(outputs)
     return report_metric(task, y, scores), y, scores
@@ -86,6 +108,7 @@ def state_settings(args, cache):
 def measure_step(task, model, batch, opt):
     t0 = perf_counter()
     opt.zero_grad(set_to_none=True)
+    batch = batch_to(batch, next(model.parameters()).device)
     loss = objective(task, model(batch), batch[-1])
     if not torch.isfinite(loss):
         raise ValueError("Non-finite training loss")

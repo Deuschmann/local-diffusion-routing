@@ -8,40 +8,59 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 STAGE = Path(__file__).resolve().parent
+DEFAULT_OUTPUT = STAGE.parent / "runs_local" / "cross_graph"
 MODES = ("sender", "receiver", "gine")
 SEEDS = (0, 1, 2)
-LOGS = STAGE / "logs"
 
 
-def run(dataset, action, name, *args):
+def run(config, action, name, *args):
+    dataset = config.dataset
     script = "zinc_experiment.py" if dataset == "zinc" else "experiment.py"
-    with (LOGS / f"{dataset}_{name}.log").open("a") as log:
-        subprocess.run([sys.executable, "-u", str(STAGE / script), action,
-                        dataset, *args], stdout=log, stderr=subprocess.STDOUT, check=True)
+    path = config.output / "logs" / f"{dataset}_{name}.log"
+    command = [
+        sys.executable, "-u", str(STAGE / script), action, dataset,
+        "--output", str(config.output), "--device", config.device,
+        "--epochs", str(config.epochs), *args,
+    ]
+    with path.open("a") as log:
+        try:
+            subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, check=True)
+        except subprocess.CalledProcessError as exc:
+            raise RuntimeError(f"{dataset} {action} failed. See {path}") from exc
 
 
-def train_seed(dataset, seed):
+def train_seed(config, seed):
     for offset in SEEDS:
         mode = MODES[(seed + offset) % len(MODES)]
-        finished = STAGE / "runs" / dataset / f"{mode}_{seed}" / "lock.json"
-        if not finished.exists():
-            print(f"Training {dataset} {mode} seed={seed}", flush=True)
-            run(dataset, "train", f"{mode}_{seed}", "--mode", mode, "--seed", str(seed))
+        record = config.output / config.dataset / f"{mode}_{seed}"
+        if not (record / "lock.json").is_file() or not (record / "best.pt").is_file():
+            print(f"Training {config.dataset} {mode} seed={seed}", flush=True)
+            run(config, "train", f"{mode}_{seed}", "--mode", mode, "--seed", str(seed))
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("dataset", choices=("zinc", "dd"))
+    parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
+    parser.add_argument("--device", default="cpu", help="cpu, cuda, or cuda:N")
+    parser.add_argument("--workers", type=int, choices=(1, 2, 3))
+    parser.add_argument("--epochs", type=int, default=80)
     args = parser.parse_args()
-    dataset = args.dataset
-    LOGS.mkdir(exist_ok=True)
-    with (LOGS / f"{dataset}.lock").open("a") as lock:
+    if args.epochs < 1:
+        parser.error("--epochs must be positive")
+    args.output = args.output.resolve()
+    if args.output == (STAGE / "runs").resolve():
+        parser.error("use a new --output directory for server runs")
+    workers = args.workers or (1 if args.device.startswith("cuda") else len(SEEDS))
+    logs = args.output / "logs"
+    logs.mkdir(parents=True, exist_ok=True)
+    with (logs / f"{args.dataset}.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-        run(dataset, "smoke", "smoke")
-        with ThreadPoolExecutor(max_workers=len(SEEDS)) as pool:
-            list(pool.map(lambda seed: train_seed(dataset, seed), SEEDS))
-        run(dataset, "test", "test")
-        print(f"Complete {dataset}", flush=True)
+        run(args, "smoke", "smoke")
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            list(pool.map(lambda seed: train_seed(args, seed), SEEDS))
+        run(args, "test", "test")
+        print(f"Complete {args.dataset}: {args.output / args.dataset / 'test.json'}", flush=True)
 
 
 if __name__ == "__main__":

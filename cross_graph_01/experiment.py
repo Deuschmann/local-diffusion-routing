@@ -23,7 +23,7 @@ import peptide_models
 from convergence_01.ablation_models import AblationModel
 from peptide_models import PeptideModel, sum_at
 from real_sparse_bench.data_dd import load_data as load_dd
-from train_peptides import atomic_save, measure_step
+from train_peptides import atomic_save, batch_to, execution_device, measure_step
 from peptide_data import sha256
 
 MODES = ("sender", "receiver", "gine")
@@ -38,6 +38,7 @@ MAX_NODES = 6000
 MAX_GRAPHS = 256
 DD_PATH = PROJECT / "real_sparse_bench"
 ZINC_PATH = STAGE / "data" / "ZINC"
+DEFAULT_OUTPUT = PROJECT / "runs_local" / "cross_graph"
 
 
 class Diffusion(AblationModel):
@@ -118,8 +119,9 @@ def batches(graphs, order):
 @torch.inference_mode()
 def evaluate(model, inputs, dataset):
     model.eval()
-    scores = torch.cat([model(batch) for batch in inputs]).flatten().double()
-    y = torch.cat([batch[-1] for batch in inputs]).flatten().double()
+    device = next(model.parameters()).device
+    scores = torch.cat([model(batch_to(batch, device)).cpu() for batch in inputs]).flatten().double()
+    y = torch.cat([batch[-1].cpu() for batch in inputs]).flatten().double()
     if not torch.isfinite(scores).all():
         raise RuntimeError("Non-finite output")
     if dataset == "zinc":
@@ -184,13 +186,13 @@ def setup(dataset):
     return train, val, protocol
 
 
-def validate_model_parameters(dataset, train, val):
+def validate_model_parameters(dataset, train, val, device):
     instances = {}
     predictions = {}
-    batch = pack(val[:3])
+    batch = batch_to(pack(val[:3]), device)
     for mode in MODES:
         torch.manual_seed(0)
-        model = model_for(mode, train[0])
+        model = model_for(mode, train[0]).to(device)
         instances[mode] = sum(p.numel() for p in model.parameters() if p.requires_grad)
         with torch.no_grad():
             predictions[mode] = model(batch)
@@ -211,16 +213,17 @@ def validate_model_parameters(dataset, train, val):
     return instances
 
 
-def train_model(dataset, mode, seed):
+def train_model(dataset, mode, seed, output, device, epochs):
     train, val, protocol = setup(dataset)
-    run = STAGE / "runs" / dataset / f"{mode}_{seed}"
+    protocol.update(epochs=epochs, device=str(device))
+    run = output / dataset / f"{mode}_{seed}"
     run.mkdir(parents=True, exist_ok=True)
     key = protocol["checkpoint_metric"]
     loss = "struct" if dataset == "zinc" else "func"
     torch.manual_seed(seed)
-    model = model_for(mode, train[0])
+    model = model_for(mode, train[0]).to(device)
     opt = torch.optim.AdamW(model.parameters(), lr=LR, weight_decay=0.0001)
-    schedule = torch.optim.lr_scheduler.CosineAnnealingLR(opt, EPOCHS, eta_min=LR/100)
+    schedule = torch.optim.lr_scheduler.CosineAnnealingLR(opt, epochs, eta_min=LR/100)
     best_path, state_path, lock_path = (run / name for name in ("best.pt", "latest.pt", "lock.json"))
     history, best_value, best_epoch, best_model = [], math.inf if dataset == "zinc" else -math.inf, 0, None
     if state_path.exists():
@@ -233,11 +236,11 @@ def train_model(dataset, mode, seed):
         history, best_value, best_epoch, best_model = (
             state["history"], state["best_value"], state["best_epoch"], state["best_model"])
     val_batches = list(batches(val, range(len(val))))
-    for epoch in range(len(history) + 1, EPOCHS + 1):
+    for epoch in range(len(history) + 1, epochs + 1):
         clock = perf_counter()
         lr = opt.param_groups[0]["lr"]
         order = torch.randperm(len(train), generator=torch.Generator().manual_seed(
-            seed * EPOCHS + epoch)).tolist()
+            seed * epochs + epoch)).tolist()
         losses, examples = [], 0
         model.train()
         for batch in batches(train, order):
@@ -261,7 +264,7 @@ def train_model(dataset, mode, seed):
                                     schedule=schedule.state_dict(), best_value=best_value,
                                     best_epoch=best_epoch, best_model=best_model))
         if epoch == 1 or epoch % 5 == 0:
-            print(f"{dataset} {mode} seed={seed} epoch={epoch}/{EPOCHS} "
+            print(f"{dataset} {mode} seed={seed} epoch={epoch}/{epochs} "
                   f"val_{key}={value:.5f} best={best_value:.5f}@{best_epoch} "
                   f"updates={len(losses)} seconds={row['seconds']:.2f}", flush=True)
     save_state(best_path, best_model)
@@ -271,10 +274,11 @@ def train_model(dataset, mode, seed):
                                 checkpoint_sha256=sha256(best_path)))
 
 
-def test_models(dataset):
+def test_models(dataset, output, device, epochs):
     train, val, protocol = setup(dataset)
-    base = STAGE / "runs" / dataset
-    validate_model_parameters(dataset, train, val)
+    protocol.update(epochs=epochs, device=str(device))
+    base = output / dataset
+    validate_model_parameters(dataset, train, val, device)
     runs = []
     for seed in SEEDS:
         budget = None
@@ -283,7 +287,7 @@ def test_models(dataset):
             lock = json.loads((path / "lock.json").read_text())
             if (lock["protocol"] != protocol or lock["mode"] != mode or lock["seed"] != seed
                     or lock["checkpoint_sha256"] != sha256(path / "best.pt")
-                    or len(lock["history"]) != EPOCHS):
+                    or len(lock["history"]) != epochs):
                 raise RuntimeError(f"Incomplete or changed training lock: {path}")
             key = protocol["checkpoint_metric"]
             chooser = min if dataset == "zinc" else max
@@ -306,7 +310,7 @@ def test_models(dataset):
     strict_batches = list(batches(held_out, range(len(held_out))))
     rows = []
     for mode, seed, path, lock in runs:
-        model = model_for(mode, train[0])
+        model = model_for(mode, train[0]).to(device)
         model.load_state_dict(torch.load(path / "best.pt", map_location="cpu", weights_only=True))
         scores, pred = evaluate(model, test_batches, dataset)
         strict_scores = scores
@@ -356,19 +360,30 @@ def main():
     p.add_argument("dataset", choices=("dd", "zinc"))
     p.add_argument("--mode", choices=MODES)
     p.add_argument("--seed", type=int, choices=SEEDS)
+    p.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
+    p.add_argument("--device", type=execution_device, default="cpu", help="cpu, cuda, or cuda:N")
+    p.add_argument("--epochs", type=int, default=EPOCHS)
     args = p.parse_args()
+    if args.epochs < 1:
+        p.error("--epochs must be positive")
+    if args.output.resolve() == (STAGE / "runs").resolve():
+        p.error("use a new --output directory for server runs")
+    device = args.device
+    if device.type == "cuda":
+        torch.use_deterministic_algorithms(True)
     torch.set_num_threads(THREADS)
     torch.set_num_interop_threads(1)
     if args.action == "smoke":
         train, val, protocol = setup(args.dataset)
-        validate_model_parameters(args.dataset, train, val)
+        validate_model_parameters(args.dataset, train, val, device)
+        protocol.update(epochs=args.epochs, device=str(device))
         print(json.dumps(protocol, ensure_ascii=False, indent=2), flush=True)
     elif args.action == "train":
         if args.mode is None or args.seed is None:
             p.error("train requires --mode and --seed")
-        train_model(args.dataset, args.mode, args.seed)
+        train_model(args.dataset, args.mode, args.seed, args.output, device, args.epochs)
     else:
-        test_models(args.dataset)
+        test_models(args.dataset, args.output, device, args.epochs)
 
 
 if __name__ == "__main__":

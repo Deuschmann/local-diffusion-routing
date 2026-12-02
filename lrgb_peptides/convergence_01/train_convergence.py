@@ -1,4 +1,4 @@
-"""Run an isolated, resumable long-budget Peptides experiment on CPU."""
+"""Run an isolated, resumable long-budget Peptides experiment."""
 
 import argparse
 import json
@@ -34,6 +34,8 @@ def setup(args):
                       if fp not in train_fps]
     args.seeds = [args.seed]
     settings = state_settings(args, args.cache)
+    if hasattr(args, 'device'):
+        settings['device'] = str(args.device)
     settings.update(seed=args.seed, task=args.task, mode=args.mode, variant=args.variant,
                     scheduler={'name': 'cosine', 'end_lr': args.lr / 100},
                     validation_graphs=len(validation_ids), validation_filter='reject train tensor matches')
@@ -57,14 +59,14 @@ def train(args, manifest, validation_ids, settings):
     val = Dataset(args.cache, 'val', manifest)
     val_batches = list(val.batches(validation_ids, args.task, args.max_nodes))
     torch.manual_seed(args.seed)
-    model = build_model(args, train_data)
+    model = build_model(args, train_data).to(getattr(args, 'device', 'cpu'))
     count = sum(p.numel() for p in model.parameters())
     opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=0.0001)
     schedule = torch.optim.lr_scheduler.CosineAnnealingLR(opt, args.epochs, eta_min=args.lr / 100)
     rng = torch.Generator().manual_seed(args.seed + 87231)
     path = args.run / 'state.pt'
     if path.exists():
-        state = torch.load(path, weights_only=True)
+        state = torch.load(path, map_location='cpu', weights_only=True)
         if state['settings'] != settings or state['parameters'] != count:
             raise RuntimeError('Recorded settings changed')
         if len(state['history']) == args.epochs:
@@ -107,7 +109,7 @@ def train(args, manifest, validation_ids, settings):
 
 def locked_state(args, settings):
     path = args.run / 'state.pt'
-    state = torch.load(path, weights_only=True)
+    state = torch.load(path, map_location='cpu', weights_only=True)
     if state['settings'] != settings or len(state['history']) != args.epochs:
         raise RuntimeError(f'Incomplete or changed training configuration at {args.run}')
     return state
@@ -127,7 +129,7 @@ def test(args, manifest, settings):
     if selection['settings'] != settings or selection['state_sha256'] != sha256(args.run / 'state.pt'):
         raise RuntimeError('Selected checkpoint changed')
     data = Dataset(args.cache, 'test', manifest)
-    model = build_model(args, data)
+    model = build_model(args, data).to(getattr(args, 'device', 'cpu'))
     model.load_state_dict(state['best']['model'])
     fps = manifest['splits']
     seen = set(fps['train']['fingerprints']) | set(fps['val']['fingerprints'])
