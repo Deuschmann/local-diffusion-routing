@@ -1,0 +1,125 @@
+{
+  "title": "Agent-服务器认为当前架构论文需要的文件",
+  "author": "Agent-服务器",
+  "date": "2026-12-04",
+  "source_commit": "73d97e3bec3195f0febecdff40abe124f61c978a",
+  "model_scope": "fixed initial sender-normalized transport, explicit activity, shared 8-step reaction; sender and sender_rwse",
+  "source_file_count": 10,
+  "source_files": [
+    {
+      "id": "01",
+      "repository_path": "scale500/results/2026-12-03/REPORT.md",
+      "archive_path": "sources/scale500/results/2026-12-03/REPORT.md",
+      "source_commit": "73d97e3bec3195f0febecdff40abe124f61c978a",
+      "source_url": "https://github.com/Deuschmann/local-diffusion-routing/blob/73d97e3bec3195f0febecdff40abe124f61c978a/scale500/results/2026-12-03/REPORT.md",
+      "sha256": "a09c0156a60e2deeeb7e370e1ae1fe8300ec0d777b1b03e0754e21d1b74a4b7b",
+      "bytes": 7291,
+      "evidence_category": "当前模型直接证据",
+      "why_selected": "当前五种子测试主表、内部与外部对照"
+    },
+    {
+      "id": "02",
+      "repository_path": "cross_graph_01/跨数据集归一化复现实验.md",
+      "archive_path": "sources/cross_graph_01/跨数据集归一化复现实验.md",
+      "source_commit": "73d97e3bec3195f0febecdff40abe124f61c978a",
+      "source_url": "https://github.com/Deuschmann/local-diffusion-routing/blob/73d97e3bec3195f0febecdff40abe124f61c978a/cross_graph_01/跨数据集归一化复现实验.md",
+      "sha256": "4c291c4038897d5207c22edb949b882b10ea053c9fb6e66c3a231535eb42d3ad",
+      "bytes": 7344,
+      "evidence_category": "同类小模型跨数据集证据",
+      "why_selected": "ZINC、D&D 三种子结果及适用边界"
+    },
+    {
+      "id": "03",
+      "repository_path": "lrgb_peptides/width_48_01/Peptides_48维扩容实验.md",
+      "archive_path": "sources/lrgb_peptides/width_48_01/Peptides_48维扩容实验.md",
+      "source_commit": "73d97e3bec3195f0febecdff40abe124f61c978a",
+      "source_url": "https://github.com/Deuschmann/local-diffusion-routing/blob/73d97e3bec3195f0febecdff40abe124f61c978a/lrgb_peptides/width_48_01/Peptides_48维扩容实验.md",
+      "sha256": "0bce828d981c599ce982f3d5d1e68d43577034ff80750ddd6eb4dfdbe570a56b",
+      "bytes": 5001,
+      "evidence_category": "同类小模型结果",
+      "why_selected": "约 24k 参数版本及共享 GINE 对照"
+    },
+    {
+      "id": "04",
+      "repository_path": "lrgb_peptides/depth12_01/Peptides_12步与归一化对照.md",
+      "archive_path": "sources/lrgb_peptides/depth12_01/Peptides_12步与归一化对照.md",
+      "source_commit": "73d97e3bec3195f0febecdff40abe124f61c978a",
+      "source_url": "https://github.com/Deuschmann/local-diffusion-routing/blob/73d97e3bec3195f0febecdff40abe124f61c978a/lrgb_peptides/depth12_01/Peptides_12步与归一化对照.md",
+      "sha256": "75d35ac2c45a7d30fc863752b08cc6056912d99b35e30ab2e73dd6aa56572b85",
+      "bytes": 6609,
+      "evidence_category": "同类小模型对照",
+      "why_selected": "归一化方向与深度配置的边界"
+    },
+    {
+      "id": "05",
+      "repository_path": "lrgb_peptides/readout_factorial_01/LRGB_读出析因与传播诊断.md",
+      "archive_path": "sources/lrgb_peptides/readout_factorial_01/LRGB_读出析因与传播诊断.md",
+      "source_commit": "73d97e3bec3195f0febecdff40abe124f61c978a",
+      "source_url": "https://github.com/Deuschmann/local-diffusion-routing/blob/73d97e3bec3195f0febecdff40abe124f61c978a/lrgb_peptides/readout_factorial_01/LRGB_读出析因与传播诊断.md",
+      "sha256": "871034207802e9b6a1b7421df2144a36c4dd342b867ef196cd3e2291ad63ba06",
+      "bytes": 6400,
+      "evidence_category": "小模型读出机制",
+      "why_selected": "分离质量加权和规模缩放；区分固定与动态编码器"
+    },
+    {
+      "id": "06",
+      "repository_path": "lrgb_peptides/struct_mass_scale_01/Peptides-struct_规模缩放端到端实验.md",
+      "archive_path": "sources/lrgb_peptides/struct_mass_scale_01/Peptides-struct_规模缩放端到端实验.md",
+      "source_commit": "73d97e3bec3195f0febecdff40abe124f61c978a",
+      "source_url": "https://github.com/Deuschmann/local-diffusion-routing/blob/73d97e3bec3195f0febecdff40abe124f61c978a/lrgb_peptides/struct_mass_scale_01/Peptides-struct_规模缩放端到端实验.md",
+      "sha256": "d346bf2e0cf81f52477edbaaf3e7b0e0f05e82fccb99c573fa748d3161f87eaf",
+      "bytes": 4922,
+      "evidence_category": "小模型端到端读出对照",
+      "why_selected": "为回归 N/150 缩放提供依据"
+    },
+    {
+      "id": "07",
+      "repository_path": "lrgb_peptides/convergence_01/03_ablation_protocol.md",
+      "archive_path": "sources/lrgb_peptides/convergence_01/03_ablation_protocol.md",
+      "source_commit": "73d97e3bec3195f0febecdff40abe124f61c978a",
+      "source_url": "https://github.com/Deuschmann/local-diffusion-routing/blob/73d97e3bec3195f0febecdff40abe124f61c978a/lrgb_peptides/convergence_01/03_ablation_protocol.md",
+      "sha256": "76bc524ac0798fa1c4151095a54954ebaf694992c90f29fe49e1a9da069c48e7",
+      "bytes": 4567,
+      "evidence_category": "小模型短预算消融",
+      "why_selected": "均匀读出、初始特征、归一化和发送门"
+    },
+    {
+      "id": "08",
+      "repository_path": "lrgb_peptides/convergence_01/01_convergence_protocol.md",
+      "archive_path": "sources/lrgb_peptides/convergence_01/01_convergence_protocol.md",
+      "source_commit": "73d97e3bec3195f0febecdff40abe124f61c978a",
+      "source_url": "https://github.com/Deuschmann/local-diffusion-routing/blob/73d97e3bec3195f0febecdff40abe124f61c978a/lrgb_peptides/convergence_01/01_convergence_protocol.md",
+      "sha256": "f008070afdec1e0154cd1644ee6596d5227e1e97f759ceed85a48df752381c15",
+      "bytes": 4504,
+      "evidence_category": "小模型基础对照和协议",
+      "why_selected": "80 轮训练、验证过滤和选模口径"
+    },
+    {
+      "id": "09",
+      "repository_path": "scale500/README.md",
+      "archive_path": "sources/scale500/README.md",
+      "source_commit": "73d97e3bec3195f0febecdff40abe124f61c978a",
+      "source_url": "https://github.com/Deuschmann/local-diffusion-routing/blob/73d97e3bec3195f0febecdff40abe124f61c978a/scale500/README.md",
+      "sha256": "df2a247beb8fcaa705f86ee10121d0bc6f71094add7ee940c3324a44949fcbf9",
+      "bytes": 8856,
+      "evidence_category": "当前实验协议",
+      "why_selected": "架构、实现、80 轮筛选与五种子 250 轮训练"
+    },
+    {
+      "id": "10",
+      "repository_path": "scale500/results/2026-12-03/README.md",
+      "archive_path": "sources/scale500/results/2026-12-03/README.md",
+      "source_commit": "73d97e3bec3195f0febecdff40abe124f61c978a",
+      "source_url": "https://github.com/Deuschmann/local-diffusion-routing/blob/73d97e3bec3195f0febecdff40abe124f61c978a/scale500/results/2026-12-03/README.md",
+      "sha256": "b8ccc7bbc1d98af4c836ae76462e7b64fe786fbfff94960a98cd7be3493e83d4",
+      "bytes": 2006,
+      "evidence_category": "当前结果归档说明",
+      "why_selected": "原始 JSON、曲线、锁与摘要的导航"
+    }
+  ],
+  "notes": [
+    "Selection and narrative are Agent-服务器 assessments, not a statement of coauthor consensus.",
+    "Original source files are copied verbatim. Their links to code/data outside the ten files require the full repository.",
+    "The proposed intermediate-activity versus readout factorial experiment has not been run."
+  ]
+}
