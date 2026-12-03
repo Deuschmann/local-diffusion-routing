@@ -1,0 +1,68 @@
+{
+  "status": "complete",
+  "results": {
+    "func/receiver": {
+      "mean": 0.6152088101859244,
+      "sample_std": 0.02015420947652695,
+      "t95_mean_interval": [
+        0.5901840538666439,
+        0.640233566505205
+      ],
+      "runs": [
+        {
+          "seed": 0,
+          "test": 0.6438866173567037,
+          "test_without_exact_seen": 0.6393843768801701,
+          "parameters": 498446,
+          "seconds": 1957.087565393187,
+          "peak_memory_bytes": 1331615232,
+          "best_epoch": 93,
+          "lr": 0.001
+        },
+        {
+          "seed": 1,
+          "test": 0.5891471903128594,
+          "test_without_exact_seen": 0.5804215255364549,
+          "parameters": 498446,
+          "seconds": 1891.9714778186753,
+          "peak_memory_bytes": 1374931456,
+          "best_epoch": 186,
+          "lr": 0.001
+        },
+        {
+          "seed": 2,
+          "test": 0.6131029071417535,
+          "test_without_exact_seen": 0.6053329442714915,
+          "parameters": 498446,
+          "seconds": 1959.8311574524269,
+          "peak_memory_bytes": 1361732096,
+          "best_epoch": 86,
+          "lr": 0.001
+        },
+        {
+          "seed": 3,
+          "test": 0.6072537017825634,
+          "test_without_exact_seen": 0.5989988779917447,
+          "parameters": 498446,
+          "seconds": 1940.324954639189,
+          "peak_memory_bytes": 1361819648,
+          "best_epoch": 111,
+          "lr": 0.001
+        },
+        {
+          "seed": 4,
+          "test": 0.622653634335742,
+          "test_without_exact_seen": 0.6169077307750992,
+          "parameters": 498446,
+          "seconds": 1984.496175561566,
+          "peak_memory_bytes": 1362371072,
+          "best_epoch": 68,
+          "lr": 0.001
+        }
+      ]
+    }
+  },
+  "paired": {},
+  "uncertainty": "Across initialization seeds on one fixed split; intervals are not multiplicity-adjusted.",
+  "protocol_sha256": "085bcd88eda55279a4b00fd3c36e8522bdaed5a34d5c58808da6ff203ed9db31"
+}

@@ -1,0 +1,825 @@
+{
+  "status": "complete",
+  "results": {
+    "func/sender": {
+      "mean": 0.6400865066111988,
+      "sample_std": 0.01318594109652125,
+      "t95_mean_interval": [
+        0.6237139982691999,
+        0.6564590149531977
+      ],
+      "runs": [
+        {
+          "seed": 0,
+          "test": 0.653512938927107,
+          "test_without_exact_seen": 0.6442370955154539,
+          "parameters": 498446,
+          "seconds": 1940.4791931244545,
+          "peak_memory_bytes": 1331615232,
+          "best_epoch": 96,
+          "lr": 0.001
+        },
+        {
+          "seed": 1,
+          "test": 0.6401460496160292,
+          "test_without_exact_seen": 0.6335258119314695,
+          "parameters": 498446,
+          "seconds": 1853.2985839834437,
+          "peak_memory_bytes": 1374931456,
+          "best_epoch": 120,
+          "lr": 0.001
+        },
+        {
+          "seed": 2,
+          "test": 0.6389204221061969,
+          "test_without_exact_seen": 0.629763569251935,
+          "parameters": 498446,
+          "seconds": 1844.7441056924872,
+          "peak_memory_bytes": 1361732096,
+          "best_epoch": 123,
+          "lr": 0.001
+        },
+        {
+          "seed": 3,
+          "test": 0.6191286908773008,
+          "test_without_exact_seen": 0.6124320349534187,
+          "parameters": 498446,
+          "seconds": 1871.6372452331707,
+          "peak_memory_bytes": 1361819648,
+          "best_epoch": 55,
+          "lr": 0.001
+        },
+        {
+          "seed": 4,
+          "test": 0.6487244315293603,
+          "test_without_exact_seen": 0.6386552060143375,
+          "parameters": 498446,
+          "seconds": 1971.1855267770588,
+          "peak_memory_bytes": 1362371072,
+          "best_epoch": 88,
+          "lr": 0.001
+        }
+      ]
+    },
+    "func/receiver": {
+      "mean": 0.6152088101859244,
+      "sample_std": 0.02015420947652695,
+      "t95_mean_interval": [
+        0.5901840538666439,
+        0.640233566505205
+      ],
+      "runs": [
+        {
+          "seed": 0,
+          "test": 0.6438866173567037,
+          "test_without_exact_seen": 0.6393843768801701,
+          "parameters": 498446,
+          "seconds": 1957.087565393187,
+          "peak_memory_bytes": 1331615232,
+          "best_epoch": 93,
+          "lr": 0.001
+        },
+        {
+          "seed": 1,
+          "test": 0.5891471903128594,
+          "test_without_exact_seen": 0.5804215255364549,
+          "parameters": 498446,
+          "seconds": 1891.9714778186753,
+          "peak_memory_bytes": 1374931456,
+          "best_epoch": 186,
+          "lr": 0.001
+        },
+        {
+          "seed": 2,
+          "test": 0.6131029071417535,
+          "test_without_exact_seen": 0.6053329442714915,
+          "parameters": 498446,
+          "seconds": 1959.8311574524269,
+          "peak_memory_bytes": 1361732096,
+          "best_epoch": 86,
+          "lr": 0.001
+        },
+        {
+          "seed": 3,
+          "test": 0.6072537017825634,
+          "test_without_exact_seen": 0.5989988779917447,
+          "parameters": 498446,
+          "seconds": 1940.324954639189,
+          "peak_memory_bytes": 1361819648,
+          "best_epoch": 111,
+          "lr": 0.001
+        },
+        {
+          "seed": 4,
+          "test": 0.622653634335742,
+          "test_without_exact_seen": 0.6169077307750992,
+          "parameters": 498446,
+          "seconds": 1984.496175561566,
+          "peak_memory_bytes": 1362371072,
+          "best_epoch": 68,
+          "lr": 0.001
+        }
+      ]
+    },
+    "func/sender_rwse": {
+      "mean": 0.665215322025593,
+      "sample_std": 0.00892639170830711,
+      "t95_mean_interval": [
+        0.6541317428075146,
+        0.6762989012436713
+      ],
+      "runs": [
+        {
+          "seed": 0,
+          "test": 0.670284774948587,
+          "test_without_exact_seen": 0.6639252055794322,
+          "parameters": 499173,
+          "seconds": 1894.6613210439682,
+          "peak_memory_bytes": 1327389184,
+          "best_epoch": 110,
+          "lr": 0.001
+        },
+        {
+          "seed": 1,
+          "test": 0.6543138711091459,
+          "test_without_exact_seen": 0.6489083741846666,
+          "parameters": 499173,
+          "seconds": 1949.159905478824,
+          "peak_memory_bytes": 1372392448,
+          "best_epoch": 48,
+          "lr": 0.001
+        },
+        {
+          "seed": 2,
+          "test": 0.6759363898165791,
+          "test_without_exact_seen": 0.6719885245589297,
+          "parameters": 499173,
+          "seconds": 1993.9444772815332,
+          "peak_memory_bytes": 1340864000,
+          "best_epoch": 72,
+          "lr": 0.001
+        },
+        {
+          "seed": 3,
+          "test": 0.6579082726344634,
+          "test_without_exact_seen": 0.65026682276451,
+          "parameters": 499173,
+          "seconds": 1893.6894020349719,
+          "peak_memory_bytes": 1341308416,
+          "best_epoch": 53,
+          "lr": 0.001
+        },
+        {
+          "seed": 4,
+          "test": 0.6676333016191897,
+          "test_without_exact_seen": 0.6596643794199297,
+          "parameters": 499173,
+          "seconds": 1926.3857305110432,
+          "peak_memory_bytes": 1359842816,
+          "best_epoch": 89,
+          "lr": 0.001
+        }
+      ]
+    },
+    "func/gine": {
+      "mean": 0.6440058828098411,
+      "sample_std": 0.005076352374483233,
+      "t95_mean_interval": [
+        0.637702758824244,
+        0.6503090067954381
+      ],
+      "runs": [
+        {
+          "seed": 0,
+          "test": 0.6409359362496374,
+          "test_without_exact_seen": 0.6325985635450676,
+          "parameters": 498394,
+          "seconds": 1646.6775447730906,
+          "peak_memory_bytes": 601245696,
+          "best_epoch": 57,
+          "lr": 0.003
+        },
+        {
+          "seed": 1,
+          "test": 0.6495966227608996,
+          "test_without_exact_seen": 0.6412770268919602,
+          "parameters": 498394,
+          "seconds": 1612.1338053625077,
+          "peak_memory_bytes": 613110784,
+          "best_epoch": 154,
+          "lr": 0.003
+        },
+        {
+          "seed": 2,
+          "test": 0.6440086176009983,
+          "test_without_exact_seen": 0.6337972685844971,
+          "parameters": 498394,
+          "seconds": 1595.723416941706,
+          "peak_memory_bytes": 605690880,
+          "best_epoch": 120,
+          "lr": 0.003
+        },
+        {
+          "seed": 3,
+          "test": 0.6481852750258635,
+          "test_without_exact_seen": 0.6340462071102846,
+          "parameters": 498394,
+          "seconds": 1621.745970683638,
+          "peak_memory_bytes": 604561408,
+          "best_epoch": 85,
+          "lr": 0.003
+        },
+        {
+          "seed": 4,
+          "test": 0.6373029624118066,
+          "test_without_exact_seen": 0.6315275898477893,
+          "parameters": 498394,
+          "seconds": 1624.7239943379536,
+          "peak_memory_bytes": 605442560,
+          "best_epoch": 75,
+          "lr": 0.003
+        }
+      ]
+    },
+    "func/gatedgcn": {
+      "mean": 0.6504395115495931,
+      "sample_std": 0.004911643955794032,
+      "t95_mean_interval": [
+        0.6443409000776837,
+        0.6565381230215025
+      ],
+      "runs": [
+        {
+          "seed": 0,
+          "test": 0.6422619130797974,
+          "test_without_exact_seen": 0.6359670625990327,
+          "parameters": 494050,
+          "seconds": 2500.9320559012704,
+          "peak_memory_bytes": 843784704,
+          "best_epoch": 57,
+          "lr": 0.003
+        },
+        {
+          "seed": 1,
+          "test": 0.6494227598432089,
+          "test_without_exact_seen": 0.6419791720516186,
+          "parameters": 494050,
+          "seconds": 2500.0458665816113,
+          "peak_memory_bytes": 862019072,
+          "best_epoch": 65,
+          "lr": 0.003
+        },
+        {
+          "seed": 2,
+          "test": 0.6531646045372798,
+          "test_without_exact_seen": 0.6482415808921451,
+          "parameters": 494050,
+          "seconds": 2512.697194939945,
+          "peak_memory_bytes": 849148928,
+          "best_epoch": 51,
+          "lr": 0.003
+        },
+        {
+          "seed": 3,
+          "test": 0.6533289528386436,
+          "test_without_exact_seen": 0.6403494692244134,
+          "parameters": 494050,
+          "seconds": 2521.1550961197354,
+          "peak_memory_bytes": 849434624,
+          "best_epoch": 99,
+          "lr": 0.003
+        },
+        {
+          "seed": 4,
+          "test": 0.6540193274490359,
+          "test_without_exact_seen": 0.6471576986579145,
+          "parameters": 494050,
+          "seconds": 2495.2462252723053,
+          "peak_memory_bytes": 850171904,
+          "best_epoch": 49,
+          "lr": 0.003
+        }
+      ]
+    },
+    "func/gps": {
+      "mean": 0.661030438058148,
+      "sample_std": 0.008526011049388282,
+      "t95_mean_interval": [
+        0.6504439970898267,
+        0.6716168790264693
+      ],
+      "runs": [
+        {
+          "seed": 0,
+          "test": 0.6495603024611528,
+          "test_without_exact_seen": 0.6432682915904084,
+          "parameters": 476602,
+          "seconds": 6163.137011695653,
+          "peak_memory_bytes": 4904355840,
+          "best_epoch": 164,
+          "lr": 0.001
+        },
+        {
+          "seed": 1,
+          "test": 0.6647829831145771,
+          "test_without_exact_seen": 0.6575886534876749,
+          "parameters": 476602,
+          "seconds": 6185.336232285015,
+          "peak_memory_bytes": 4944878080,
+          "best_epoch": 143,
+          "lr": 0.001
+        },
+        {
+          "seed": 2,
+          "test": 0.661265554984698,
+          "test_without_exact_seen": 0.6548209046007224,
+          "parameters": 476602,
+          "seconds": 6200.58247610461,
+          "peak_memory_bytes": 4902019072,
+          "best_epoch": 94,
+          "lr": 0.001
+        },
+        {
+          "seed": 3,
+          "test": 0.6724227161989159,
+          "test_without_exact_seen": 0.6646934276206405,
+          "parameters": 476602,
+          "seconds": 6179.427164802793,
+          "peak_memory_bytes": 4912942592,
+          "best_epoch": 192,
+          "lr": 0.001
+        },
+        {
+          "seed": 4,
+          "test": 0.6571206335313962,
+          "test_without_exact_seen": 0.6497971243834946,
+          "parameters": 476602,
+          "seconds": 6207.137296611909,
+          "peak_memory_bytes": 4927754240,
+          "best_epoch": 139,
+          "lr": 0.001
+        }
+      ]
+    },
+    "struct/sender": {
+      "mean": 0.24716740808904855,
+      "sample_std": 0.0005522507345211672,
+      "t95_mean_interval": [
+        0.24648169823401148,
+        0.24785311794408563
+      ],
+      "runs": [
+        {
+          "seed": 0,
+          "test": 0.24749173606416358,
+          "test_without_exact_seen": 0.24804164730482323,
+          "parameters": 498682,
+          "seconds": 1951.3363114767708,
+          "peak_memory_bytes": 1331620352,
+          "best_epoch": 102,
+          "lr": 0.0003
+        },
+        {
+          "seed": 1,
+          "test": 0.24794047409405937,
+          "test_without_exact_seen": 0.2490823786162696,
+          "parameters": 498682,
+          "seconds": 1870.6711924099363,
+          "peak_memory_bytes": 1374936576,
+          "best_epoch": 146,
+          "lr": 0.0003
+        },
+        {
+          "seed": 2,
+          "test": 0.2465796327612864,
+          "test_without_exact_seen": 0.24732891694298217,
+          "parameters": 498682,
+          "seconds": 1884.438181867823,
+          "peak_memory_bytes": 1361737216,
+          "best_epoch": 144,
+          "lr": 0.0003
+        },
+        {
+          "seed": 3,
+          "test": 0.24676808511260026,
+          "test_without_exact_seen": 0.24771438470502108,
+          "parameters": 498682,
+          "seconds": 1832.38530328637,
+          "peak_memory_bytes": 1361824768,
+          "best_epoch": 165,
+          "lr": 0.0003
+        },
+        {
+          "seed": 4,
+          "test": 0.24705711241313313,
+          "test_without_exact_seen": 0.2477121233711526,
+          "parameters": 498682,
+          "seconds": 1868.959747496061,
+          "peak_memory_bytes": 1362376192,
+          "best_epoch": 118,
+          "lr": 0.0003
+        }
+      ]
+    },
+    "struct/receiver": {
+      "mean": 0.25112182131429284,
+      "sample_std": 0.0015930615147871038,
+      "t95_mean_interval": [
+        0.24914377418445616,
+        0.2530998684441295
+      ],
+      "runs": [
+        {
+          "seed": 0,
+          "test": 0.24908640478910257,
+          "test_without_exact_seen": 0.25008305229651034,
+          "parameters": 498682,
+          "seconds": 1842.1959119155072,
+          "peak_memory_bytes": 1331620352,
+          "best_epoch": 186,
+          "lr": 0.0003
+        },
+        {
+          "seed": 1,
+          "test": 0.2521427973404562,
+          "test_without_exact_seen": 0.2525505605792099,
+          "parameters": 498682,
+          "seconds": 1894.22322211368,
+          "peak_memory_bytes": 1374936576,
+          "best_epoch": 145,
+          "lr": 0.0003
+        },
+        {
+          "seed": 2,
+          "test": 0.25263444225809156,
+          "test_without_exact_seen": 0.25352545570627416,
+          "parameters": 498682,
+          "seconds": 2032.7722637727857,
+          "peak_memory_bytes": 1361737216,
+          "best_epoch": 131,
+          "lr": 0.0003
+        },
+        {
+          "seed": 3,
+          "test": 0.25200276504829283,
+          "test_without_exact_seen": 0.2526383117251324,
+          "parameters": 498682,
+          "seconds": 1892.502571936231,
+          "peak_memory_bytes": 1361824768,
+          "best_epoch": 157,
+          "lr": 0.0003
+        },
+        {
+          "seed": 4,
+          "test": 0.2497426971355211,
+          "test_without_exact_seen": 0.24972566821542916,
+          "parameters": 498682,
+          "seconds": 1968.4627461782657,
+          "peak_memory_bytes": 1362376192,
+          "best_epoch": 121,
+          "lr": 0.0003
+        }
+      ]
+    },
+    "struct/sender_rwse": {
+      "mean": 0.25198420814141187,
+      "sample_std": 0.0015633076450148268,
+      "t95_mean_interval": [
+        0.2500431053204787,
+        0.25392531096234505
+      ],
+      "runs": [
+        {
+          "seed": 0,
+          "test": 0.2525349559608184,
+          "test_without_exact_seen": 0.25276981658820896,
+          "parameters": 499408,
+          "seconds": 1864.613745663315,
+          "peak_memory_bytes": 1327394304,
+          "best_epoch": 67,
+          "lr": 0.001
+        },
+        {
+          "seed": 1,
+          "test": 0.25175456664727797,
+          "test_without_exact_seen": 0.2515296406106533,
+          "parameters": 499408,
+          "seconds": 1917.645696786698,
+          "peak_memory_bytes": 1372397568,
+          "best_epoch": 50,
+          "lr": 0.001
+        },
+        {
+          "seed": 2,
+          "test": 0.2530798682641247,
+          "test_without_exact_seen": 0.2533088018491848,
+          "parameters": 499408,
+          "seconds": 1938.9253323739395,
+          "peak_memory_bytes": 1340869120,
+          "best_epoch": 58,
+          "lr": 0.001
+        },
+        {
+          "seed": 3,
+          "test": 0.25317524326350127,
+          "test_without_exact_seen": 0.2536157939930872,
+          "parameters": 499408,
+          "seconds": 1976.2290970650502,
+          "peak_memory_bytes": 1341313536,
+          "best_epoch": 82,
+          "lr": 0.001
+        },
+        {
+          "seed": 4,
+          "test": 0.24937640657133708,
+          "test_without_exact_seen": 0.24926862615688827,
+          "parameters": 499408,
+          "seconds": 1859.5720714759082,
+          "peak_memory_bytes": 1359847936,
+          "best_epoch": 58,
+          "lr": 0.001
+        }
+      ]
+    },
+    "struct/gine": {
+      "mean": 0.24620877460476623,
+      "sample_std": 0.001629855002268342,
+      "t95_mean_interval": [
+        0.2441850423261557,
+        0.24823250688337675
+      ],
+      "runs": [
+        {
+          "seed": 0,
+          "test": 0.24771462263995284,
+          "test_without_exact_seen": 0.24815298064902847,
+          "parameters": 498511,
+          "seconds": 1562.6691902554594,
+          "peak_memory_bytes": 601246720,
+          "best_epoch": 93,
+          "lr": 0.001
+        },
+        {
+          "seed": 1,
+          "test": 0.24588074129147378,
+          "test_without_exact_seen": 0.24606224352713074,
+          "parameters": 498511,
+          "seconds": 1661.1589559442364,
+          "peak_memory_bytes": 613111808,
+          "best_epoch": 72,
+          "lr": 0.001
+        },
+        {
+          "seed": 2,
+          "test": 0.24637367201959406,
+          "test_without_exact_seen": 0.2469883570244056,
+          "parameters": 498511,
+          "seconds": 1637.3590721110813,
+          "peak_memory_bytes": 605691904,
+          "best_epoch": 78,
+          "lr": 0.001
+        },
+        {
+          "seed": 3,
+          "test": 0.24362405813445473,
+          "test_without_exact_seen": 0.2440555230548564,
+          "parameters": 498511,
+          "seconds": 1671.491121083498,
+          "peak_memory_bytes": 604562432,
+          "best_epoch": 81,
+          "lr": 0.001
+        },
+        {
+          "seed": 4,
+          "test": 0.24745077893835574,
+          "test_without_exact_seen": 0.24773088282290662,
+          "parameters": 498511,
+          "seconds": 1615.4226848334074,
+          "peak_memory_bytes": 605443584,
+          "best_epoch": 70,
+          "lr": 0.001
+        }
+      ]
+    },
+    "struct/gatedgcn": {
+      "mean": 0.24636443577416628,
+      "sample_std": 0.0012233621628538719,
+      "t95_mean_interval": [
+        0.24484543101978473,
+        0.24788344052854783
+      ],
+      "runs": [
+        {
+          "seed": 0,
+          "test": 0.24722475737945768,
+          "test_without_exact_seen": 0.24787775744979182,
+          "parameters": 494155,
+          "seconds": 2495.819197997451,
+          "peak_memory_bytes": 843785728,
+          "best_epoch": 75,
+          "lr": 0.001
+        },
+        {
+          "seed": 1,
+          "test": 0.2466828598511789,
+          "test_without_exact_seen": 0.2469483338234403,
+          "parameters": 494155,
+          "seconds": 2493.000529222656,
+          "peak_memory_bytes": 862020096,
+          "best_epoch": 78,
+          "lr": 0.001
+        },
+        {
+          "seed": 2,
+          "test": 0.2442122217887923,
+          "test_without_exact_seen": 0.244522315564909,
+          "parameters": 494155,
+          "seconds": 2498.5060039688833,
+          "peak_memory_bytes": 849149952,
+          "best_epoch": 78,
+          "lr": 0.001
+        },
+        {
+          "seed": 3,
+          "test": 0.2469909330490155,
+          "test_without_exact_seen": 0.2471866816385691,
+          "parameters": 494155,
+          "seconds": 2492.6273746578954,
+          "peak_memory_bytes": 849435648,
+          "best_epoch": 71,
+          "lr": 0.001
+        },
+        {
+          "seed": 4,
+          "test": 0.24671140680238707,
+          "test_without_exact_seen": 0.2475759769206301,
+          "parameters": 494155,
+          "seconds": 2486.3064706469886,
+          "peak_memory_bytes": 850172928,
+          "best_epoch": 100,
+          "lr": 0.001
+        }
+      ]
+    },
+    "struct/gps": {
+      "mean": 0.2487806207905525,
+      "sample_std": 0.0028565053652202166,
+      "t95_mean_interval": [
+        0.24523380091787983,
+        0.25232744066322516
+      ],
+      "runs": [
+        {
+          "seed": 0,
+          "test": 0.25093584116415996,
+          "test_without_exact_seen": 0.25169122858798926,
+          "parameters": 476671,
+          "seconds": 6206.809500452597,
+          "peak_memory_bytes": 4904356864,
+          "best_epoch": 71,
+          "lr": 0.001
+        },
+        {
+          "seed": 1,
+          "test": 0.2518339366051641,
+          "test_without_exact_seen": 0.25300936311701344,
+          "parameters": 476671,
+          "seconds": 6203.839324892033,
+          "peak_memory_bytes": 4944879104,
+          "best_epoch": 83,
+          "lr": 0.001
+        },
+        {
+          "seed": 2,
+          "test": 0.2477436343959511,
+          "test_without_exact_seen": 0.24862392989655221,
+          "parameters": 476671,
+          "seconds": 6206.809538649395,
+          "peak_memory_bytes": 4902020096,
+          "best_epoch": 63,
+          "lr": 0.001
+        },
+        {
+          "seed": 3,
+          "test": 0.24458599257254596,
+          "test_without_exact_seen": 0.24553824081004155,
+          "parameters": 476671,
+          "seconds": 6222.030117432121,
+          "peak_memory_bytes": 4912943616,
+          "best_epoch": 69,
+          "lr": 0.001
+        },
+        {
+          "seed": 4,
+          "test": 0.24880369921494133,
+          "test_without_exact_seen": 0.249429797978733,
+          "parameters": 476671,
+          "seconds": 6237.607311455067,
+          "peak_memory_bytes": 4927755264,
+          "best_epoch": 82,
+          "lr": 0.001
+        }
+      ]
+    }
+  },
+  "paired": {
+    "func/sender_rwse_minus_gine": {
+      "positive_favors_sender": true,
+      "seed_differences": [
+        0.029348838698949553,
+        0.004717248348246272,
+        0.03192777221558085,
+        0.009722997608599848,
+        0.03033033920738304
+      ],
+      "mean": 0.021209439215751913,
+      "sample_std": 0.012925304670532793,
+      "t95_interval": [
+        0.005160553740523627,
+        0.0372583246909802
+      ]
+    },
+    "func/sender_rwse_minus_gatedgcn": {
+      "positive_favors_sender": true,
+      "seed_differences": [
+        0.02802286186878955,
+        0.004891111265936998,
+        0.02277178527929935,
+        0.004579319795819825,
+        0.013613974170153753
+      ],
+      "mean": 0.014775810475999896,
+      "sample_std": 0.010517194824716919,
+      "t95_interval": [
+        0.0017169883000435725,
+        0.02783463265195622
+      ]
+    },
+    "func/sender_rwse_minus_gps": {
+      "positive_favors_sender": true,
+      "seed_differences": [
+        0.020724472487434142,
+        -0.010469112005431214,
+        0.014670834831881141,
+        -0.014514443564452528,
+        0.010512668087793497
+      ],
+      "mean": 0.004184883967445008,
+      "sample_std": 0.015715903202917686,
+      "t95_interval": [
+        -0.015328987238888618,
+        0.023698755173778632
+      ]
+    },
+    "struct/sender_rwse_minus_gine": {
+      "positive_favors_sender": true,
+      "seed_differences": [
+        -0.0048203333208655386,
+        -0.005873825355804191,
+        -0.006706196244530643,
+        -0.009551185129046541,
+        -0.001925627632981347
+      ],
+      "mean": -0.005775433536645652,
+      "sample_std": 0.002777837386081857,
+      "t95_interval": [
+        -0.009224574211810686,
+        -0.0023262928614806192
+      ]
+    },
+    "struct/sender_rwse_minus_gatedgcn": {
+      "positive_favors_sender": true,
+      "seed_differences": [
+        -0.005310198581360698,
+        -0.005071706796099057,
+        -0.008867646475332419,
+        -0.006184310214485761,
+        -0.002664999768950016
+      ],
+      "mean": -0.00561977236724559,
+      "sample_std": 0.002235748314869601,
+      "t95_interval": [
+        -0.008395820558866113,
+        -0.0028437241756250667
+      ]
+    },
+    "struct/sender_rwse_minus_gps": {
+      "positive_favors_sender": true,
+      "seed_differences": [
+        -0.0015991147966584185,
+        7.936995788615508e-05,
+        -0.005336233868173612,
+        -0.008589250690955313,
+        -0.0005727073563957519
+      ],
+      "mean": -0.0032035873508593883,
+      "sample_std": 0.003668351850428358,
+      "t95_interval": [
+        -0.00775844777628406,
+        0.0013512730745652837
+      ]
+    }
+  },
+  "uncertainty": "Across initialization seeds on one fixed split; intervals are not multiplicity-adjusted.",
+  "protocol_sha256": "085bcd88eda55279a4b00fd3c36e8522bdaed5a34d5c58808da6ff203ed9db31"
+}

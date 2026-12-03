@@ -1,0 +1,15 @@
+{
+  "time_utc": "2026-12-02T17:35:11.448036+00:00",
+  "reason": "User requested faster completion; superseded by measured larger-microbatch short-tuning protocol. No test accessed.",
+  "source_files": {
+    "scale500/__init__.py": "runs_local/scale500_main/source_snapshot/scale500/__init__.py",
+    "scale500/runner.py": "runs_local/scale500_main/source_snapshot/scale500/runner.py",
+    "scale500/models.py": "runs_local/scale500_main/source_snapshot/scale500/models.py",
+    "scale500/data.py": "runs_local/scale500_main/source_snapshot/scale500/data.py",
+    "scale500/suite.py": "runs_local/scale500_main/source_snapshot/scale500/suite.py",
+    "scale500/report.py": "runs_local/scale500_main/source_snapshot/scale500/report.py",
+    "scale500/campaign.py": "runs_local/scale500_main/source_snapshot/scale500/campaign.py",
+    "scale500/test_models.py": "runs_local/scale500_main/source_snapshot/scale500/test_models.py",
+    "lrgb_peptides/peptide_data.py": "runs_local/scale500_main/source_snapshot/lrgb_peptides/peptide_data.py"
+  }
+}

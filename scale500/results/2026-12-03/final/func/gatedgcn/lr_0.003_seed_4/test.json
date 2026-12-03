@@ -1,0 +1,14 @@
+{
+  "official_test": 0.6540193274490359,
+  "test_without_exact_seen": 0.6471576986579145,
+  "graphs": 2331,
+  "disjoint_graphs": 2287,
+  "selection": {
+    "epoch": 49,
+    "validation": 0.6833194319739327,
+    "key": 0.6833194319739327
+  },
+  "best_sha256": "9ec137cb27a993907e3483bcd7fea8832705165cbea3b93681de6eed0cbdee3f",
+  "seal_sha256": "4b877a992356a0f0c78e1627f5c22ecddd37acab891a21e061aa8ef74b0d67ef",
+  "predictions_sha256": "7ea25d726a7c4da2a067e52883fc8eceb4f0f5d2ef801cb50339338708734111"
+}

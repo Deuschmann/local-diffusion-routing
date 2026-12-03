@@ -1,0 +1,10 @@
+{
+  "split_sizes": {
+    "train": 10873,
+    "val": 2331,
+    "test": 2331
+  },
+  "validation_exact_train_matches": 53,
+  "primary_validation_graphs": 2331,
+  "note": "Fingerprints detect tensor-identical graphs, not all graph isomorphisms."
+}
