@@ -1,0 +1,20 @@
+{
+  "lr": 0.001,
+  "trials": [
+    {
+      "lr": 0.0003,
+      "validation": 0.6482021084667469,
+      "complete_sha256": "61d0f47d5cedd4093314b99978602091e8b77ec99b12852e983c679f3c87cb59"
+    },
+    {
+      "lr": 0.001,
+      "validation": 0.6813152491028489,
+      "complete_sha256": "a5421439afff43230f21f9b89daebf4bb02b205ec9cad0ce9e39e6b603ca4829"
+    },
+    {
+      "lr": 0.003,
+      "validation": 0.6653506496064014,
+      "complete_sha256": "360da1807ae6772ebfc0f8092082382de36372fe53cc023111a526d98792c444"
+    }
+  ]
+}
