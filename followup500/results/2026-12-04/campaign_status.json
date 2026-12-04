@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "updated_unix": 1796353961.2846646,
+  "training_complete": 35,
+  "training_total": 35,
+  "registered_training": 35,
+  "complete_groups": [
+    "mass_func",
+    "mass_struct",
+    "shared_gine_func",
+    "sensitivity_struct"
+  ],
+  "failures": {},
+  "running": []
+}
