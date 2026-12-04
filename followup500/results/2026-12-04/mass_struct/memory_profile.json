@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "memory_fraction": 0.2,
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "records": [
+    {
+      "config": {
+        "mode": "sender",
+        "width": 235,
+        "fusion": "uniform",
+        "pooling": "mass"
+      },
+      "nodes": 25707,
+      "edges": 52896,
+      "graphs": 64,
+      "peak_allocated_mib": 2578.64501953125,
+      "peak_reserved_mib": 2726.0,
+      "two_steps_seconds": 0.9649741193279624,
+      "finite_loss": true
+    },
+    {
+      "config": {
+        "mode": "sender_rwse",
+        "width": 234,
+        "reaction_dropout": 0.1
+      },
+      "nodes": 25707,
+      "edges": 52896,
+      "graphs": 64,
+      "peak_allocated_mib": 2595.71142578125,
+      "peak_reserved_mib": 2736.0,
+      "two_steps_seconds": 0.34410833613947034,
+      "finite_loss": true
+    },
+    {
+      "config": {
+        "mode": "shared_gine",
+        "width": 234,
+        "shared_gine_hidden": 540,
+        "dropout": 0.0
+      },
+      "nodes": 25707,
+      "edges": 52896,
+      "graphs": 64,
+      "peak_allocated_mib": 2190.12646484375,
+      "peak_reserved_mib": 2312.0,
+      "two_steps_seconds": 0.26732807885855436,
+      "finite_loss": true
+    }
+  ]
+}

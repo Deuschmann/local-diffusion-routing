@@ -1,0 +1,18 @@
+{
+  "protocol_sha256": "4d9a688a425aa931b63a5184930bab7e144559e46992249a7e22be3a7e5038f4",
+  "selection_sha256": "2100615e44d8432820bfa4f24d547d9e3e9ff7897f912a408494cf7259943e01",
+  "runs": {
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/mass/struct/A/seed_0": "5626792cb9c8822c84390d4dfc20979dfed43f464612a32154bd2ba35559a002",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/mass/struct/A/seed_1": "c04d23cdee02676b7e957e61c8e7f6fda864599afbc4d48270d4947bebec0530",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/mass/struct/A/seed_2": "52cde30e28ab6024ef4605f8352a5ceb90672a83df708d3340531d93f03831e0",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/mass/struct/B/seed_0": "826dc40088c6deabdefa905264fd56f1c660ad134f9f840332fe98c53785e9e6",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/mass/struct/B/seed_1": "b91faf09281dc1cc10b37420c4379dfdee349345f954093a2997afe022d7fb3f",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/mass/struct/B/seed_2": "0a9738a8b3cc75ae540f767c73027fdf9ccd14d16e9d6d735044e76452aaa250",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/mass/struct/C/seed_0": "0ec7393cda01be8d111d840e69ef51ed7b570bddedc952446c3344722e390b2e",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/mass/struct/C/seed_1": "07803cd5113e88555552ada8707d096055c0894c117c2035bd7ddfe08e79ab86",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/mass/struct/C/seed_2": "a517131c39218731a0a08e7cde30e6f24a076ab994866e76a350a7c249a84ee6",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/scale500_fast/final/struct/sender/lr_0.0003_seed_0": "92608078afc2cfa20b0ef966bdb3fe23f8c37b8a11f156bb970a1f04447186bb",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/scale500_fast/final/struct/sender/lr_0.0003_seed_1": "47c3313e48f557116d12b9d8bb1cfb3e68981bafedca5e01689048e8b17031be",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/scale500_fast/final/struct/sender/lr_0.0003_seed_2": "cb663db9fc6a1f2d9823d356b3fc451d165d7884e67981d92858ee987fb85994"
+  }
+}

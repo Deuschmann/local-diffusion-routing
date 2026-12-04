@@ -1,0 +1,14 @@
+{
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/mass/struct/A/seed_0": "runs/A/seed_0",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/mass/struct/A/seed_1": "runs/A/seed_1",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/mass/struct/A/seed_2": "runs/A/seed_2",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/mass/struct/B/seed_0": "runs/B/seed_0",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/mass/struct/B/seed_1": "runs/B/seed_1",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/mass/struct/B/seed_2": "runs/B/seed_2",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/mass/struct/C/seed_0": "runs/C/seed_0",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/mass/struct/C/seed_1": "runs/C/seed_1",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/mass/struct/C/seed_2": "runs/C/seed_2",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/scale500_fast/final/struct/sender/lr_0.0003_seed_0": "runs/D/seed_0",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/scale500_fast/final/struct/sender/lr_0.0003_seed_1": "runs/D/seed_1",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/scale500_fast/final/struct/sender/lr_0.0003_seed_2": "runs/D/seed_2"
+}
