@@ -1,0 +1,12 @@
+{
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/scale500_fast/final/func/sender_rwse/lr_0.001_seed_0": "runs/sender_rwse/seed_0",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/scale500_fast/final/func/sender_rwse/lr_0.001_seed_1": "runs/sender_rwse/seed_1",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/scale500_fast/final/func/sender_rwse/lr_0.001_seed_2": "runs/sender_rwse/seed_2",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/scale500_fast/final/func/sender_rwse/lr_0.001_seed_3": "runs/sender_rwse/seed_3",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/scale500_fast/final/func/sender_rwse/lr_0.001_seed_4": "runs/sender_rwse/seed_4",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/shared_gine/final/seed_0": "runs/shared_gine/seed_0",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/shared_gine/final/seed_1": "runs/shared_gine/seed_1",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/shared_gine/final/seed_2": "runs/shared_gine/seed_2",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/shared_gine/final/seed_3": "runs/shared_gine/seed_3",
+  "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/shared_gine/final/seed_4": "runs/shared_gine/seed_4"
+}

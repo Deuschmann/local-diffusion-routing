@@ -1,0 +1,50 @@
+{
+  "epochs": 80,
+  "warmup": 5,
+  "batch_size": 128,
+  "microbatch": 64,
+  "weight_decay": 0.0001,
+  "clip_grad": 5.0,
+  "threads": 2,
+  "cache": "/home/user/JunzheMa/local-diffusion-routing/lrgb_peptides/data/packed_official",
+  "manifest_sha256": "54b688f924c9989f503cdc762871351c2fea09bfed95e88d7c7fc4181e68e78b",
+  "source_sha256": {
+    "scale500/models.py": "ec2c71d89069b87333d6b0adc9df6b327c45834efe3186ca3ccb889f2bdd91e3",
+    "scale500/data.py": "3d9b50a8afed87d2ebe8ad3ce7fc1b2a395461e4c1dd156e226bc1fa308d42dc",
+    "scale500/runner.py": "928881c2722d0333c6c3dfe1c0fd04bc0b57b000397de76ece70baaacaf6bf0f",
+    "scale500/suite.py": "29def46a8c906e087e197fa7eafb7e96c3ee0880f59385f4c5da557ebd6e7489",
+    "lrgb_peptides/peptide_data.py": "0e672bc21b401a69f4b0e08584795e77bb5b542741175c087b344f2192c7064d",
+    "followup500/models.py": "3e8e56e11d190dc0e716ccba15dde8320c02b2009b9963e3b9cc9c55369eab31",
+    "followup500/worker.py": "2be1d659e06b3875a09012dd33f3847e1810182ada281a6329dc1e15963253b1"
+  },
+  "environment": {
+    "torch": "2.10.0+cu128",
+    "pyg": "2.7.0",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "sklearn": "1.7.2",
+    "python": "3.11.15",
+    "cuda": "12.8"
+  },
+  "memory_fraction": 0.2,
+  "encoding_metadata_sha256": {
+    "train_rwse20.json": "6c7cc981a3682c6a5efdcdc7d8a4754051306f917cc9b7f827480c72678324cb",
+    "val_rwse20.json": "b6b1cd1a2c3b133fbfa021e89b45b962e621f91218fac4fb51ea48bd40b3c88d"
+  },
+  "task": "func",
+  "model": {
+    "mode": "shared_gine",
+    "node_dim": 59,
+    "edge_dim": 10,
+    "outputs": 10,
+    "width": 234,
+    "steps": 8,
+    "dropout": 0.0,
+    "readout": "mean",
+    "shared_gine_hidden": 540
+  },
+  "seed": 42,
+  "lr": 0.003,
+  "phase": "tune",
+  "protocol_sha256": "4d9a688a425aa931b63a5184930bab7e144559e46992249a7e22be3a7e5038f4"
+}

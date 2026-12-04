@@ -4,7 +4,7 @@
 
 当前输出目录：`runs_local/followup500_20261204/`。
 
-实验 1 已全部完成并发布：[分类结果及来源记录](results/2026-12-04/mass_func/README.md)、[回归结果及来源记录](results/2026-12-04/mass_struct/README.md)。实验 2、3 的完成状态见服务器输出目录中的 `progress.json`。
+实验 1 已全部完成并发布：[分类结果及来源记录](results/2026-12-04/mass_func/README.md)、[回归结果及来源记录](results/2026-12-04/mass_struct/README.md)。实验 2 也已完成：[同宽共享 GINE 分类对照](results/2026-12-04/shared_gine_func/README.md)。实验 3 的状态见服务器输出目录中的 `progress.json`。
 
 当前服务器调度上限已由 3 提高至 6 个并行任务；下面命令展示的是默认的 3 路启动方式。调整并行数只影响资源调度，训练协议不变。
 

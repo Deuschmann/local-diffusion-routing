@@ -1,0 +1,16 @@
+{
+  "protocol_sha256": "4d9a688a425aa931b63a5184930bab7e144559e46992249a7e22be3a7e5038f4",
+  "selection_sha256": "2100615e44d8432820bfa4f24d547d9e3e9ff7897f912a408494cf7259943e01",
+  "runs": {
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/scale500_fast/final/func/sender_rwse/lr_0.001_seed_0": "e05780d58f2d81d0568f29e4a8927c86611cc17fe39e48f1b243722b2a961a4f",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/scale500_fast/final/func/sender_rwse/lr_0.001_seed_1": "34d851f7ffd4383fa3944de77d4145096cc2351db97a91c8153ec576ae70729f",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/scale500_fast/final/func/sender_rwse/lr_0.001_seed_2": "769e460be90aff686a3f40650a3f44746209a97e209f0f7bab255c79b67d0174",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/scale500_fast/final/func/sender_rwse/lr_0.001_seed_3": "f85acb31b37971a2d1ebeef76a1a3b0b88ac51d3f38a9f45e6a67185fa9de0b4",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/scale500_fast/final/func/sender_rwse/lr_0.001_seed_4": "342b0e7c9045301fec4e442460167f9121cd236e0cf0d51e01fbd668523d193e",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/shared_gine/final/seed_0": "3a581d4a49abfc1a23c142d1961a18021eee1e51275a991c4e7d7e28955bd1e1",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/shared_gine/final/seed_1": "46e50ecb5fecdf0cf1e53e0125fd8e75b77a68596243adf794c067905b989a6d",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/shared_gine/final/seed_2": "181802d911a72a4a4b9e3dd410ef65c12838107c16b8fc149411b6e6386b9bee",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/shared_gine/final/seed_3": "476ad0f2e8422440daec5c3ab85cba9781be17b5948957ed05b675a396634f02",
+    "/home/user/JunzheMa/local-diffusion-routing/runs_local/followup500_20261204/shared_gine/final/seed_4": "101b43f7d4cc0b7454ca9c2c03cd0013ffab341e6312694a9042db884067e0ea"
+  }
+}
